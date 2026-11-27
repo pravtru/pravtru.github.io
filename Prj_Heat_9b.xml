@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Prj Name="Тепловой пункт, схема 9b">
+<Prj Name="Тепловой пункт О-НН">
  <OBJS>
   <OBJ id="item-1-1">
    <POS>1.1</POS>
@@ -68,7 +68,7 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>235 162</XY>
+    <XY>248 162</XY>
     <ROT>90</ROT>
    </VIEW>
   </OBJ>
@@ -79,7 +79,7 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>235 147</XY>
+    <XY>248 147</XY>
     <ROT>90</ROT>
    </VIEW>
   </OBJ>
@@ -90,7 +90,7 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>235 132</XY>
+    <XY>248 132</XY>
     <ROT>90</ROT>
    </VIEW>
   </OBJ>
@@ -134,7 +134,7 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>235 174</XY>
+    <XY>248 174</XY>
     <ROT>90</ROT>
    </VIEW>
   </OBJ>
@@ -196,12 +196,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>316 167</XY>
+    <XY>341 167</XY>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-8">
    <POS>3.8</POS>
-   <SNAME>Клапан балансировочный</SNAME>
+   <SNAME>Клапан балансировочный (опция)</SNAME>
    <TPL>TS_HeatBalance</TPL>
    <QTY>1</QTY>
    <VIEW>
@@ -216,7 +216,7 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>226 215</XY>
+    <XY>228 215</XY>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-3">
@@ -226,7 +226,7 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>199 215</XY>
+    <XY>192 215</XY>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-4">
@@ -236,7 +236,7 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>250 215</XY>
+    <XY>253 215</XY>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-5">
@@ -249,14 +249,68 @@
     <XY>174 215</XY>
    </VIEW>
   </OBJ>
-  <OBJ id="item-4-6">
-   <POS>4.6</POS>
+  <OBJ id="item-4-6-2">
+   <POS>4.6.2</POS>
    <SNAME>Кран шаровой</SNAME>
    <TPL>TS_HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>271 215</XY>
+    <XY>274 215</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="item-1-6-1">
+   <POS>1.6.1</POS>
+   <SNAME>Кран шаровой</SNAME>
+   <TPL>TS_HeatBall</TPL>
+   <QTY>1</QTY>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <XY>191 95</XY>
+    <ROT>270</ROT>
+   </VIEW>
+  </OBJ>
+  <OBJ id="item-1-6-2">
+   <POS>1.6.2</POS>
+   <SNAME>Кран шаровой</SNAME>
+   <TPL>TS_HeatBall</TPL>
+   <QTY>1</QTY>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <XY>193 133</XY>
+    <ROT>270</ROT>
+   </VIEW>
+  </OBJ>
+  <OBJ id="item-3-7-1">
+   <POS>3.7.1</POS>
+   <SNAME>Кран шаровой</SNAME>
+   <TPL>TS_HeatBall</TPL>
+   <QTY>1</QTY>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <XY>236 95</XY>
+    <ROT>270</ROT>
+   </VIEW>
+  </OBJ>
+  <OBJ id="item-3-7-2">
+   <POS>3.7.2</POS>
+   <SNAME>Кран шаровой</SNAME>
+   <TPL>TS_HeatBall</TPL>
+   <QTY>1</QTY>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <XY>230 133</XY>
+    <ROT>270</ROT>
+   </VIEW>
+  </OBJ>
+  <OBJ id="item-4-6-1">
+   <POS>4.6.1</POS>
+   <SNAME>Кран шаровой</SNAME>
+   <TPL>TS_HeatBall</TPL>
+   <QTY>1</QTY>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <XY>210 215</XY>
    </VIEW>
   </OBJ>
  </OBJS>
@@ -276,51 +330,66 @@
        <path d="M31 83H52 M62 83H85 M97 83H119 M129 83H150 M160 83H204" />
        <path d="M204 121H181V185H62 M52 185H31" />
        <path d="M226 83H269 M279 83H344 M354 83H392" />
-       <path d="M392 185H354 M344 185H330 M318 185H235 M235 185V179 M285 185V179" />
-       <path d="M226 121H285 M235 121V127 M285 121V127 M235 137V142 M285 137V142 M235 152V157 M285 152V157 M235 167V169 M285 167V169" />
-       <path d="M179 215H193 M205 215H221 M231 215H245 M255 215H266 M276 215H302V185" />
-       <path d="M252 83V69 M316 185V171" />
+       <path d="M392 185H354 M344 185H330 M318 185H248 M248 185V179 M285 185V179" />
+       <path d="M226 121H285 M248 121V127 M285 121V127 M248 137V142 M285 137V142 M248 152V157 M285 152V157 M248 167V169 M285 167V169" />
+       <path d="M179 215H186 M198 215H205 M215 215H223 M233 215H248 M258 215H269 M279 215H334V185" />
+       <path d="M252 83V69 M341 185V171" />
        <path d="M43 83l-5 -1.4v2.8Z" fill="#000000" />
        <path d="M33 185l5 -1.4v2.8Z" fill="#000000" />
        <path d="M390 83l-5 -1.4v2.8Z" fill="#000000" />
        <path d="M374 185l5 -1.4v2.8Z" fill="#000000" />
-       <path d="M217 215l-5 -1.4v2.8Z" fill="#000000" />
+       <path d="M293 215l-5 -1.4v2.8Z" fill="#000000" />
        <path d="M150 185V215H169" />
+       <path d="M191 83V90 M191 100V104" />
+       <path d="M193 121V128 M193 138V142" />
+       <path d="M236 83V90 M236 100V104" />
+       <path d="M230 121V128 M230 138V142" />
+       <!-- Внешний отбор после регулирующего клапана. P+ принят между регулятором и клапаном, P− после клапана. -->
+       <path d="M124 73V52H138V61 M138 65V83" stroke-width=".18" />
+       <path d="M129 73V63H173V83" stroke-width=".18" />
+       <circle cx="138" cy="83" r=".6" fill="#000000" stroke="none" />
+       <circle cx="173" cy="83" r=".6" fill="#000000" stroke="none" />
       </g>
       <g fill="#000000" font-family="gost">
-       <text x="217" y="30" font-size="7.3" text-anchor="middle">Блочный тепловой пункт для системы отопления · схема 9b</text>
+       <text x="217" y="30" font-size="7.3" text-anchor="middle">Блочный тепловой пункт для системы отопления · О-НН</text>
        <text x="89" y="51" font-size="5.11" text-anchor="middle">Первичный контур</text>
        <text x="315" y="51" font-size="5.11" text-anchor="middle">Вторичный контур</text>
        <text x="49" y="65" font-size="3.65" text-anchor="middle">Т1 · из теплосети</text>
        <text x="49" y="168" font-size="3.65" text-anchor="middle">Т2 · в теплосеть</text>
        <text x="363" y="65" font-size="3.65" text-anchor="middle">Т1 · к потребителю</text>
-       <text x="363" y="168" font-size="3.65" text-anchor="middle">Т2 · от потребителя</text>
+       <text x="363" y="148" font-size="3.65" text-anchor="middle">Т2 · от потребителя</text>
        <text x="227" y="232" font-size="3.65" text-anchor="middle">Подпитка из обратного трубопровода теплосети</text>
        <text x="215" y="74" font-size="5.11" text-anchor="middle">1.1</text>
-       <text x="155" y="70" font-size="5.11" text-anchor="middle">1.2</text>
+       <text x="155" y="59" font-size="5.11" text-anchor="middle">1.2</text>
        <text x="91" y="76" font-size="5.11" text-anchor="middle">1.4</text>
        <text x="57" y="76" font-size="5.11" text-anchor="middle">1.5.1</text>
        <text x="57" y="178" font-size="5.11" text-anchor="middle">1.5.2</text>
-       <text x="124" y="76" font-size="5.11" text-anchor="middle">1.7</text>
-       <text x="244" y="155" font-size="5.11" text-anchor="middle">3.1.1</text>
-       <text x="244" y="140" font-size="5.11" text-anchor="middle">3.4.1</text>
-       <text x="244" y="125" font-size="5.11" text-anchor="middle">3.5.1</text>
+       <text x="124" y="48" font-size="5.11" text-anchor="middle">1.7</text>
+       <text x="257" y="155" font-size="5.11" text-anchor="middle">3.1.1</text>
+       <text x="257" y="140" font-size="5.11" text-anchor="middle">3.4.1</text>
+       <text x="257" y="125" font-size="5.11" text-anchor="middle">3.5.1</text>
        <text x="294" y="155" font-size="5.11" text-anchor="middle">3.1.2</text>
        <text x="294" y="140" font-size="5.11" text-anchor="middle">3.4.2</text>
        <text x="294" y="125" font-size="5.11" text-anchor="middle">3.5.2</text>
-       <text x="244" y="167" font-size="5.11" text-anchor="middle">3.5.5</text>
-       <text x="294" y="167" font-size="5.11" text-anchor="middle">3.5.6</text>
+       <text x="261" y="167" font-size="5.11" text-anchor="middle">3.5.5</text>
+       <text x="298" y="167" font-size="5.11" text-anchor="middle">3.5.6</text>
        <text x="324" y="178" font-size="5.11" text-anchor="middle">3.3</text>
        <text x="349" y="76" font-size="5.11" text-anchor="middle">3.5.3</text>
        <text x="349" y="178" font-size="5.11" text-anchor="middle">3.5.4</text>
        <text x="252" y="52" font-size="5.11" text-anchor="middle">3.6.1</text>
-       <text x="316" y="154" font-size="5.11" text-anchor="middle">3.6.2</text>
+       <text x="341" y="154" font-size="5.11" text-anchor="middle">3.6.2</text>
        <text x="274" y="71" font-size="5.11" text-anchor="middle">3.8</text>
-       <text x="226" y="208" font-size="5.11" text-anchor="middle">4.1</text>
-       <text x="199" y="208" font-size="5.11" text-anchor="middle">4.3</text>
-       <text x="250" y="208" font-size="5.11" text-anchor="middle">4.4</text>
+       <text x="228" y="208" font-size="5.11" text-anchor="middle">4.1</text>
+       <text x="192" y="208" font-size="5.11" text-anchor="middle">4.3</text>
+       <text x="253" y="208" font-size="5.11" text-anchor="middle">4.4</text>
        <text x="174" y="208" font-size="5.11" text-anchor="middle">4.5</text>
-       <text x="271" y="208" font-size="5.11" text-anchor="middle">4.6</text>
+       <text x="274" y="208" font-size="5.11" text-anchor="middle">4.6.2</text>
+       <text x="179" y="96" font-size="5.11" text-anchor="middle">1.6.1</text>
+       <text x="201" y="134" font-size="5.11" text-anchor="middle">1.6.2</text>
+       <text x="247" y="96" font-size="5.11" text-anchor="middle">3.7.1</text>
+       <text x="219" y="134" font-size="5.11" text-anchor="middle">3.7.2</text>
+       <text x="210" y="207" font-size="5.11" text-anchor="middle">4.6.1</text>
+       <text x="274" y="94" font-size="3.65" text-anchor="middle">Опция</text>
       </g>
      </svg>
     </SHT>
@@ -351,6 +420,12 @@
       </OBJ>
       <OBJ>
        <REF>item-1-7</REF>
+      </OBJ>
+      <OBJ>
+       <REF>item-1-6-1</REF>
+      </OBJ>
+      <OBJ>
+       <REF>item-1-6-2</REF>
       </OBJ>
      </OBJS>
     </OBJ>
@@ -399,6 +474,12 @@
       <OBJ>
        <REF>item-3-8</REF>
       </OBJ>
+      <OBJ>
+       <REF>item-3-7-1</REF>
+      </OBJ>
+      <OBJ>
+       <REF>item-3-7-2</REF>
+      </OBJ>
      </OBJS>
     </OBJ>
     <OBJ>
@@ -417,7 +498,10 @@
        <REF>item-4-5</REF>
       </OBJ>
       <OBJ>
-       <REF>item-4-6</REF>
+       <REF>item-4-6-2</REF>
+      </OBJ>
+      <OBJ>
+       <REF>item-4-6-1</REF>
       </OBJ>
      </OBJS>
     </OBJ>
