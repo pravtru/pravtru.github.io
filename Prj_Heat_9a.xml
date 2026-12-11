@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Prj Name="Тепловой пункт О-НК">
+ <!-- Геометрия связей перенесена с чертежа. Для труб с TRUST «предположение» порядок концов технический, поскольку стрелки и выводы оборудования не определяют направление однозначно. Привязка импульсной линии к P+ выведена по расположению точек отбора на измеряемом участке. -->
  <OBJS>
   <OBJ id="item-1-1">
    <POS>1.1</POS>
@@ -8,7 +9,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>215 102</XY>
+    <svg>
+     <text x="0" y="-25.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-1-2">
@@ -18,7 +23,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>155 83</XY>
+    <svg>
+     <text x="0" y="-10.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-1-4">
@@ -28,7 +37,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>91 83</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-1-5-1">
@@ -38,7 +51,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>57 83</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-1-5-2">
@@ -48,7 +65,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>57 185</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-1-7">
@@ -58,7 +79,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>124 83</XY>
+    <svg>
+     <text x="-3" y="-11.2" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-1-1">
@@ -68,8 +93,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>248 162</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="4" y="-6.4" font-size="3.65" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-4-1">
@@ -79,8 +108,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>248 147</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="-4" y="-6.4" font-size="3.65" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-5-1">
@@ -90,8 +123,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>248 132</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="5" y="-6.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-1-2">
@@ -101,8 +138,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>285 162</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="4" y="-6.4" font-size="3.65" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-4-2">
@@ -112,8 +153,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>285 147</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="-4" y="-6.4" font-size="3.65" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-5-2">
@@ -123,8 +168,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>285 132</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="-5" y="-6.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-5-5">
@@ -134,8 +183,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>248 174</XY>
+    <REF>ts-1</REF>
+    <XY>248 176</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="-5" y="-6.1" font-size="3.65" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-5-6">
@@ -145,8 +198,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>285 174</XY>
+    <REF>ts-1</REF>
+    <XY>285 176</XY>
     <ROT>90</ROT>
+    <svg>
+     <text x="-5" y="-6.1" font-size="3.65" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-3">
@@ -156,7 +213,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>324 185</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-5-3">
@@ -166,7 +227,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>349 83</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-5-4">
@@ -176,7 +241,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>349 185</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-6-1">
@@ -186,7 +255,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>252 65</XY>
+    <svg>
+     <text x="0" y="-6.6" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-6-2">
@@ -196,7 +269,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>341 167</XY>
+    <svg>
+     <text x="0" y="-6.6" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-8">
@@ -206,7 +283,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>274 83</XY>
+    <svg>
+     <text x="0" y="-8.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-1">
@@ -216,7 +297,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>226 215</XY>
+    <svg>
+     <text x="0" y="-12.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-3">
@@ -226,7 +311,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>199 215</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-4">
@@ -236,7 +325,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>250 215</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-5">
@@ -246,7 +339,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>174 215</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-4-6">
@@ -256,7 +353,11 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>271 215</XY>
+    <svg>
+     <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-1-6-1">
@@ -266,8 +367,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>191 95</XY>
     <ROT>270</ROT>
+    <svg>
+     <text x="-5" y="-6.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-1-6-2">
@@ -277,8 +382,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>193 133</XY>
     <ROT>270</ROT>
+    <svg>
+     <text x="-5" y="-6.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-7-1">
@@ -288,8 +397,12 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
     <XY>236 95</XY>
     <ROT>270</ROT>
+    <svg>
+     <text x="-5" y="-6.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
    </VIEW>
   </OBJ>
   <OBJ id="item-3-7-2">
@@ -299,46 +412,1158 @@
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <XY>230 133</XY>
+    <REF>ts-1</REF>
+    <XY>230 136</XY>
     <ROT>270</ROT>
+    <svg>
+     <text x="5" y="-9.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
+    </svg>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-001">
+   <SNAME>Т1 · из теплосети</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>31 83</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-002">
+   <SNAME>Т2 · в теплосеть</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>31 185</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-003">
+   <SNAME>Точка отбора давления</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>138 83</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-004">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>150 185</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-005">
+   <SNAME>Точка отбора давления</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>173 83</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-006">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>191 83</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-007">
+   <SNAME>Свободный конец спускной линии</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>191 104</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-008">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>193 121</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-009">
+   <SNAME>Свободный конец спускной линии</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>193 142</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-010">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>230 121</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-011">
+   <SNAME>Свободный конец спускной линии</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>230 145</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-012">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>236 83</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-013">
+   <SNAME>Свободный конец спускной линии</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>236 104</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-014">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>248 121</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-015">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>252 83</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-016">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>285 185</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-017">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>334 185</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-018">
+   <SNAME>Узел трубопровода</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>341 185</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-019">
+   <SNAME>Т1 · к потребителю</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>392 83</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-point-020">
+   <SNAME>Т2 · от потребителя</SNAME>
+   <TPL>TS_PipePoint</TPL>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+    <XY>392 185</XY>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-001">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-001</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-5-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-002">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-5-2</REF>
+    <PIN>IN</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-002</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-003">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-5-1</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-4</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-004">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-004</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-5-2</REF>
+    <PIN>OUT</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-005">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-4</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-7</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-006">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-7</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-003</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-007">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-003</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-2</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-008">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-004</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-4-5</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L 150 215 L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-009">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-008</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-004</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L 181 121 L 181 185 L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-010">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-2</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-005</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-011">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-005</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-006</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-012">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-4-5</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-4-3</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-013">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-006</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-6-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-014">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-006</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-1</REF>
+    <PIN>P1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-015">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-6-1</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-007</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-016">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-008</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-6-2</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-017">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-1</REF>
+    <PIN>P2</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-008</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-018">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-6-2</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-009</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-019">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-4-3</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-4-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-020">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-1-1</REF>
+    <PIN>S1</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-012</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-021">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-010</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-1</REF>
+    <PIN>S2</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-022">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-010</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-7-2</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-023">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-014</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-010</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-024">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-7-2</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-011</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-025">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-4-1</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-4-4</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-026">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-012</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-7-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-027">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-012</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-015</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-028">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-7-1</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-013</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-029">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-5-1</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-014</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-030">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-5-2</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-014</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L 285 121 L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-031">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-4-1</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-5-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-032">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-1-1</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-4-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-033">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-5-5</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-1-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-034">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-016</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-5-5</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L 248 185 L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-035">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-015</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-6-1</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-036">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-015</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-8</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-037">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-4-4</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-4-6</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-038">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-4-6</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-017</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L 334 215 L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-039">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-8</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-5-3</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-040">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-4-2</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-5-2</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-041">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-1-2</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-4-2</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-042">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-5-6</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-1-2</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-043">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-016</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-5-6</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-044">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-3</REF>
+    <PIN>IN</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-016</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-045">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-017</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-3</REF>
+    <PIN>OUT</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-046">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-017</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-018</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>предположение</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-047">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-018</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-6-2</REF>
+    <PIN>IN</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-048">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-5-4</REF>
+    <PIN>IN</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-018</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-049">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>item-3-5-3</REF>
+    <PIN>OUT</PIN>
+   </FROM>
+   <TO>
+    <REF>pipe-point-019</REF>
+    <PIN>1</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-050">
+   <TYPE>труба</TYPE>
+   <FROM>
+    <REF>pipe-point-020</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-3-5-4</REF>
+    <PIN>OUT</PIN>
+   </TO>
+   <MED>вода горячая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-051">
+   <TYPE>импульсная линия</TYPE>
+   <FROM>
+    <REF>pipe-point-003</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-7</REF>
+    <PIN>P+</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>предположение</TRUST>
+   <ROUTE d="M {x1} {y1} L 138 65 M 138 61 L 138 52 L 124 52 L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
+   </VIEW>
+  </OBJ>
+  <OBJ id="pipe-052">
+   <TYPE>импульсная линия</TYPE>
+   <FROM>
+    <REF>pipe-point-005</REF>
+    <PIN>1</PIN>
+   </FROM>
+   <TO>
+    <REF>item-1-7</REF>
+    <PIN>P-</PIN>
+   </TO>
+   <MED>вода сетевая</MED>
+   <TRUST>со схемы</TRUST>
+   <ROUTE d="M {x1} {y1} L 173 63 L 129 63 L {x2} {y2}"/>
+   <VIEW>
+    <TYPE>схема технологическая</TYPE>
+    <REF>ts-1</REF>
    </VIEW>
   </OBJ>
  </OBJS>
  <DOCS>
-  <DOC>
+  <DOC id="ts">
    <CODE>{CODE}</CODE>
    <SNAME>Принципиальная технологическая схема</SNAME>
    <TYPE>комплект рабочих чертежей</TYPE>
    <SHTS>
-    <SHT>
+    <SHT id="general">
      <POS>1</POS>
+     <SNAME>Общие данные</SNAME>
+     <TYPE>ведомость</TYPE>
+     <FMT>A4</FMT>
+    </SHT>
+    <SHT id="ts-1">
+     <POS>2</POS>
      <SNAME>Принципиальная технологическая схема</SNAME>
      <TYPE>схема технологическая</TYPE>
      <FMT>A3</FMT>
      <svg tip="TS">
-      <g fill="none" stroke="#000000" stroke-width=".35">
-       <path d="M31 83H52 M62 83H85 M97 83H119 M129 83H150 M160 83H204" />
-       <path d="M204 121H181V185H62 M52 185H31" />
-       <path d="M226 83H269 M279 83H344 M354 83H392" />
-       <path d="M392 185H354 M344 185H330 M318 185H248 M248 185V179 M285 185V179" />
-       <path d="M226 121H285 M248 121V127 M285 121V127 M248 137V142 M285 137V142 M248 152V157 M285 152V157 M248 167V169 M285 167V169" />
-       <path d="M179 215H193 M205 215H221 M231 215H245 M255 215H266 M276 215H334V185" />
-       <path d="M252 83V69 M341 185V171" />
-       <path d="M43 83l-5 -1.4v2.8Z" fill="#000000" />
-       <path d="M33 185l5 -1.4v2.8Z" fill="#000000" />
-       <path d="M390 83l-5 -1.4v2.8Z" fill="#000000" />
-       <path d="M374 185l5 -1.4v2.8Z" fill="#000000" />
-       <path d="M217 215l-5 -1.4v2.8Z" fill="#000000" />
-       <path d="M150 185V215H169" />
-       <path d="M191 83V90 M191 100V104" />
-       <path d="M193 121V128 M193 138V142" />
-       <path d="M236 83V90 M236 100V104" />
-       <path d="M230 121V128 M230 138V142" />
+      <g fill="none" stroke="#000000" stroke-width=".30">
+       <path d="M43 83l-5 -1.4v2.8Z" fill="#000000"/>
+       <path d="M33 185l5 -1.4v2.8Z" fill="#000000"/>
+       <path d="M390 83l-5 -1.4v2.8Z" fill="#000000"/>
+       <path d="M374 185l5 -1.4v2.8Z" fill="#000000"/>
+       <path d="M217 215l-5 -1.4v2.8Z" fill="#000000"/>
        <!-- Внешний отбор после регулирующего клапана. P+ принят между регулятором и клапаном, P− после клапана. -->
-       <path d="M124 73V52H138V61 M138 65V83" stroke-width=".18" />
-       <path d="M129 73V63H173V83" stroke-width=".18" />
-       <circle cx="138" cy="83" r=".6" fill="#000000" stroke="none" />
-       <circle cx="173" cy="83" r=".6" fill="#000000" stroke="none" />
+       <circle cx="138" cy="83" r=".6" fill="#000000" stroke="none"/>
+       <circle cx="173" cy="83" r=".6" fill="#000000" stroke="none"/>
       </g>
       <g fill="#000000" font-family="gost">
        <text x="217" y="30" font-size="7.3" text-anchor="middle">Блочный тепловой пункт для системы отопления · О-НК</text>
@@ -349,42 +1574,13 @@
        <text x="363" y="65" font-size="3.65" text-anchor="middle">Т1 · к потребителю</text>
        <text x="363" y="148" font-size="3.65" text-anchor="middle">Т2 · от потребителя</text>
        <text x="227" y="232" font-size="3.65" text-anchor="middle">Подпитка из обратного трубопровода теплосети</text>
-       <text x="215" y="74" font-size="5.11" text-anchor="middle">1.1</text>
-       <text x="155" y="59" font-size="5.11" text-anchor="middle">1.2</text>
-       <text x="91" y="76" font-size="5.11" text-anchor="middle">1.4</text>
-       <text x="57" y="76" font-size="5.11" text-anchor="middle">1.5.1</text>
-       <text x="57" y="178" font-size="5.11" text-anchor="middle">1.5.2</text>
-       <text x="124" y="48" font-size="5.11" text-anchor="middle">1.7</text>
-       <text x="257" y="155" font-size="5.11" text-anchor="middle">3.1.1</text>
-       <text x="257" y="140" font-size="5.11" text-anchor="middle">3.4.1</text>
-       <text x="257" y="125" font-size="5.11" text-anchor="middle">3.5.1</text>
-       <text x="294" y="155" font-size="5.11" text-anchor="middle">3.1.2</text>
-       <text x="294" y="140" font-size="5.11" text-anchor="middle">3.4.2</text>
-       <text x="294" y="125" font-size="5.11" text-anchor="middle">3.5.2</text>
-       <text x="261" y="167" font-size="5.11" text-anchor="middle">3.5.5</text>
-       <text x="298" y="167" font-size="5.11" text-anchor="middle">3.5.6</text>
-       <text x="324" y="178" font-size="5.11" text-anchor="middle">3.3</text>
-       <text x="349" y="76" font-size="5.11" text-anchor="middle">3.5.3</text>
-       <text x="349" y="178" font-size="5.11" text-anchor="middle">3.5.4</text>
-       <text x="252" y="52" font-size="5.11" text-anchor="middle">3.6.1</text>
-       <text x="341" y="154" font-size="5.11" text-anchor="middle">3.6.2</text>
-       <text x="274" y="71" font-size="5.11" text-anchor="middle">3.8</text>
-       <text x="226" y="202" font-size="5.11" text-anchor="middle">4.1</text>
-       <text x="199" y="208" font-size="5.11" text-anchor="middle">4.3</text>
-       <text x="250" y="208" font-size="5.11" text-anchor="middle">4.4</text>
-       <text x="174" y="208" font-size="5.11" text-anchor="middle">4.5</text>
-       <text x="271" y="208" font-size="5.11" text-anchor="middle">4.6</text>
-       <text x="179" y="96" font-size="5.11" text-anchor="middle">1.6.1</text>
-       <text x="201" y="134" font-size="5.11" text-anchor="middle">1.6.2</text>
-       <text x="247" y="96" font-size="5.11" text-anchor="middle">3.7.1</text>
-       <text x="219" y="134" font-size="5.11" text-anchor="middle">3.7.2</text>
        <text x="274" y="94" font-size="3.65" text-anchor="middle">Опция</text>
       </g>
      </svg>
     </SHT>
    </SHTS>
   </DOC>
-  <DOC>
+  <DOC id="spec">
    <CODE>{CODE}.СО</CODE>
    <SNAME>Спецификация оборудования, изделий и материалов</SNAME>
    <TYPE>спецификация оборудования</TYPE>
@@ -492,6 +1688,9 @@
      </OBJS>
     </OBJ>
    </OBJS>
+   <svg>
+    <text x="24" y="234" font-size="3.65" class="text">Возможна замена оборудования на аналогичное.</text>
+   </svg>
   </DOC>
  </DOCS>
 </Prj>
