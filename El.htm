@@ -28,7 +28,7 @@
 Более сложной структурой является элемент. Он представляет собой объединение графических примитивов, текстовых описаний, параметров и их взаимодействий свойственных одному физическому элементу инженерной конструкции.
 В его составе имеются необходимые графические примитивы, текстовые описания, запрашиваемые параметры и их взаимодействия.
 <br>
-Элемент может содержать несколько представлений (тег <code>&lt;SVG tip="..."&gt;</code>) для разных видов схем: <code>SA</code> — схема автоматизации, <code>SP</code> — схема принципиальная, <code>SV</code> — схема внешних соединений, <code>PL</code> — план.
+Элемент может содержать несколько представлений (тег <code>&lt;svg tip="..."&gt;</code>) для разных видов схем. <code>SA</code> используется на схемах автоматизации и технологических схемах, <code>SP</code> — на принципиальных схемах, <code>SV</code> — на схемах внешних соединений, <code>PL</code> — на планах.
 
 <br><br>
 Ниже приведён список всех элементов (тег <code>&lt;El&gt;</code>), хранящихся в отдельных XML-файлах проекта.
@@ -37,6 +37,23 @@
 <thead>
 <tr><th>Файл</th><th>Название (Name)</th><th></th></tr>
 </thead>
+<tbody id="heat-equipment">
+<tr><th colspan="3" scope="rowgroup">Тепловое оборудование</th></tr>
+<tr><td>HeatBalance.xml</td><td>Клапан балансировочный</td><td><a href="View.html?name=HeatBalance#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatBall.xml</td><td>Кран шаровой</td><td><a href="View.html?name=HeatBall#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatCheck.xml</td><td>Клапан обратный</td><td><a href="View.html?name=HeatCheck#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatControl.xml</td><td>Клапан регулирующий проходной</td><td><a href="View.html?name=HeatControl#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatDifferential.xml</td><td>Регулятор перепада давления</td><td><a href="View.html?name=HeatDifferential#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatDrain.xml</td><td>Запорный клапан на отводе</td><td><a href="View.html?name=HeatDrain#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatExchanger.xml</td><td>Теплообменник пластинчатый</td><td><a href="View.html?name=HeatExchanger#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatExchangerMixed.xml</td><td>Теплообменник двухступенчатый пластинчатый, смешанная схема</td><td><a href="View.html?name=HeatExchangerMixed#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatExchangerTwoStage.xml</td><td>Теплообменник двухступенчатый пластинчатый</td><td><a href="View.html?name=HeatExchangerTwoStage#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatFilter.xml</td><td>Фильтр сетчатый</td><td><a href="View.html?name=HeatFilter#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatPump.xml</td><td>Насос</td><td><a href="View.html?name=HeatPump#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatSafety.xml</td><td>Клапан предохранительный</td><td><a href="View.html?name=HeatSafety#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatSolenoid.xml</td><td>Клапан электромагнитный</td><td><a href="View.html?name=HeatSolenoid#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+<tr><td>HeatStop.xml</td><td>Арматура запорная фланцевая</td><td><a href="View.html?name=HeatStop#SA" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
+</tbody>
 <tbody>
 <tr><td>Nasos1.xml</td><td>Повысительный насос</td><td><a href="View.html?name=Nasos1" class="btn btn-info btn-sm">Просмотреть</a></td></tr>
 <tr><td>PR205.xml</td><td>Программируемое реле ОВЕН ПР205-230.1211.22.2.0</td><td><a href="View.html?name=PR205" class="btn btn-info btn-sm">Просмотреть</a></td></tr>

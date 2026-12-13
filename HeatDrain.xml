@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<El Name="Запорный клапан на отводе">
+ <TYPE>арматура</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>IN</PIN>
+ <PIN>OUT</PIN>
+ <svg tip="SA" viewBox="-3 -6 6 12">
+  <g transform="rotate(90)">
+   <Bl Name="Vlv"/>
+  </g>
+  <circle PIN="IN" cx="0" cy="-4" r="0" fill="none"/>
+  <circle PIN="OUT" cx="0" cy="4" r="0" fill="none"/>
+ </svg>
+</El>

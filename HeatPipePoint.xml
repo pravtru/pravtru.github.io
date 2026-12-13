@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <El Name="Точка подключения трубопровода">
  <PIN>1</PIN>
- <svg tip="TS" viewBox="0 0 1 1">
-  <circle PIN="1" cx="0" cy="0" r="0" fill="none" />
- </svg>
  <svg tip="SA" viewBox="0 0 1 1">
   <circle PIN="1" cx="0" cy="0" r="0" fill="none" />
  </svg>

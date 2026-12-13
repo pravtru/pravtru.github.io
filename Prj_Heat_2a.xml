@@ -5,11 +5,11 @@
   <OBJ id="item-1-1">
    <POS>1.1</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>41 63</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -19,11 +19,11 @@
   <OBJ id="item-1-2">
    <POS>1.2</POS>
    <SNAME>Фильтр сетчатый</SNAME>
-   <TPL>TS_HeatFilter</TPL>
+   <TPL>HeatFilter</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>59 63</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -33,11 +33,11 @@
   <OBJ id="item-1-3">
    <POS>1.3</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>55 342</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -47,11 +47,11 @@
   <OBJ id="item-4-1">
    <POS>4.1</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>78 120</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -61,11 +61,11 @@
   <OBJ id="item-4-2">
    <POS>4.2</POS>
    <SNAME>Регулятор перепада давления</SNAME>
-   <TPL>TS_HeatDifferential</TPL>
+   <TPL>HeatDifferential</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>96 120</XY>
     <svg>
      <text x="-4" y="-11.2" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -75,11 +75,11 @@
   <OBJ id="item-4-3">
    <POS>4.3</POS>
    <SNAME>Клапан регулирующий проходной</SNAME>
-   <TPL>TS_HeatControl</TPL>
+   <TPL>HeatControl</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>117 120</XY>
     <svg>
      <text x="0" y="-10.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -89,11 +89,11 @@
   <OBJ id="item-4-4">
    <POS>4.4</POS>
    <SNAME>Теплообменник пластинчатый</SNAME>
-   <TPL>TS_HeatExchanger</TPL>
+   <TPL>HeatExchanger</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>144 139</XY>
     <svg>
      <text x="0" y="-25.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -103,11 +103,11 @@
   <OBJ id="item-4-5">
    <POS>4.5</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>240 120</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -117,11 +117,11 @@
   <OBJ id="item-4-6">
    <POS>4.6</POS>
    <SNAME>Клапан предохранительный</SNAME>
-   <TPL>TS_HeatSafety</TPL>
+   <TPL>HeatSafety</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>198 104</XY>
     <svg>
      <text x="0" y="-6.6" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -131,11 +131,11 @@
   <OBJ id="item-4-7">
    <POS>4.7</POS>
    <SNAME>Клапан обратный</SNAME>
-   <TPL>TS_HeatCheck</TPL>
+   <TPL>HeatCheck</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>203 158</XY>
     <ROT>180</ROT>
     <svg>
@@ -146,11 +146,11 @@
   <OBJ id="item-4-8">
    <POS>4.8</POS>
    <SNAME>Фильтр сетчатый</SNAME>
-   <TPL>TS_HeatFilter</TPL>
+   <TPL>HeatFilter</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>230 158</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -160,11 +160,11 @@
   <OBJ id="item-4-9">
    <POS>4.9</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>250 158</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -174,11 +174,11 @@
   <OBJ id="item-4-10">
    <POS>4.10</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>187 239</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -188,11 +188,11 @@
   <OBJ id="item-4-11">
    <POS>4.11</POS>
    <SNAME>Клапан обратный</SNAME>
-   <TPL>TS_HeatCheck</TPL>
+   <TPL>HeatCheck</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>206 239</XY>
     <ROT>180</ROT>
     <svg>
@@ -203,11 +203,11 @@
   <OBJ id="item-4-12">
    <POS>4.12</POS>
    <SNAME>Насос</SNAME>
-   <TPL>TS_HeatPump</TPL>
+   <TPL>HeatPump</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>225 239</XY>
     <ROT>180</ROT>
     <svg>
@@ -218,11 +218,11 @@
   <OBJ id="item-4-13">
    <POS>4.13</POS>
    <SNAME>Фильтр сетчатый</SNAME>
-   <TPL>TS_HeatFilter</TPL>
+   <TPL>HeatFilter</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>243 239</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -232,11 +232,11 @@
   <OBJ id="item-4-14">
    <POS>4.14</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>259 239</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -246,11 +246,11 @@
   <OBJ id="item-2-5">
    <POS>2.5</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>299 120</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -260,11 +260,11 @@
   <OBJ id="item-2-6">
    <POS>2.6</POS>
    <SNAME>Регулятор перепада давления</SNAME>
-   <TPL>TS_HeatDifferential</TPL>
+   <TPL>HeatDifferential</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>317 120</XY>
     <svg>
      <text x="-4" y="-11.2" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -274,11 +274,11 @@
   <OBJ id="item-2-7">
    <POS>2.7</POS>
    <SNAME>Клапан регулирующий проходной</SNAME>
-   <TPL>TS_HeatControl</TPL>
+   <TPL>HeatControl</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>338 120</XY>
     <svg>
      <text x="0" y="-10.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -288,11 +288,11 @@
   <OBJ id="item-2-8">
    <POS>2.8</POS>
    <SNAME>Теплообменник пластинчатый</SNAME>
-   <TPL>TS_HeatExchanger</TPL>
+   <TPL>HeatExchanger</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>365 139</XY>
     <svg>
      <text x="0" y="-25.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -302,11 +302,11 @@
   <OBJ id="item-2-9">
    <POS>2.9</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>464 120</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -316,11 +316,11 @@
   <OBJ id="item-2-10">
    <POS>2.10</POS>
    <SNAME>Клапан предохранительный</SNAME>
-   <TPL>TS_HeatSafety</TPL>
+   <TPL>HeatSafety</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>418 104</XY>
     <svg>
      <text x="0" y="-6.6" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -330,11 +330,11 @@
   <OBJ id="item-2-1-1">
    <POS>2.1.1</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>399 171</XY>
     <ROT>90</ROT>
     <svg>
@@ -345,11 +345,11 @@
   <OBJ id="item-2-2-1">
    <POS>2.2.1</POS>
    <SNAME>Клапан обратный</SNAME>
-   <TPL>TS_HeatCheck</TPL>
+   <TPL>HeatCheck</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>399 187</XY>
     <ROT>90</ROT>
     <svg>
@@ -360,11 +360,11 @@
   <OBJ id="item-2-3-1">
    <POS>2.3.1</POS>
    <SNAME>Насос</SNAME>
-   <TPL>TS_HeatPump</TPL>
+   <TPL>HeatPump</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>399 203</XY>
     <ROT>90</ROT>
     <svg>
@@ -375,11 +375,11 @@
   <OBJ id="item-2-4-1">
    <POS>2.4.1</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>399 219</XY>
     <ROT>90</ROT>
     <svg>
@@ -390,11 +390,11 @@
   <OBJ id="item-2-1-2">
    <POS>2.1.2</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>439 171</XY>
     <ROT>90</ROT>
     <svg>
@@ -405,11 +405,11 @@
   <OBJ id="item-2-2-2">
    <POS>2.2.2</POS>
    <SNAME>Клапан обратный</SNAME>
-   <TPL>TS_HeatCheck</TPL>
+   <TPL>HeatCheck</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>439 187</XY>
     <ROT>90</ROT>
     <svg>
@@ -420,11 +420,11 @@
   <OBJ id="item-2-3-2">
    <POS>2.3.2</POS>
    <SNAME>Насос</SNAME>
-   <TPL>TS_HeatPump</TPL>
+   <TPL>HeatPump</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>439 203</XY>
     <ROT>90</ROT>
     <svg>
@@ -435,11 +435,11 @@
   <OBJ id="item-2-4-2">
    <POS>2.4.2</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>439 219</XY>
     <ROT>90</ROT>
     <svg>
@@ -450,11 +450,11 @@
   <OBJ id="item-2-11">
    <POS>2.11</POS>
    <SNAME>Фильтр сетчатый</SNAME>
-   <TPL>TS_HeatFilter</TPL>
+   <TPL>HeatFilter</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>455 235</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -464,11 +464,11 @@
   <OBJ id="item-2-12">
    <POS>2.12</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>472 235</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -478,11 +478,11 @@
   <OBJ id="item-2-14">
    <POS>2.14</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>331 273</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -492,11 +492,11 @@
   <OBJ id="item-2-15">
    <POS>2.15</POS>
    <SNAME>Фильтр сетчатый</SNAME>
-   <TPL>TS_HeatFilter</TPL>
+   <TPL>HeatFilter</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>351 273</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -506,11 +506,11 @@
   <OBJ id="item-2-16">
    <POS>2.16</POS>
    <SNAME>Клапан электромагнитный</SNAME>
-   <TPL>TS_HeatSolenoid</TPL>
+   <TPL>HeatSolenoid</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>378 273</XY>
     <svg>
      <text x="0" y="-12.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -520,11 +520,11 @@
   <OBJ id="item-2-17">
    <POS>2.17</POS>
    <SNAME>Клапан обратный</SNAME>
-   <TPL>TS_HeatCheck</TPL>
+   <TPL>HeatCheck</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>410 273</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -534,11 +534,11 @@
   <OBJ id="item-2-18">
    <POS>2.18</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>431 273</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -548,11 +548,11 @@
   <OBJ id="item-4-17">
    <POS>4.17</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>120 158</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -562,11 +562,11 @@
   <OBJ id="item-4-19">
    <POS>4.19</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>126 171</XY>
     <ROT>90</ROT>
     <svg>
@@ -577,11 +577,11 @@
   <OBJ id="item-4-20">
    <POS>4.20</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>126 132</XY>
     <ROT>90</ROT>
     <svg>
@@ -592,11 +592,11 @@
   <OBJ id="item-4-21">
    <POS>4.21</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>164 131</XY>
     <ROT>90</ROT>
     <svg>
@@ -607,11 +607,11 @@
   <OBJ id="item-4-22">
    <POS>4.22</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>164 169</XY>
     <ROT>90</ROT>
     <svg>
@@ -622,11 +622,11 @@
   <OBJ id="item-2-19">
    <POS>2.19</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>319 158</XY>
     <svg>
      <text x="0" y="-4.4" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -636,11 +636,11 @@
   <OBJ id="item-2-20">
    <POS>2.20</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>347 132</XY>
     <ROT>90</ROT>
     <svg>
@@ -651,11 +651,11 @@
   <OBJ id="item-2-21">
    <POS>2.21</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>345 169</XY>
     <ROT>90</ROT>
     <svg>
@@ -666,11 +666,11 @@
   <OBJ id="item-2-22">
    <POS>2.22</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>385 131</XY>
     <ROT>90</ROT>
     <svg>
@@ -681,11 +681,11 @@
   <OBJ id="item-2-23">
    <POS>2.23</POS>
    <SNAME>Кран шаровой</SNAME>
-   <TPL>TS_HeatBall</TPL>
+   <TPL>HeatBall</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>385 169</XY>
     <ROT>90</ROT>
     <svg>
@@ -696,11 +696,11 @@
   <OBJ id="item-2-24">
    <POS>2.24</POS>
    <SNAME>Клапан предохранительный</SNAME>
-   <TPL>TS_HeatSafety</TPL>
+   <TPL>HeatSafety</TPL>
    <QTY>1</QTY>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>464 219</XY>
     <svg>
      <text x="0" y="-6.6" font-size="5.11" font-family="gost" text-anchor="middle">{POS}</text>
@@ -709,334 +709,334 @@
   </OBJ>
   <OBJ id="pipe-point-001">
    <SNAME>Т1 · из теплосети</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>28 63</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-002">
    <SNAME>Т2 · в теплосеть</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>28 342</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-003">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>67 63</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-004">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>105 342</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-005">
    <SNAME>Точка отбора давления</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>106 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-006">
    <SNAME>Точка отбора давления</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>127 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-007">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>126 158</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-008">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>126 181</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-009">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>129 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-010">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>126 142</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-011">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>164 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-012">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>164 141</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-013">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>164 158</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-014">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>164 179</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-015">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>176 158</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-016">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>198 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-017">
    <SNAME>Т3 · к потребителю</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>268 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-018">
    <SNAME>В1 · холодная вода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>268 158</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-019">
    <SNAME>Т4 · циркуляция ГВС</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>268 239</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-020">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>288 342</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-021">
    <SNAME>Точка отбора давления</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>327 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-022">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>345 158</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-023">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>345 179</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-024">
    <SNAME>Точка отбора давления</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>348 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-025">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>350 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-026">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>347 142</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-027">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>385 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-028">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>385 141</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-029">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>385 158</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-030">
    <SNAME>Свободный конец спускной линии</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>385 179</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-031">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>399 158</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-032">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>418 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-033">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>439 235</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-034">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>464 235</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-035">
    <SNAME>Узел трубопровода</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>483 235</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-036">
    <SNAME>Т1 · к потребителю</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>489 120</XY>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-point-037">
    <SNAME>Т2 · от потребителя</SNAME>
-   <TPL>TS_PipePoint</TPL>
+   <TPL>HeatPipePoint</TPL>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
     <XY>489 235</XY>
    </VIEW>
   </OBJ>
@@ -1055,7 +1055,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-002">
@@ -1073,7 +1073,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-003">
@@ -1091,7 +1091,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-004">
@@ -1109,7 +1109,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-005">
@@ -1127,7 +1127,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-006">
@@ -1145,7 +1145,7 @@
    <ROUTE d="M {x1} {y1} L 67 120 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-007">
@@ -1163,7 +1163,7 @@
    <ROUTE d="M {x1} {y1} L 288 63 L 288 120 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-008">
@@ -1181,7 +1181,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-009">
@@ -1199,7 +1199,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-010">
@@ -1217,7 +1217,7 @@
    <ROUTE d="M {x1} {y1} L 105 158 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-011">
@@ -1235,7 +1235,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-012">
@@ -1253,7 +1253,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-013">
@@ -1271,7 +1271,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-014">
@@ -1289,7 +1289,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-015">
@@ -1307,7 +1307,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-016">
@@ -1325,7 +1325,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-017">
@@ -1343,7 +1343,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-018">
@@ -1361,7 +1361,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-019">
@@ -1379,7 +1379,7 @@
    <ROUTE d="M {x1} {y1} L 129 124 L 126 124 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-020">
@@ -1397,7 +1397,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-021">
@@ -1415,7 +1415,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-022">
@@ -1433,7 +1433,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-023">
@@ -1451,7 +1451,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-024">
@@ -1469,7 +1469,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-025">
@@ -1487,7 +1487,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-026">
@@ -1505,7 +1505,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-027">
@@ -1523,7 +1523,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-028">
@@ -1541,7 +1541,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-029">
@@ -1559,7 +1559,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-030">
@@ -1577,7 +1577,7 @@
    <ROUTE d="M {x1} {y1} L 176 239 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-031">
@@ -1595,7 +1595,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-032">
@@ -1613,7 +1613,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-033">
@@ -1631,7 +1631,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-034">
@@ -1649,7 +1649,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-035">
@@ -1667,7 +1667,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-036">
@@ -1685,7 +1685,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-037">
@@ -1703,7 +1703,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-038">
@@ -1721,7 +1721,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-039">
@@ -1739,7 +1739,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-040">
@@ -1757,7 +1757,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-041">
@@ -1775,7 +1775,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-042">
@@ -1793,7 +1793,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-043">
@@ -1811,7 +1811,7 @@
    <ROUTE d="M {x1} {y1} L 288 158 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-044">
@@ -1829,7 +1829,7 @@
    <ROUTE d="M {x1} {y1} L 315 342 L 315 273 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-045">
@@ -1847,7 +1847,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-046">
@@ -1865,7 +1865,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-047">
@@ -1883,7 +1883,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-048">
@@ -1901,7 +1901,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-049">
@@ -1919,7 +1919,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-050">
@@ -1937,7 +1937,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-051">
@@ -1955,7 +1955,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-052">
@@ -1973,7 +1973,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-053">
@@ -1991,7 +1991,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-054">
@@ -2009,7 +2009,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-055">
@@ -2027,7 +2027,7 @@
    <ROUTE d="M {x1} {y1} L 350 124 L 347 124 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-056">
@@ -2045,7 +2045,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-057">
@@ -2063,7 +2063,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-058">
@@ -2081,7 +2081,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-059">
@@ -2099,7 +2099,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-060">
@@ -2117,7 +2117,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-061">
@@ -2135,7 +2135,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-062">
@@ -2153,7 +2153,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-063">
@@ -2171,7 +2171,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-064">
@@ -2189,7 +2189,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-065">
@@ -2207,7 +2207,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-066">
@@ -2225,7 +2225,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-067">
@@ -2243,7 +2243,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-068">
@@ -2261,7 +2261,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-069">
@@ -2279,7 +2279,7 @@
    <ROUTE d="M {x1} {y1} L 439 158 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-070">
@@ -2297,7 +2297,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-071">
@@ -2315,7 +2315,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-072">
@@ -2333,7 +2333,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-073">
@@ -2351,7 +2351,7 @@
    <ROUTE d="M {x1} {y1} L 399 235 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-074">
@@ -2369,7 +2369,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-075">
@@ -2387,7 +2387,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-076">
@@ -2405,7 +2405,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-077">
@@ -2423,7 +2423,7 @@
    <ROUTE d="M {x1} {y1} L 483 273 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-078">
@@ -2441,7 +2441,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-079">
@@ -2459,7 +2459,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-080">
@@ -2477,7 +2477,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-081">
@@ -2495,7 +2495,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-082">
@@ -2513,7 +2513,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-083">
@@ -2531,7 +2531,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-084">
@@ -2549,7 +2549,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-085">
@@ -2567,7 +2567,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-086">
@@ -2585,7 +2585,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-087">
@@ -2603,7 +2603,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-088">
@@ -2621,7 +2621,7 @@
    <ROUTE d="M {x1} {y1} L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-089">
@@ -2639,7 +2639,7 @@
    <ROUTE d="M {x1} {y1} L 106 104 L 103 104 M 99 104 L 96 104 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-090">
@@ -2657,7 +2657,7 @@
    <ROUTE d="M {x1} {y1} L 127 95 L 101 95 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-091">
@@ -2675,7 +2675,7 @@
    <ROUTE d="M {x1} {y1} L 327 104 L 324 104 M 320 104 L 317 104 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
   <OBJ id="pipe-092">
@@ -2693,12 +2693,12 @@
    <ROUTE d="M {x1} {y1} L 348 95 L 322 95 L {x2} {y2}"/>
    <VIEW>
     <TYPE>схема технологическая</TYPE>
-    <REF>ts-1</REF>
+    <REF>technology-1</REF>
    </VIEW>
   </OBJ>
  </OBJS>
  <DOCS>
-  <DOC id="ts">
+  <DOC id="technology">
    <CODE>{CODE}</CODE>
    <SNAME>Принципиальная технологическая схема</SNAME>
    <TYPE>комплект рабочих чертежей</TYPE>
@@ -2709,12 +2709,12 @@
      <TYPE>ведомость</TYPE>
      <FMT>A4</FMT>
     </SHT>
-    <SHT id="ts-1">
+    <SHT id="technology-1">
      <POS>2</POS>
      <SNAME>Принципиальная технологическая схема</SNAME>
      <TYPE>схема технологическая</TYPE>
      <FMT>A2</FMT>
-     <svg tip="TS">
+     <svg tip="SA">
       <g fill="none" stroke="#000000" stroke-width=".30">
        <path d="M35 63l-5 -1.4v2.8Z" fill="#000000"/>
        <path d="M30 342l5 -1.4v2.8Z" fill="#000000"/>

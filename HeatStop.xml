@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<El Name="Арматура запорная фланцевая">
+ <TYPE>арматура</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>IN</PIN>
+ <PIN>OUT</PIN>
+ <svg tip="SA" viewBox="-6 -3 12 6">
+  <Bl Name="Vlv"/>
+  <path d="M-4.6 -2V2 M0 -2V2 M4.6 -2V2" stroke="black" stroke-width=".2" fill="none"/>
+  <circle PIN="IN" cx="-4.6" cy="0" r="0" fill="none"/>
+  <circle PIN="OUT" cx="4.6" cy="0" r="0" fill="none"/>
+ </svg>
+</El>
