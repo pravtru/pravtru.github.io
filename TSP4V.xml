@@ -1,17 +1,17 @@
 ﻿<Bl Name="Термометр сопротивления горизонтальный">
-  <svg version="1.1" width="50mm" height="50mm" viewBox="-25 -25 25 25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" overflow="auto" font-size="3.5" stroke-width="0.4" stroke="black">
+  <svg version="1.1" width="34mm" height="28mm" viewBox="-10 -8 34 28" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" overflow="auto" font-size="3.5" stroke-width="0.4" stroke="black">
     <Bl Name="Font"></Bl>
-    <g id="main" transform="translate(0,0)">
-      <Bl Name="TSP"><Pr bid="position" visibility="hidden"></Pr></Bl>
-      <text id="position" x="5" y="-2" text-anchor="middle" class="text" font-family="gost" font-size="5">2a</text>
+    <g id="main" transform="translate(0,0)" fill="none" stroke="black" stroke-width="0.4">
+      <Bl Name="TSP"><Pr bid="position" visibility="hidden"></Pr><Pr bid="terminals" display="none"/></Bl>
+      <text stroke="none" id="position" x="5" y="-2" text-anchor="middle" class="text" font-family="gost" font-size="5">2a</text>
       <polyline points="10,2 22,2"/>
-      <text id="1" x="18" y="1" text-anchor="middle" class="text" font-family="gost" font-size="3.5">300</text>
+      <text stroke="none" id="1" x="18" y="1" text-anchor="middle" class="text" font-family="gost" font-size="3.5">300</text>
       <polyline points="10,2 15,7 22,7"/>
-      <text id="2" x="18" y="6" text-anchor="middle" class="text" font-family="gost" font-size="3.5">301</text>
+      <text stroke="none" id="2" x="18" y="6" text-anchor="middle" class="text" font-family="gost" font-size="3.5">301</text>
       <polyline points="0,2 -5,5 -5,12 22,12"/>
-      <text id="3" x="18" y="11" text-anchor="middle" class="text" font-family="gost" font-size="3.5">302</text>
+      <text stroke="none" id="3" x="18" y="11" text-anchor="middle" class="text" font-family="gost" font-size="3.5">302</text>
       <polyline points="0,2 -7.5,2 -7.5,17 22,17"/>
-      <text id="4" x="18" y="16" text-anchor="middle" class="text" font-family="gost" font-size="3.5">303</text>
+      <text stroke="none" id="4" x="18" y="16" text-anchor="middle" class="text" font-family="gost" font-size="3.5">303</text>
     </g>
   </svg>
 </Bl>

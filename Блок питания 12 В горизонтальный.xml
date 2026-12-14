@@ -3,17 +3,17 @@
     <Bl name="Font"></Bl>
     <g id="main" transform="translate(0,0)">
       <rect x="0" y="0" width="15" height="15"/>
-      <text id="position" x="7.5" y="-1.5" text-anchor="middle" class="text" font-family="gost" font-size="5">G2</text>
+      <text stroke="none" id="position" x="7.5" y="-1.5" text-anchor="middle" class="text" font-family="gost" font-size="5">G2</text>
       <g transform="translate(0,2.5)">
         <rect x="5" y="0" width="5" height="10"/>
-        <text id="terminal block" x="8.75" y="5" text-anchor="middle" class="text" font-family="gost" font-size="3.5" transform="rotate(-90,8.75,5)">12В</text>
+        <text stroke="none" id="terminal block" x="8.75" y="5" text-anchor="middle" class="text" font-family="gost" font-size="3.5" transform="rotate(-90,8.75,5)">12В</text>
         <g transform="translate(0,0)">
             <rect x="0" y="0" width="5" height="5"/>
-            <text id="1" x="2.5" y="3.75" text-anchor="middle" class="text" font-family="gost" font-size="5">+</text>
+            <text stroke="none" id="1" x="2.5" y="3.75" text-anchor="middle" class="text" font-family="gost" font-size="5">+</text>
         </g>
         <g transform="translate(0,5)">
             <rect x="0" y="0" width="5" height="5"/>
-            <text id="2" x="2.5" y="3.75" text-anchor="middle" class="text" font-family="gost" font-size="5">-</text>
+            <text stroke="none" id="2" x="2.5" y="3.75" text-anchor="middle" class="text" font-family="gost" font-size="5">-</text>
         </g>
       </g>
     </g>

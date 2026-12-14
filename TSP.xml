@@ -1,11 +1,16 @@
 ﻿<Bl Name="Термометр сопротивления горизонтальный">
-  <svg version="1.1" width="420mm" height="297mm" viewBox="0 0 420 297" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" overflow="auto" font-size="3.5" stroke-width="0.4" stroke="black">
+  <svg version="1.1" width="24mm" height="16mm" viewBox="-7 -8 24 16" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" overflow="auto" font-size="3.5" stroke-width="0.4" stroke="black">
     <Bl Name="Font"></Bl>
     <g id="main" transform="translate(0,0)">
-      <rect x="0" y="0" width="10" height="4"/>
-      <polyline points="-3,-2 0,-2 10,6"/>
-      <text x="-1.5" y="-3" text-anchor="middle" class="text" font-family="gost" font-size="3.5">°C</text>
-      <text id="position" x="5" y="-2" text-anchor="middle" class="text" font-family="gost" font-size="5">2a</text>
+      <rect fill="none" stroke="black" stroke-width="0.4" x="0" y="0" width="10" height="4"/>
+      <polyline fill="none" stroke="black" stroke-width="0.4" points="-3,-2 0,-2 10,6"/>
+      <text stroke="none" x="-1.5" y="-3" text-anchor="middle" class="text" font-family="gost" font-size="3.5">°C</text>
+      <text stroke="none" id="position" x="5" y="-2" text-anchor="middle" class="text" font-family="gost" font-size="5">2a</text>
+      <g id="terminals" fill="none" stroke="#000000" stroke-width="0.2">
+        <path d="M-5,2 H0 M10,2 H15"/>
+        <Bl Name="XT1"><Pr bid="1" transform="translate(-5 2)"/><Pr bid="2" id="pin1">1</Pr></Bl>
+        <Bl Name="XT1"><Pr bid="1" transform="translate(15 2)"/><Pr bid="2" id="pin2">2</Pr></Bl>
+      </g>
     </g>
   </svg>
 </Bl>

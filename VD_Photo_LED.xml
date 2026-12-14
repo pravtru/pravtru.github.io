@@ -1,16 +1,15 @@
-<Bl Name="Фото- и светодиод">
+<Bl Name="Светодиод">
 
-<svg viewBox="-4 -10 28 18" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-4 -14 28 22" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
  <g transform="translate(0 0) rotate(0 0 0)">
-  <text font-size="3.65" x="10" y="-8" text-anchor="middle" class="text" font-family="gost">VD13</text>
-  <line x1="0" y1="0" x2="5" y2="0" stroke="#000000" stroke-width="0.2"/>
+  <text font-size="3.65" x="3" y="-9" text-anchor="middle" class="text" font-family="gost">VD13</text>
+  <line x1="0" y1="0" x2="8" y2="0" stroke="#000000" stroke-width="0.2"/>
   <circle cx="10" cy="0" r="5" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polygon points="8,-2.5 8,2.5 12,0" fill="none" stroke="#000000" stroke-width="0.2"/>
   <line x1="12" y1="-2.5" x2="12" y2="2.5" stroke="#000000" stroke-width="0.2"/>
-  <line x1="15" y1="0" x2="20" y2="0" stroke="#000000" stroke-width="0.2"/>
-  <line x1="9" y1="-6" x2="12" y2="-9" stroke="#000000" stroke-width="0.2"/>
-  <line x1="12" y1="-5" x2="15" y2="-8" stroke="#000000" stroke-width="0.2"/>
+  <line x1="12" y1="0" x2="20" y2="0" stroke="#000000" stroke-width="0.2"/>
+  <path d="M 9,-6 L 13,-10 M 11.5,-10 L 13,-10 L 13,-8.5 M 12,-5 L 16,-9 M 14.5,-9 L 16,-9 L 16,-7.5" fill="none" stroke="#000000" stroke-width="0.2"/>
  </g>
 </svg>
 

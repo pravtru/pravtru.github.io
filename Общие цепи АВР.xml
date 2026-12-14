@@ -4,7 +4,6 @@
  <Bl0 Name="Font"></Bl0>
  <g transform="translate(0 0) rotate(0 0 0)">
   <g transform="translate(50 60)"><Bl Name="PLC_Rele"><Pr bid="1">A1</Pr></Bl></g>
-  <g transform="translate(50 10)"><Bl Name="UPS"><Pr bid="1">G1</Pr></Bl></g>
 </g>
 </svg>
 

@@ -1,17 +1,19 @@
 <Bl Name="Кнопка с возвратом повторным нажатием">
 
-<svg viewBox="-4 -18 23 23" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-4 -18 23 24" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
  <g transform="translate(0 0) rotate(0 0 0)">
   <text font-size="3.65" x="7.5" y="-9" stroke-width="0" text-anchor="middle" class="text" font-family="gost">SB5</text>
   <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="0.2"/>
   <line x1="4" y1="0" x2="10" y2="-3.5" stroke="#000000" stroke-width="0.2"/>
-  <line x1="10" y1="0" x2="15" y2="0" stroke="#000000" stroke-width="0.2"/>
+  <circle cx="10.6" cy="0" r="0.6" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <line x1="11.2" y1="0" x2="15" y2="0" stroke="#000000" stroke-width="0.2"/>
   <line x1="4" y1="-8" x2="10" y2="-8" stroke="#000000" stroke-width="0.2"/>
   <line x1="4" y1="-8" x2="4" y2="-6" stroke="#000000" stroke-width="0.2"/>
   <line x1="10" y1="-8" x2="10" y2="-6" stroke="#000000" stroke-width="0.2"/>
-  <path d="M13,-11 a4,4 0 1 1 -1,-2" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polygon points="12,-14 14,-14 13,-11.5" fill="#000000"/>
+  <path d="M7,-8 V-6 L5.7,-4.8 7,-3.6 V-1.75" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <Bl Name="XT1"><Pr bid="1" transform="translate(0 0)"/><Pr bid="2" id="3">1</Pr></Bl>
+  <Bl Name="XT1"><Pr bid="1" transform="translate(15 0)"/><Pr bid="2" id="4">2</Pr></Bl>
  </g>
 </svg>
 
