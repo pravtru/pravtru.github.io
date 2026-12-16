@@ -1,0 +1,9 @@
+<El Name="Задвижка насосной группы">
+ <TYPE>арматура</TYPE>
+ <SNAME>Задвижка</SNAME><UNIT>шт</UNIT>
+ <PRM>Тип и размер по технологической части проекта</PRM>
+ <svg tip="SA" viewBox="-4 -2 8 4" xmlns="http://www.w3.org/2000/svg">
+  <Bl Name="Vlv"/>
+  <circle cx="-4" cy="0" r="0" PIN="L"/><circle cx="4" cy="0" r="0" PIN="R"/>
+ </svg>
+</El>

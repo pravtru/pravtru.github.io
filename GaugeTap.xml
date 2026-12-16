@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<El Name="Отборное устройство давления">
+ <!-- Согласовано для К1–К11, Т2, Т4, Т2.1, Т1.2, Т2.2, Т94.1 и В1. Манометр размещается отдельно. -->
+ <TYPE>арматура</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>IN</PIN>
+ <PIN>OUT</PIN>
+ <svg tip="SA" viewBox="-4 -9 8 17">
+  <path d="M0 7 V2.6 M0 -2.6 V-8" stroke="black" stroke-width=".2" fill="none"/>
+  <g transform="rotate(90) scale(0.65 0.85)">
+   <Bl Name="Vlv"/>
+  </g>
+  <path d="M0 0 L2.6 -0.85 V0.85 Z" fill="white" stroke="black" stroke-linejoin="round" stroke-width=".22"/>
+  <circle PIN="IN" cx="0" cy="7" r="0" fill="none"/>
+  <circle PIN="OUT" cx="0" cy="-8" r="0" fill="none"/>
+ </svg>
+</El>

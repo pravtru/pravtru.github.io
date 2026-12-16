@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<El Name="Первичный преобразователь расхода">
+ <!--Согласован для К14.1, К14.2 и К14.3. Только SA. IN и OUT — трубопровод. Тип выходного сигнала не задан.-->
+ <TYPE>прибор</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>IN</PIN>
+ <PIN>OUT</PIN>
+ <svg tip="SA" viewBox="-8 -8 16 16">
+  <Bl Name="PriborSA">
+   <Pr bid="2">FE</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+  <circle PIN="IN" cx="-5" cy="0" r="0" fill="none"/>
+  <circle PIN="OUT" cx="5" cy="0" r="0" fill="none"/>
+ </svg>
+</El>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<El Name="Бак расширительный мембранный">
+ <!--Вид SA согласован пользователем для К12. Вид TS не предусмотрен.-->
+ <TYPE>агрегат</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>WATER</PIN>
+ <svg tip="SA" viewBox="-15 -24 30 48">
+  <path stroke-width=".5" d="M-10 -10 C-10 -23 10 -23 10 -10 L10 8 C10 21 -10 21 -10 8 Z" fill="white" stroke="#000000" />
+  <path stroke-width=".5" d="M-10 0 C-5 -6 5 6 10 0" fill="none" stroke="#000000" />
+  <path stroke-width=".5" d="M0 17.75 V22" fill="none" stroke="#000000" />
+  <circle PIN="WATER" cx="0" cy="22" r="0" fill="none" />
+ </svg>
+</El>
