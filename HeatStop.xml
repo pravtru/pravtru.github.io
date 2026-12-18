@@ -6,7 +6,7 @@
  <PIN>OUT</PIN>
  <svg tip="SA" viewBox="-6 -3 12 6">
   <Bl Name="Vlv"/>
-  <path d="M-4.6 -2V2 M0 -2V2 M4.6 -2V2" stroke="black" stroke-width=".2" fill="none"/>
+  <path d="M-4.6 -2.4V2.4 M0 -2.4V2.4 M4.6 -2.4V2.4" stroke="black" stroke-width=".3" fill="none"/>
   <circle PIN="IN" cx="-4.6" cy="0" r="0" fill="none"/>
   <circle PIN="OUT" cx="4.6" cy="0" r="0" fill="none"/>
  </svg>

@@ -2219,6 +2219,9 @@
    <QTY>1</QTY>
   </OBJ>
   <!-- ТХ1.1.dwg, лист 3. Узлы сети, точки отбора и границы не входят в спецификацию.
+       OUTLET на подаче ссылается на обратный вывод того же потребителя через return.
+       supplySize и returnSize задают наружный диаметр и толщину стенки в мм.
+       Для Т2.3–Т2.8 размер ветвей не указан. Ø57×3,0 относится к общему участку Т2.2.
        Пересечение без общего REF не является соединением. Номера контуров по легенде листа.
        На отводах к К3 в исходнике стоит Т2.1, по принадлежности к котловому контуру это Т2.
        Выводы котла слева направо на схеме: SAF1 и SAF2 сверху, D1…D4 снизу. -->
@@ -2424,11 +2427,11 @@
   <OBJ id="boi1-node-k4-gauge-common"><SNAME>Т1.2 · отбор давления · Манометр на общем трубопроводе насосов К4, справа на схеме</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k4-therm-common-right"><SNAME>Т1.2 · измерение температуры · Термометр показывающий на общем трубопроводе насосов К4, справа на схеме</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k4-return"><SNAME>Т2.2 · сбор от контуров №1–3</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t1-3"><SNAME>Т1.3 · подача в технологический контур №1</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-t1-3"><SNAME>Т1.3 · подача в технологический контур №1</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t2-3" name="Технология, контур №1" supplySize="42,3×3,2"/></OBJ>
   <OBJ id="boi1-node-t2-3"><SNAME>Т2.3 · возврат из технологического контура №1</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t1-4"><SNAME>Т1.4 · подача в технологический контур №2</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-t1-4"><SNAME>Т1.4 · подача в технологический контур №2</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t2-4" name="Технология, контур №2" supplySize="42,3×3,2"/></OBJ>
   <OBJ id="boi1-node-t2-4"><SNAME>Т2.4 · возврат из технологического контура №2</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t1-5"><SNAME>Т1.5 · подача в технологический контур №3</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-t1-5"><SNAME>Т1.5 · подача в технологический контур №3</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t2-5" name="Технология, контур №3" supplySize="42,3×3,2"/></OBJ>
   <OBJ id="boi1-node-t2-5"><SNAME>Т2.5 · возврат из технологического контура №3</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k5-left"><SNAME>Т1.2 · левый коллектор k5</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k5-right"><SNAME>Т1.2 · правый коллектор k5</SNAME><TPL>HeatPipePoint</TPL></OBJ>
@@ -2445,15 +2448,15 @@
   <OBJ id="boi1-node-k5-gauge-common"><SNAME>Т1.2 · отбор давления · Манометр на общем трубопроводе насосов К5, справа на схеме</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k5-therm-common-right"><SNAME>Т1.2 · измерение температуры · Термометр показывающий на общем трубопроводе насосов К5, справа на схеме</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k5-return"><SNAME>Т2.2 · сбор от контуров №4–6</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t1-6"><SNAME>Т1.6 · подача в технологический контур №4</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-t1-6"><SNAME>Т1.6 · подача в технологический контур №4</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t2-6" name="Технология, контур №4" supplySize="42,3×3,2"/></OBJ>
   <OBJ id="boi1-node-t2-6"><SNAME>Т2.6 · возврат из технологического контура №4</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t1-7"><SNAME>Т1.7 · подача в технологический контур №5</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-t1-7"><SNAME>Т1.7 · подача в технологический контур №5</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t2-7" name="Технология, контур №5" supplySize="42,3×3,2"/></OBJ>
   <OBJ id="boi1-node-t2-7"><SNAME>Т2.7 · возврат из технологического контура №5</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t1-8"><SNAME>Т1.8 · подача в технологический контур №6</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-t1-8"><SNAME>Т1.8 · подача в технологический контур №6</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t2-8" name="Технология, контур №6" supplySize="42,3×3,2"/></OBJ>
   <OBJ id="boi1-node-t2-8"><SNAME>Т2.8 · возврат из технологического контура №6</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-t3-therm"><SNAME>Т3 · измерение температуры · Термометр показывающий на подающем трубопроводе ГВС Т3</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t3"><SNAME>Т3 · подача ГВС</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-t1-1"><SNAME>Т1.1 · подача в систему отопления</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-t3"><SNAME>Т3 · подача ГВС</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t4" name="Система ГВС" supplySize="48×3,0" returnSize="48×3,0"/></OBJ>
+  <OBJ id="boi1-node-t1-1"><SNAME>Т1.1 · подача в систему отопления</SNAME><TPL>HeatPipePoint</TPL><OUTLET return="boi1-node-t2-1" name="Система отопления" supplySize="108×4,0" returnSize="108×4,0"/></OBJ>
   <OBJ id="boi1-node-k6-left"><SNAME>Т4 · левый коллектор k6</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k6-right"><SNAME>Т4 · правый коллектор k6</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k6-upper-drain"><SNAME>Т4 · сливной отвод · Запорный клапан на нижнем отводе в обвязке насоса К6, верхняя ветвь на схеме</SNAME><TPL>HeatPipePoint</TPL></OBJ>

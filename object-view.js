@@ -226,6 +226,11 @@ async function drawing(view, parent, label, tip, scope={}) {
 
   area.innerHTML=xml(svg);
   const rendered=area.querySelector('svg');
+  const height=Number(scope.SA_HEIGHT??values.SA_HEIGHT);
+  if(tip==='SA'&&height>0&&Number.isFinite(height)){
+   const {x,width}=rendered.viewBox.baseVal;
+   rendered.setAttribute('viewBox',`${x} ${-height/2-6} ${width} ${height+7}`);
+  }
   await layoutInstruments(rendered);
   const markup=xml(rendered);
   const details=el('details',null,card);el('summary','SVG',details);el('pre',markup,details);
@@ -241,6 +246,7 @@ async function render() {
   const label=el('label',v.getAttribute('name'),form);const opts=children(v,'opt');const input=el(opts.length?'select':'input',null,label,'form-control');
   if(opts.length)for(const o of opts){const option=el('option',o.getAttribute('name'),input);option.value=o.getAttribute('value');}
   else {input.type=v.getAttribute('type')==='i'?'number':'text';for(const a of ['min','max'])if(v.hasAttribute(a))input.setAttribute(a,v.getAttribute(a));}
+  if(v.getAttribute('id')==='SA_HEIGHT')input.step='any';
   input.setAttribute('aria-label',v.getAttribute('name'));input.value=values[v.getAttribute("id")];input.addEventListener('change',async()=>{values[v.getAttribute("id")]=input.value;await render();});
  }}
  for(const v of vars.filter(v=>v.getAttribute('device')==='true')){
@@ -273,6 +279,8 @@ async function render() {
    if(!children(o,'VIEW').some(v=>text(v,'TYPE')===type)||!text(o,'TPL'))continue;
    const typical=await load(text(o,'TPL')),m=await material(o);
    const scope={...values,POS:text(o,'POS'),SNAME:text(m,'SNAME'),MARK:text(m,'MARK'),QTY:text(m,'QTY'),UNIT:text(m,'UNIT')};
+   const height=children(typical,'var').find(v=>v.getAttribute('id')==='SA_HEIGHT');
+   if(height)scope.SA_HEIGHT=text(o,'SA_HEIGHT')||height.getAttribute('default');
    if(text(o,'PINS'))scope.pins=text(o,'PINS');
    if(text(o,'LAYOUT'))scope.device_layout=text(o,'LAYOUT');
    const positions=new Set([o,...o.querySelectorAll('OBJ')].map(n=>text(n,'POS')).filter(Boolean));

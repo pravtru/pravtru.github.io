@@ -5,13 +5,12 @@
  <UNIT>шт</UNIT>
  <PIN>IN</PIN>
  <PIN>OUT</PIN>
- <svg tip="SA" viewBox="-4 -9 8 17">
-  <path d="M0 7 V2.6 M0 -2.6 V-8" stroke="black" stroke-width=".2" fill="none"/>
-  <g transform="rotate(90) scale(0.65 0.85)">
+ <svg tip="SA" viewBox="-4 -4 8 8">
+  <g transform="rotate(90) scale(0.65 0.70833333)">
    <Bl Name="Vlv"/>
   </g>
   <path d="M0 0 L2.6 -0.85 V0.85 Z" fill="white" stroke="black" stroke-linejoin="round" stroke-width=".22"/>
-  <circle PIN="IN" cx="0" cy="7" r="0" fill="none"/>
-  <circle PIN="OUT" cx="0" cy="-8" r="0" fill="none"/>
+  <circle PIN="IN" cx="0" cy="2.6" r="0" fill="none"/>
+  <circle PIN="OUT" cx="0" cy="-2.6" r="0" fill="none"/>
  </svg>
 </El>
