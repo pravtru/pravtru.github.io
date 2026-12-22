@@ -2507,7 +2507,7 @@
   <OBJ id="boi1-node-b1-right"><SNAME>В1 · начало байпаса водомера</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-b1-left"><SNAME>В1 · конец байпаса водомера</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-b1-fill"><SNAME>В1 · разделение подпитки котлового и сетевых контуров</SNAME><TPL>HeatPipePoint</TPL></OBJ>
-  <OBJ id="boi1-node-b1"><SNAME>В1 · ввод исходной воды</SNAME><TPL>HeatPipePoint</TPL></OBJ>
+  <OBJ id="boi1-node-b1"><SNAME>В1 · ввод исходной воды</SNAME><TPL>HeatPipePoint</TPL><INLET name="Холодное водоснабжение"/></OBJ>
   <OBJ id="boi1-node-b1-gauge-right"><SNAME>В1 · отбор давления · Манометр на вводе исходной воды В1 перед фильтром, справа на схеме</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-b1-gauge-left"><SNAME>В1 · отбор давления · Манометр на вводе исходной воды В1 после фильтра, слева на схеме</SNAME><TPL>HeatPipePoint</TPL></OBJ>
   <OBJ id="boi1-node-k8-in"><SNAME>Т94.1 · вход группы К8</SNAME><TPL>HeatPipePoint</TPL></OBJ>

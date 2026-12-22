@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThermalPatterns>
+  <!-- В refs записаны локальные окончания id из data/objects/OBJ-....xml.
+       Число экземпляров берётся из QTY либо по одному на каждую отдельную позицию.
+       Варианты показывают основные контуры, без дублирования позиций из разных редакций. -->
+  <pattern id="OBJ-0122" name="ИТП · Магнит, Надым" document="25/2022-АТМ" source="network" filter="true">
+    <note>Общий контур отопления и вентиляции с подмесом, два насоса отопления и один насос ГВС. Учёт на обеих линиях.</note>
+    <part role="meter" refs="32 35"/>
+    <part role="sensors" refs="31 33 34 36"/>
+    <branch use="combined" mode="bypass">
+      <part role="pump" refs="8 11"/>
+      <part role="valve" refs="43"/>
+    </branch>
+    <branch use="dhw" mode="single">
+      <part role="pump" refs="12"/>
+      <part role="valve" refs="42"/>
+    </branch>
+  </pattern>
+  <pattern id="OBJ-0249" name="ИТП · ЯРГЕО, Надым" document="59/2017-АТМ" source="network" filter="true">
+    <note>Зависимое отопление с перемычкой и обратным клапаном. Одноступенчатая ГВС с рециркуляцией.</note>
+    <part role="meter" refs="49 50"/>
+    <part role="sensors" refs="47 48 51 52"/>
+    <branch use="heating" mode="bypass">
+      <part role="pump" refs="59 60"/>
+      <part role="valve" refs="57"/>
+    </branch>
+    <branch use="dhw" mode="single">
+      <part role="pump" refs="61"/>
+      <part role="valve" refs="58"/>
+    </branch>
+  </pattern>
+  <pattern id="OBJ-0220" name="ИТП · Амикан, отопление" document="63/2017-АТМ" source="network" filter="true">
+    <note>Фрагмент ИТП с одним насосом отопления и двумя расходомерами. Показан узел подмеса с клапаном на подаче. Открытая ГВС в этот образец не входит.</note>
+    <part role="meter" refs="43 44"/>
+    <part role="sensors" refs="41 42 45 46"/>
+    <branch use="combined" mode="bypass">
+      <part role="pump" refs="50"/>
+      <part role="valve" refs="67"/>
+    </branch>
+  </pattern>
+  <pattern id="OBJ-0436" name="Теплопункт · Конкордия, АБК" document="125_06-1-ТЭ.СО" source="network" filter="true">
+    <note>Отдельные теплообменники отопления, вентиляции и ГВС. На первых двух контурах по два насоса, на ГВС один.</note>
+    <part role="filter" refs="1.259"/>
+    <part role="meter" refs="1.260"/>
+    <branch use="heating" mode="exchange">
+      <part role="exchanger" refs="1.253"/>
+      <part role="pump" refs="1.249" qty="2"/>
+      <part role="valve" refs="1.269"/>
+    </branch>
+    <branch use="air" mode="exchange">
+      <part role="exchanger" refs="1.254"/>
+      <part role="pump" refs="1.250" qty="2"/>
+      <part role="valve" refs="1.270"/>
+    </branch>
+    <branch use="dhw" mode="single">
+      <part role="exchanger" refs="1.255"/>
+      <part role="pump" refs="1.251"/>
+      <part role="valve" refs="1.268"/>
+    </branch>
+  </pattern>
+  <pattern id="OBJ-0128" name="Теплопункт · Автотор" document="14-220-з-19-РД-ТМ" source="network" filter="true">
+    <note>Узел со стороны тепловой сети. В каждом контуре два параллельных теплообменника и два насоса. Показаны основные ветви без детализации привода арматуры.</note>
+    <part role="filter" refs="1749"/>
+    <part role="meter" refs="1740"/>
+    <branch use="heating" mode="exchange">
+      <part role="exchanger" refs="1735" qty="2"/>
+      <part role="pump" refs="1737" qty="2"/>
+    </branch>
+    <branch use="dhw" mode="single">
+      <part role="exchanger" refs="1736" qty="2"/>
+      <part role="pump" refs="1738" qty="2"/>
+    </branch>
+  </pattern>
+  <pattern id="OBJ-0097" name="Котельная · Кемерово" document="014.ИК_43.С.ПД_ТМ" source="boilers" filter="true">
+    <note>Три котла, по одному сдвоенному насосному агрегату на котёл. Раздельные группы по два теплообменника на теплосеть и ГВС. Каждый насосный агрегат изображён одним знаком.</note>
+    <part role="boiler" refs="224" qty="3"/>
+    <part role="primaryPump" refs="226" qty="3"/>
+    <part role="filter" refs="254" qty="2"/>
+    <branch use="network" mode="exchange">
+      <part role="exchanger" refs="227" qty="2"/>
+      <part role="pump" refs="229" qty="2"/>
+    </branch>
+    <branch use="dhw" mode="single">
+      <part role="exchanger" refs="228" qty="2"/>
+      <part role="pump" refs="230" qty="2"/>
+    </branch>
+  </pattern>
+</ThermalPatterns>

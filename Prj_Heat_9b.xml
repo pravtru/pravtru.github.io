@@ -387,7 +387,7 @@
    </TO>
    <MED>вода сетевая</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">WSW</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-010">
    <TYPE>труба</TYPE>
@@ -1031,9 +1031,8 @@
       <CAPTION ref="item-3-8">Опция</CAPTION>
       <PORTS side="left">pipe-point-001 pipe-point-002</PORTS>
       <PORTS side="right" name="Отопление">pipe-point-019 pipe-point-020</PORTS>
-      <ACROSS>item-1-7 pipe-053:2</ACROSS>
-      <ACROSS>pipe-053:2 pipe-point-003</ACROSS>
-      <DOWN>pipe-052:1 pipe-053:1</DOWN>
+      <ACROSS>pipe-052:2 pipe-point-003</ACROSS>
+      <DOWN>pipe-053:1 pipe-052:1</DOWN>
       <DOWN>pipe-point-007 pipe-point-008</DOWN>
       <DOWN>pipe-point-013 pipe-point-010</DOWN>
       <DOWN>pipe-point-011 item-4-1</DOWN>

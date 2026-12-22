@@ -417,6 +417,7 @@
   <OBJ id="pipe-point-023">
    <SNAME>В1 · холодная вода</SNAME>
    <TPL>HeatPipePoint</TPL>
+   <INLET name="Холодное водоснабжение"/>
   </OBJ>
   <OBJ id="pipe-point-024">
    <SNAME>Т4 · циркуляция ГВС</SNAME>
@@ -572,7 +573,7 @@
    </TO>
    <MED>вода сетевая</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#FF0000">SE</RUN>
+   <RUN stroke="#FF0000">E</RUN>
   </OBJ>
   <OBJ id="pipe-007">
    <TYPE>труба</TYPE>
@@ -586,7 +587,7 @@
    </TO>
    <MED>вода сетевая</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#FF0000">ESE</RUN>
+   <RUN stroke="#FF0000">SE</RUN>
   </OBJ>
   <OBJ id="pipe-008">
    <TYPE>труба</TYPE>
@@ -600,7 +601,7 @@
    </TO>
    <MED>вода сетевая</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">WNE</RUN>
+   <RUN stroke="#0000FF">NE</RUN>
   </OBJ>
   <OBJ id="pipe-009">
    <TYPE>труба</TYPE>
@@ -628,7 +629,7 @@
    </TO>
    <MED>вода сетевая</MED>
    <TRUST>предположение</TRUST>
-   <RUN stroke="#0000FF">ENE</RUN>
+   <RUN stroke="#0000FF">E</RUN>
   </OBJ>
   <OBJ id="pipe-011">
    <TYPE>труба</TYPE>
@@ -726,7 +727,7 @@
    </TO>
    <MED>вода сетевая</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">ENE</RUN>
+   <RUN stroke="#0000FF">E</RUN>
   </OBJ>
   <OBJ id="pipe-018">
    <TYPE>труба</TYPE>
@@ -1020,7 +1021,7 @@
    </TO>
    <MED>вода горячая</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">WNW</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-039">
    <TYPE>труба</TYPE>
@@ -1062,7 +1063,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">ENW</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-042">
    <TYPE>труба</TYPE>
@@ -1132,7 +1133,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-047">
    <TYPE>труба</TYPE>
@@ -1174,7 +1175,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-050">
    <TYPE>труба</TYPE>
@@ -1206,6 +1207,7 @@
   </OBJ>
   <OBJ id="pipe-052">
    <TYPE>труба</TYPE>
+   <SNAME>В1</SNAME>
    <FROM>
     <REF>pipe-point-023</REF>
     <PIN>1</PIN>
@@ -1216,7 +1218,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-053">
    <TYPE>труба</TYPE>
@@ -1938,30 +1940,22 @@
      <TYPE>схема технологическая</TYPE>
      <CIRCUITS>
       <TITLE>Блочный тепловой пункт · ОГ-С2-НН</TITLE>
-      <CAPTION ref="item-2-17">Подпитка</CAPTION>
-      <PORTS side="left">pipe-point-001 pipe-point-023 pipe-point-002</PORTS>
+      <CAPTION ref="pipe-087">Подпитка</CAPTION>
+      <PORTS side="left">pipe-point-001 pipe-point-002</PORTS>
       <PORTS side="right" name="Горячее водоснабжение">pipe-point-022 pipe-point-024</PORTS>
+      <PORTS side="right">pipe-point-023</PORTS>
       <PORTS side="right" name="Отопление">pipe-point-040 pipe-point-041</PORTS>
-      <ACROSS>item-4-2 pipe-100:2</ACROSS>
-      <ACROSS>pipe-100:2 pipe-point-007</ACROSS>
-      <ACROSS>item-2-6 pipe-102:2</ACROSS>
-      <ACROSS>pipe-102:2 pipe-point-025</ACROSS>
+      <ACROSS>pipe-099:2 pipe-point-007</ACROSS>
+      <ACROSS>pipe-101:2 pipe-point-025</ACROSS>
       <ACROSS>item-2-7 item-2-20</ACROSS>
       <ACROSS>item-4-3 item-4-20</ACROSS>
-      <ACROSS>item-4-22 pipe-038:1</ACROSS>
-      <ACROSS>pipe-010:1 pipe-017:1</ACROSS>
-      <ACROSS>pipe-041:1 pipe-038:1</ACROSS>
       <DOWN>pipe-100:1 pipe-099:1</DOWN>
       <DOWN>pipe-102:1 pipe-101:1</DOWN>
       <DOWN>pipe-point-014 item-4-16</DOWN>
       <DOWN>pipe-point-010 item-4-17</DOWN>
       <DOWN>pipe-point-016 item-4-16</DOWN>
-      <DOWN>pipe-point-018 pipe-041:2</DOWN>
       <DOWN>pipe-point-030 item-2-19</DOWN>
       <DOWN>pipe-point-032 pipe-point-033</DOWN>
-      <DOWN>item-1-1 pipe-100:1</DOWN>
-      <DOWN>item-1-1 item-4-6</DOWN>
-      <DOWN>pipe-041:2 item-4-10</DOWN>
       <DOWN>item-4-10 pipe-point-004</DOWN>
       <DOWN>pipe-point-027 item-2-14</DOWN>
       <DOWN>pipe-point-034 item-2-14</DOWN>
@@ -1969,11 +1963,11 @@
       <DOWN>item-2-9 item-2-24</DOWN>
       <DOWN>pipe-point-020 pipe-point-004</DOWN>
       <DOWN>item-2-8 item-2-14</DOWN>
-      <ACROSS>item-4-22 pipe-041:1</ACROSS>
       <DOWN>pipe-point-024 pipe-point-023</DOWN>
       <DOWN>pipe-point-023 pipe-point-040</DOWN>
       <DOWN>pipe-point-023 pipe-101:1</DOWN>
       <DOWN>pipe-point-023 pipe-102:1</DOWN>
+      <ACROSS>pipe-point-006 pipe-point-003</ACROSS>
      </CIRCUITS>
     </SHT>
    </SHTS>

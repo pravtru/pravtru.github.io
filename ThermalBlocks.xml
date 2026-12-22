@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThermalBlocks version="4">
+  <block id="header" name="Общий коллектор котлов" sp="89 пп. 10.4.13, 10.5.4, 15.42" flow="PI TI"/>
+  <!-- По ходу воды. PI и TI обозначают местные приборы.
+       PIT и TIT совмещают местную индикацию и передачу сигнала.
+       Передачу назначают по функции точки. Для параллельных аппаратов сигнал регулирования общий.
+       Stop — запорная арматура выбранного исполнения. -->
+  <block id="boiler-out" name="Выход водогрейного котла" sp="89 пп. 10.2.3, 10.2.13, 10.4.9, 10.5.1, 10.6.7–8, 15.9, 15.42" flow="Relief PIT TIT Stop"/>
+  <block id="boiler-in" name="Вход водогрейного котла" sp="89 пп. 10.4.9, 10.5.1, 10.6.7, 15.9, 15.12; 373 и 281 п. 12.8" flow="Stop Flow PI TI"/>
+  <block id="pump" name="Циркуляционный насос" sp="510 пп. 8.4.5, 8.4.7, 12.13; 89 пп. 10.4.9, 10.4.13, 10.6.5, 15.52; 373 и 281 п. 12.10" flow="Stop PI HeatPump PI HeatCheck Stop"/>
+  <block id="hx-in" name="Вход водоподогревателя" sp="510 пп. 8.4.5, 12.13; 89 пп. 10.4.13, 10.5.4, 15.53; 373 и 281 п. 12.11" flow="Stop PI TI"/>
+  <block id="hx-out" name="Выход водоподогревателя" sp="510 пп. 8.4.5, 12.13; 89 пп. 10.4.13, 10.5.4, 15.53; 373 и 281 п. 12.11" flow="TI PI Stop"/>
+  <block id="inlet" name="Ввод подачи" sp="510 пп. 8.4.5, 8.5.13, 12.12, 12.16; 124 пп. 10.17, 14.14" flow="PI Stop PI HeatFilter TIT PIT"/>
+  <block id="source" name="Подача котельной" sp="89 пп. 10.4.13, 10.5.1, 10.5.4, 10.6.1" flow="Stop PI TI"/>
+  <block id="return" name="Обратный трубопровод" sp="510 пп. 8.4.5, 12.3, 12.12, 12.16" flow="PIT TIT Stop PI"/>
+  <block id="filter" name="Фильтр" sp="510 пп. 8.5.13, 12.12; 124 п. 14.14" flow="PI HeatFilter PI"/>
+  <block id="meter" name="Расходомер немеханический" sp="510 п. 12.12" flow="PI Flow PI"/>
+  <block id="control" name="Регулирование" sp="510 пп. 12.3, 12.12" flow="PI HeatControl PI"/>
+  <block id="differential" name="Регулирование перепада давления" sp="510 пп. 12.3, 12.12" flow="PI HeatDifferential PI"/>
+  <block id="makeup" name="Подпитка из Т2" sp="510 пп. 5.10, 12.7, 12.12" flow="Stop PI HeatFilter PI Flow PI"/>
+  <block id="injection" name="Подача подпитки" sp="510 пп. 8.4.7, 12.3" flow="HeatSolenoid HeatCheck"/>
+  <block id="expansion" name="Присоединение расширительной системы" sp="510 пп. 8.6.1–2, 8.6.5–8" flow="PI Relief"/>
+  <block id="mix" name="Трёхходовой смеситель" sp="510 пп. 8.4.7, 12.3, 12.12, 12.16" flow="PI HeatMix PI TIT"/>
+  <block id="bypass" name="Подмес через перемычку" sp="510 пп. 8.4.7, 12.3, 12.12, 12.16" flow="PI TIT"/>
+  <block id="water" name="В1 перед подогревателем ГВС" sp="510 пп. 5.14, 8.4.7, 8.5.13, 8.6.7–8, 12.12" flow="Stop PI HeatFilter PI HeatCheck Relief"/>
+  <block id="supply" name="Подача потребителю" sp="510 пп. 8.4.5, 12.3, 12.12, 12.16; 124 п. 15.23" flow="Stop PIT"/>
+  <block id="back" name="Возврат от потребителя" sp="510 пп. 8.4.5, 8.4.9, 12.3, 12.12, 12.16; 124 п. 15.23" flow="TIT PIT Flush Stop"/>
+  <block id="hx-protected" name="Вход параллельного подогревателя" sp="510 пп. 8.4.5, 8.6.7–8, 12.13" flow="Stop Relief PI TI"/>
+  <block id="hx-regulated" name="Регулирование температуры на выходе одиночного подогревателя" sp="510 пп. 5.14, 12.3, 12.13, 12.16" flow="TIT PI Stop"/>
+  <block id="boiler-makeup" name="Подпитка котельной подготовленной водой" sp="89 пп. 10.6.4, 11.26–27" flow="HeatSolenoid HeatCheck Stop"/>
+  <block id="weather" name="Температура наружного воздуха" sp="510 п. 12.3" flow="TE"/>
+  <block id="source-filter" name="Подача котельной с грязевиком" sp="89 пп. 10.4.13, 10.5.1, 10.5.4" flow="Stop PI HeatFilter PI TI"/>
+  <block id="source-return" name="Обратный коллектор котельной" sp="89 пп. 10.4.13, 10.5.1, 10.5.4, 15.42" flow="PI TI Stop"/>
+  <block id="supply-local" name="Подача без регулирования" sp="510 пп. 8.4.5, 12.12" flow="Stop PI"/>
+  <block id="back-local" name="Возврат без регулирования" sp="510 пп. 8.4.5, 8.4.9, 12.12" flow="TI PI Flush Stop"/>
+  <block id="temperature" name="Температура общей подачи контура" sp="510 пп. 5.14, 12.3, 12.16; 124 п. 15.23" flow="TE"/>
+</ThermalBlocks>

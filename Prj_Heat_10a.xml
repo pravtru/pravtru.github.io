@@ -200,6 +200,7 @@
   <OBJ id="pipe-point-018">
    <SNAME>В1 · холодная вода</SNAME>
    <TPL>HeatPipePoint</TPL>
+   <INLET name="Холодное водоснабжение"/>
   </OBJ>
   <OBJ id="pipe-001">
    <TYPE>труба</TYPE>
@@ -521,7 +522,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">ENW</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-024">
    <TYPE>труба</TYPE>
@@ -647,7 +648,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-033">
    <TYPE>труба</TYPE>
@@ -675,7 +676,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-035">
    <TYPE>труба</TYPE>
@@ -721,6 +722,7 @@
   </OBJ>
   <OBJ id="pipe-038">
    <TYPE>труба</TYPE>
+   <SNAME>В1</SNAME>
    <FROM>
     <REF>pipe-point-018</REF>
     <PIN>1</PIN>
@@ -731,7 +733,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-039">
    <TYPE>импульсная линия</TYPE>
@@ -782,15 +784,13 @@
       <TITLE>Блочный тепловой пункт для системы ГВС · ГВС-2</TITLE>
       <HEADING ref="item-1-4">Первичный контур</HEADING>
       <HEADING ref="item-3-8-1">Контур ГВС</HEADING>
-      <PORTS side="left">pipe-point-001 pipe-point-018 pipe-point-002</PORTS>
+      <PORTS side="left">pipe-point-001 pipe-point-002</PORTS>
       <PORTS side="right" name="Горячее водоснабжение">pipe-point-016 pipe-point-017</PORTS>
-      <ACROSS>item-1-7 pipe-040:2</ACROSS>
-      <ACROSS>pipe-040:2 pipe-point-003</ACROSS>
-      <DOWN>pipe-039:1 pipe-040:1</DOWN>
+      <PORTS side="right">pipe-point-018</PORTS>
+      <ACROSS>pipe-039:2 pipe-point-003</ACROSS>
+      <DOWN>pipe-040:1 pipe-039:1</DOWN>
       <DOWN>pipe-point-010 item-1-1</DOWN>
-      <DOWN>pipe-point-014 pipe-023:2</DOWN>
       <DOWN>pipe-point-006 item-1-5-2</DOWN>
-      <ACROSS>item-3-10-2 pipe-023:1</ACROSS>
       <DOWN>pipe-point-017 pipe-point-018</DOWN>
      </CIRCUITS>
     </SHT>

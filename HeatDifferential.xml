@@ -9,12 +9,12 @@
  <svg tip="SA" viewBox="-5 -11 10 14">
   <Bl Name="Vlv"/>
   <path d="M0 0V-5" fill="none" stroke="#000000" stroke-width=".3" />
-  <path d="M0 -9V-10 M0 -5H4V-10" fill="none" stroke="#000000" stroke-width=".2" />
+  <path d="M0 -9V-10 M0 -5H-4V-10" fill="none" stroke="#000000" stroke-width=".2" />
   <circle PIN="IN" cx="-4" cy="0" r="0" fill="none" />
   <circle PIN="OUT" cx="4" cy="0" r="0" fill="none" />
   <circle cx="0" cy="-7" r="2" fill="none" stroke="#000000" stroke-width=".3" />
   <path d="M-2 -7H2" fill="none" stroke="#000000" stroke-width=".3" />
   <circle PIN="P+" cx="0" cy="-10" r="0" fill="none" />
-  <circle PIN="P-" cx="4" cy="-10" r="0" fill="none" />
+  <circle PIN="P-" cx="-4" cy="-10" r="0" fill="none" />
  </svg>
 </El>

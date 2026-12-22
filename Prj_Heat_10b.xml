@@ -186,6 +186,7 @@
   <OBJ id="pipe-point-016">
    <SNAME>В1 · холодная вода</SNAME>
    <TPL>HeatPipePoint</TPL>
+   <INLET name="Холодное водоснабжение"/>
   </OBJ>
   <OBJ id="pipe-point-017">
    <SNAME>Т4 · циркуляция ГВС</SNAME>
@@ -553,7 +554,7 @@
    </TO>
    <MED>вода горячая</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">WN</RUN>
+   <RUN stroke="#0000FF">WS</RUN>
   </OBJ>
   <OBJ id="pipe-027">
    <TYPE>труба</TYPE>
@@ -567,7 +568,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">ENW</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-028">
    <TYPE>труба</TYPE>
@@ -609,7 +610,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-031">
    <TYPE>труба</TYPE>
@@ -637,7 +638,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-033">
    <TYPE>труба</TYPE>
@@ -683,6 +684,7 @@
   </OBJ>
   <OBJ id="pipe-036">
    <TYPE>труба</TYPE>
+   <SNAME>В1</SNAME>
    <FROM>
     <REF>pipe-point-016</REF>
     <PIN>1</PIN>
@@ -693,7 +695,7 @@
    </TO>
    <MED>вода холодная</MED>
    <TRUST>со схемы</TRUST>
-   <RUN stroke="#0000FF">E</RUN>
+   <RUN stroke="#0000FF">W</RUN>
   </OBJ>
   <OBJ id="pipe-037">
    <TYPE>импульсная линия</TYPE>
@@ -744,13 +746,12 @@
       <TITLE>Блочный тепловой пункт для системы ГВС · ГВС-1</TITLE>
       <HEADING ref="item-1-4">Первичный контур</HEADING>
       <HEADING ref="item-3-8-1">Контур ГВС</HEADING>
-      <PORTS side="left">pipe-point-001 pipe-point-016 pipe-point-002</PORTS>
+      <PORTS side="left">pipe-point-001 pipe-point-002</PORTS>
       <PORTS side="right" name="Горячее водоснабжение">pipe-point-015 pipe-point-017</PORTS>
-      <ACROSS>item-1-7 pipe-038:2</ACROSS>
-      <ACROSS>pipe-038:2 pipe-point-003</ACROSS>
-      <DOWN>pipe-037:1 pipe-038:1</DOWN>
+      <PORTS side="right">pipe-point-016</PORTS>
+      <ACROSS>pipe-037:2 pipe-point-003</ACROSS>
+      <DOWN>pipe-038:1 pipe-037:1</DOWN>
       <DOWN>pipe-point-006 item-1-5-2</DOWN>
-      <DOWN>pipe-point-010 pipe-027:2</DOWN>
       <DOWN>pipe-point-017 pipe-point-016</DOWN>
      </CIRCUITS>
     </SHT>
