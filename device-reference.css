@@ -1,0 +1,39 @@
+.device-ref{font-size:.95rem;overflow-wrap:anywhere}
+.device-ref summary{color:#154f87;cursor:pointer;font-weight:500}
+.device-ref details[open]>summary{margin-bottom:12px}
+.device-ref .ref-source{margin-left:.65em;font-size:.85em;white-space:nowrap}
+.ref-filters,.ref-pager{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.ref-filters{margin:18px 0 12px}
+.ref-filters label{flex:1 1 190px;font-size:.85rem;font-weight:600;min-width:0}
+.ref-filters label:first-child{flex-grow:1.5}
+.ref-filters label>*{margin-top:5px}
+.ref-pager{align-items:center}
+.ref-pager span{margin-right:auto;font-variant-numeric:tabular-nums}
+.device-ref .ref-pager button{color:#174c7b;border-color:#94afc8;background:white}
+.device-ref .ref-pager button:hover{background:#e8f2f8}
+.device-ref .ref-pager button:disabled{color:#526579;background:#eef2f6;border-color:#d6dfe8;opacity:1}
+.ref-scroll{overflow:auto;max-height:70vh;margin-top:12px}
+.ref-scroll .ref-table{margin:0;line-height:1.45}
+.ref-table thead th{position:sticky;top:0;background:#234464;color:white;z-index:1}
+.ref-table td,.ref-table th{padding:10px;vertical-align:top;border-color:#d6dfe8}
+.ref-group th,.ref-hint{background:#e8f2f8;color:#183d5a}
+.ref-hint{padding:12px;border-radius:4px}
+.ref-table td:first-child{width:7.7rem;font-family:monospace;font-size:.93rem;white-space:nowrap}
+.ref-table td:nth-child(2){width:49%}
+.ref-table td:first-child>*{display:block}
+.ref-table td:first-child small,.ref-help{color:#506078;font-weight:400}
+.ref-table details{margin-top:6px}
+.ref-warning{color:#894700;font-weight:600}
+.ref-codes{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:6px 0}
+.ref-codes dt{font-family:monospace}
+.ref-codes dd{margin:0}
+@media(max-width:850px){
+ section.device-ref{padding:14px}
+ .ref-scroll .ref-table,.ref-table tbody,.ref-table tr,.ref-table th,.ref-table td{display:block}
+ .ref-table thead{display:none}
+ .ref-table td:first-child,.ref-table td:nth-child(2){width:auto;white-space:normal}
+ .ref-table td:first-child>*{display:inline-block;margin-right:10px}
+ .ref-table td{border:0;padding:4px 2px}
+ .ref-table td:nth-child(n+3):before{content:attr(data-label) "  ";font-weight:600;color:#506078}
+ .ref-table tr{border-bottom:1px solid #becddb;padding:8px 0}
+}

@@ -262,7 +262,7 @@ async function render() {
   }
  }
  el('h3','Тексты и требования по вставке',general);
- const skip=new Set(['svg','var','DOCS','OBJS','LNKS','Elements','MARK','MAKER','UNIT','QTY']);
+ const skip=new Set(['svg','var','DOCS','OBJS','LNKS','Elements','MARK','MAKER','UNIT','QTY','PROTOCOL','PARAMETERS']);
  const notes=Array.from(root.children).filter(n=>!skip.has(n.localName));
  const comments=Array.from(root.childNodes).filter(n=>n.nodeType===8&&n.textContent.trim());
  if(comments.length){const details=el('details',null,general);el('summary','Пояснения по графике и вставке из XML',details);for(const comment of comments)el('p',comment.textContent.trim(),details);}
@@ -328,6 +328,7 @@ async function render() {
    }else table(section,['Позиция','Наименование','Марка','Изготовитель','Ед. изм.','Количество'],await Promise.all(objects.map(async o=>specRow(await material(o)))));
   }
  }
+ renderDeviceReference(original,content,document.getElementById('sections'));
  if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 (async()=>{try{
