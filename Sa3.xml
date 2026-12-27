@@ -1,0 +1,35 @@
+<El Name="Переключатель трёхпозиционный «Раб. — 0 — Авт.»">
+ <var id="flip" default="1"/>
+ <var id="mech_side" default="1"/>
+ <var id="pitch" name="Шаг контактных групп, мм" type="n" default="20" min="10"/>
+ <TYPE>электроаппарат</TYPE><SNAME>Переключатель трёхпозиционный с фиксацией, «Раб. — 0 — Авт.», диаметр 22 мм</SNAME>
+ <UNIT>шт</UNIT>
+ <PIN>13</PIN><PIN>14</PIN><PIN>23</PIN><PIN>24</PIN>
+ <svg tip="SA" viewBox="-7 -7 14 14" xmlns="http://www.w3.org/2000/svg">
+  <Bl Name="PriborSA">
+   <Pr bid="outline" fill="#FFFFFF"/>
+   <Pr bid="1" visibility="visible"/>
+   <Pr bid="2">HS</Pr><Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg tip="SP" viewBox="{5*flip+7.5*mech_side-15.5} -23 35 {pitch+31}" xmlns="http://www.w3.org/2000/svg">
+  <g transform="scale({flip} 1)">
+  <Bl Name="Perekl3">
+   <Pr bid="pitch">{pitch}</Pr>
+   <Pr bid="1" font-size="5.11" transform="translate({5-5*flip} 0) scale({flip} 1)">{POS}</Pr>
+   <Pr bid="2_0" font-size="3.65" transform="scale({flip} 1)">13</Pr><Pr bid="3_0" font-size="3.65" transform="translate({10-10*flip} 0) scale({flip} 1)">14</Pr>
+   <Pr bid="2_1" font-size="3.65" transform="scale({flip} 1)">23</Pr><Pr bid="3_1" font-size="3.65" transform="translate({10-10*flip} 0) scale({flip} 1)">24</Pr>
+   <Pr bid="dash_on" transform="translate({15*flip*mech_side-5*flip-10} 0)"/>
+   <Pr bid="dash_off" transform="translate({15*flip*mech_side-15} 0)"/>
+   <Pr bid="dash_auto" transform="translate({15*flip*mech_side+5*flip-20} 0)"/>
+   <Pr bid="4_0" font-size="3.65" text-anchor="start" transform="translate({15-15*flip} 0) scale({flip} 1) rotate(-90 15 -7)">Раб.</Pr>
+   <Pr bid="4_1" font-size="3.65" text-anchor="start" transform="translate({20-20*flip} 0) scale({flip} 1) rotate(-90 20 -7)">0</Pr>
+   <Pr bid="4_2" font-size="3.65" text-anchor="start" transform="translate({25-25*flip} 0) scale({flip} 1) rotate(-90 25 -7)">Авт.</Pr>
+   <Pr bid="terminal_0" fill="#FFFFFF"/><Pr bid="terminal_1" fill="#FFFFFF"/>
+   <Pr bid="terminal_2" fill="#FFFFFF"/><Pr bid="terminal_3" fill="#FFFFFF"/>
+  </Bl>
+  <circle cx="0" cy="0" r="0" PIN="13"/><circle cx="10" cy="0" r="0" PIN="14"/>
+  <circle cx="0" cy="{pitch}" r="0" PIN="23"/><circle cx="10" cy="{pitch}" r="0" PIN="24"/>
+  </g>
+ </svg>
+</El>

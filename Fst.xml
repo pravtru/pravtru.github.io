@@ -1,4 +1,5 @@
 <El Name="Преобразователь частоты AnyHz FST-650L">
+ <var id="sp_layout" name="Вид принципиальной схемы" type="e" default="full"><opt value="full" name="Полный"/><opt value="connected" name="Насосный привод"/><opt value="vertical" name="Вертикальный привод"/></var>
  <TYPE>электроаппарат</TYPE><FAMILY>FST-650L</FAMILY>
  <MARK>FST-650L-011G/015PT4</MARK><MAKER>AnyHz</MAKER><UNIT>шт</UNIT>
  <SOURCE>https://www.anyhz.com/product/fst-650l.html</SOURCE>
@@ -1074,9 +1075,11 @@
  <PIN>RA</PIN>
  <PIN>RC</PIN>
  <svg tip="SA" viewBox="-7 -7 14 14" xmlns="http://www.w3.org/2000/svg">
-  <Bl Name="PriborSA"><Pr bid="1" visibility="visible"/><Pr bid="2">SY</Pr><Pr bid="3">{POS}</Pr></Bl>
+  <g id="sa_body"><Bl Name="PriborSA"><Pr bid="outline" fill="#FFFFFF"/><Pr bid="1" visibility="visible"/><Pr bid="2">SY</Pr><Pr bid="3">{POS}</Pr></Bl></g>
+  <text id="sa_address" x="0" y="0" display="none" font-size="3.65" class="text">Управление</text>
  </svg>
- <svg tip="SP" viewBox="-1 -7 35 79" xmlns="http://www.w3.org/2000/svg">
+ <svg tip="SP" viewBox="-20 -7 80 98" xmlns="http://www.w3.org/2000/svg">
+  <g IF="sp_layout=full">
   <text x="16.5" y="-2" font-size="5.11" text-anchor="middle" class="text">{POS}</text>
   <rect x="0" y="0" width="33" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
   <rect x="0" y="2" width="9" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
@@ -1160,5 +1163,51 @@
   <rect x="24" y="67" width="9" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
   <text x="28.5" y="70.75" font-size="3.65" text-anchor="middle" class="text">RC</text>
   <circle cx="33" cy="69.5" r="0" PIN="RC"/>
+  </g>
+  <g IF="sp_layout=connected">
+   <Bl Name="Dev"><Pr bid="1" width="50" height="85" fill="#FFFFFF"/><Pr bid="2" x="25">{POS}</Pr><Pr bid="3" x="25" y="35">{FAMILY}</Pr></Bl>
+   <Bl Name="Trm" transform="translate(0 5)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">X3</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="X3"/></Bl>
+   <Bl Name="Trm" transform="translate(0 20)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">X1</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="X1"/></Bl>
+   <Bl Name="Trm" transform="translate(0 40)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">X2</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="X2"/></Bl>
+   <Bl Name="Trm" transform="translate(0 50)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">COM</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="COM"/></Bl>
+   <Bl Name="Trm" transform="translate(0 62.5)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">+24</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="+24"/></Bl>
+   <Bl Name="Trm" transform="translate(0 67.5)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">CCI</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="CCI"/></Bl>
+   <Bl Name="Trm" transform="translate(45 15)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">R</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="5" PIN="R"/></Bl>
+   <Bl Name="Trm" transform="translate(45 20)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">S</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="5" PIN="S"/></Bl>
+   <Bl Name="Trm" transform="translate(45 25)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">T</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="5" PIN="T"/></Bl>
+   <Bl Name="Trm" transform="translate(45 30)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">PE</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="5" PIN="PE"/></Bl>
+   <Bl Name="Trm" transform="translate(45 35)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">U</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="5" PIN="U"/></Bl>
+   <Bl Name="Trm" transform="translate(45 45)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">V</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="5" PIN="V"/></Bl>
+   <Bl Name="Trm" transform="translate(45 55)"><Pr bid="1" width="5"/><Pr bid="2" x="2.5">W</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="5" PIN="W"/></Bl>
+   <Bl Name="Trm" transform="translate(41 72)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">485+</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="9" PIN="485+"/></Bl>
+   <Bl Name="Trm" transform="translate(41 77)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">485-</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="9" PIN="485-"/></Bl>
+  </g>
+  <g IF="sp_layout=vertical">
+   <Bl Name="Dev"><Pr bid="1" width="35" height="60" fill="#FFFFFF"/><Pr bid="2" x="17.5" y="11" text-anchor="middle">{POS}</Pr><Pr bid="3" x="17.5" y="30">{FAMILY}</Pr></Bl>
+   <Bl Name="Trm" transform="translate(10 2.5)"><Pr bid="2">R</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="2.5" cy="-2.5" PIN="R"/></Bl>
+   <Bl Name="Trm" transform="translate(20 2.5)"><Pr bid="2">S</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="2.5" cy="-2.5" PIN="S"/></Bl>
+   <Bl Name="Trm" transform="translate(30 2.5)"><Pr bid="2">T</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="2.5" cy="-2.5" PIN="T"/></Bl>
+   <Bl Name="Trm" transform="translate(10 57.5)"><Pr bid="2">U</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="2.5" cy="2.5" PIN="U"/></Bl>
+   <Bl Name="Trm" transform="translate(20 57.5)"><Pr bid="2">V</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="2.5" cy="2.5" PIN="V"/></Bl>
+   <Bl Name="Trm" transform="translate(30 57.5)"><Pr bid="2">W</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="2.5" cy="2.5" PIN="W"/></Bl>
+   <Bl Name="Trm" transform="translate(0 55)"><Pr bid="2">PE</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="PE"/></Bl>
+   <Bl Name="Trm" transform="translate(0 2.5)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">+24</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="+24"/></Bl>
+   <Bl Name="Trm" transform="translate(0 7.5)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">CCI</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="CCI"/></Bl>
+   <Bl Name="Trm" transform="translate(0 12.5)"><Pr bid="1" width="9"/><Pr bid="2" x="4.5">COM</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="COM"/></Bl>
+   <Bl Name="Trm" transform="translate(0 20)"><Pr bid="2">X3</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="X3"/></Bl>
+   <Bl Name="Trm" transform="translate(0 35)"><Pr bid="2">X1</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="X1"/></Bl>
+   <Bl Name="Trm" transform="translate(0 45)"><Pr bid="2">X2</Pr><Pr bid="3" display="none"/><Pr bid="4" PIN="X2"/></Bl>
+   <Bl Name="Trm" transform="translate(27.5 47.5)"><Pr bid="1" width="7.5"/><Pr bid="2" x="3.75">485+</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="7.5" PIN="485+"/></Bl>
+   <Bl Name="Trm" transform="translate(27.5 52.5)"><Pr bid="1" width="7.5"/><Pr bid="2" x="3.75">485-</Pr><Pr bid="3" display="none"/><Pr bid="4" cx="7.5" PIN="485-"/></Bl>
+  </g>
+ </svg>
+ <svg tip="SV" viewBox="-3 -8 16 19" xmlns="http://www.w3.org/2000/svg">
+  <text id="block" x="5" y="-3" font-size="5.11" text-anchor="middle" class="text">{POS}</text>
+  <rect x="0" y="0" width="10" height="10" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
+  <path d="M 5 0 V 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <text id="number_24" transform="translate(3.75 5) rotate(-90)" font-size="3.65" text-anchor="middle" class="text">+24</text>
+  <text id="number_cci" transform="translate(8.75 5) rotate(-90)" font-size="3.65" text-anchor="middle" class="text">CCI</text>
+  <circle cx="2.5" cy="0" r="0" PIN="+24"/>
+  <circle cx="7.5" cy="0" r="0" PIN="CCI"/>
  </svg>
 </El>

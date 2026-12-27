@@ -1,0 +1,31 @@
+<Bl Name="Связь RS-485 с АСУ ТП">
+ <var id="view" default="SA"/>
+ <var id="compact" default="0"/>
+ <var id="length" name="Длина вывода RS-485, мм" type="n" default="30" min="1"/>
+ <var id="box_width" name="Ширина пояснения, мм" type="n" default="40" min="30"/>
+ <svg viewBox="-2 -7 72 {length+10}" xmlns="http://www.w3.org/2000/svg">
+  <g IF="view=SA">
+   <path d="M 0 0 V {length}" fill="none" stroke="#000000" stroke-width="0.2" stroke-dasharray="2 1"/>
+   <circle cx="0" cy="{length+0.8}" r="0.8" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
+  </g>
+  <g IF="view=SP">
+   <g IF="compact=0">
+   <g id="sp_ports">
+    <path d="M 0 7 H 10 M 0 17 H 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="5" y="6" font-size="3.65" text-anchor="middle" class="text">485+</text>
+    <text x="5" y="16" font-size="3.65" text-anchor="middle" class="text">485−</text>
+   </g>
+
+  <rect id="sp_box" x="28" y="0" width="{box_width}" height="25" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <text id="sp_target" x="{28+box_width/2}" y="7.5" font-size="3.65" text-anchor="middle" class="text">В АСУ ТП</text>
+  <text id="sp_level" x="{28+box_width/2}" y="12.5" font-size="3.65" text-anchor="middle" class="text">верхнего уровня</text>
+  <text id="sp_protocol" x="{28+box_width/2}" y="20" font-size="3.65" text-anchor="middle" class="text">Modbus RTU</text>
+   </g>
+   <g IF="compact=1">
+    <rect x="0" y="0" width="55" height="12" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="27.5" y="4.5" font-size="3.65" text-anchor="middle" class="text">В АСУ ТП верхнего уровня</text>
+    <text x="27.5" y="9.5" font-size="3.65" text-anchor="middle" class="text">Modbus RTU</text>
+   </g>
+  </g>
+ </svg>
+</Bl>

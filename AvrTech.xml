@@ -7,7 +7,8 @@
   <g id="collectors">
    <path d="M 32 45 H 66 V 30 M 66 45 V 60 M 145 30 V 60 M 145 45 H 181"
          fill="none" stroke="#000000" stroke-width="0.7"/>
-   <path d="M 32 44 L 37 45 L 32 46 Z M 176 44 L 181 45 L 176 46 Z" fill="#000000"/>
+   <Bl Name="Pfl" transform="translate(37 45)"/>
+   <Bl Name="Pfl" transform="translate(181 45)"/>
    <text x="32" y="41" font-size="3.65" class="text">Всасывание</text>
    <text x="181" y="41" font-size="3.65" class="text" text-anchor="end">Напор</text>
   </g>

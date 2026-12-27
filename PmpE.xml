@@ -1,6 +1,22 @@
 <El Name="Насос, гидравлическая часть">
+ <var id="angle" default="0"/><var id="label_angle" default="0"/>
+ <var id="phase_flip" default="1"/><var id="show_pe_caption" default="inline"/>
  <TYPE>насос</TYPE><UNIT>шт</UNIT>
+ <PIN>U</PIN><PIN>V</PIN><PIN>W</PIN><PIN>PE</PIN>
  <svg tip="SA" viewBox="-15 -12 21 34">
   <Bl Name="PmpM"><Pr bid="PUMP">{POS}</Pr><Pr bid="3">{ADDRESS}</Pr></Bl>
+ </svg>
+ <svg tip="SP" viewBox="-20 -6 40 32" xmlns="http://www.w3.org/2000/svg">
+  <g id="sp_body" transform="rotate({angle})">
+   <El Name="Motor_AD" tip="SP">
+    <Pr bid="1" display="none"/>
+    <Pr bid="term_u" transform="translate(-10 0) rotate(270) scale({phase_flip} 1)"/>
+    <Pr bid="term_v" transform="translate(0 0) rotate(270) scale({phase_flip} 1)"/>
+    <Pr bid="term_w" transform="translate(10 0) rotate(270) scale({phase_flip} 1)"/>
+    <Pr bid="pe_caption" display="{show_pe_caption}"/>
+   </El>
+  </g>
+  <text id="sp_label" x="-12" y="8" font-size="5.11" text-anchor="end" class="text" transform="rotate({angle}) rotate({label_angle} -12 8)">{POS}</text>
+  <text id="sp_pe_label" x="0" y="0" font-size="3.65" text-anchor="middle" class="text" display="none">PE</text>
  </svg>
 </El>

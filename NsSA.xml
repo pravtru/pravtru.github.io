@@ -1,0 +1,70 @@
+<Bl Name="Подвал схемы автоматизации насосной станции">
+ <svg viewBox="0 0 420 297">
+  <g IF="pumps>2" transform="translate({197.5-bank_count*42.5} 169)">
+   <path d="M 0 0 H {40+bank_count*85} V 58 H 0 Z M 0 20 H {40+bank_count*85} M 0 45 H {40+bank_count*85} M 20 0 V 58 M 40 45 V 58" fill="none" stroke="#000000" stroke-width="0.2"/>
+   <text transform="translate(11.25 10) rotate(-90)" text-anchor="middle" font-size="3.65" class="text">По месту</text>
+   <ObjView Name="panel" tip="SA" transform="translate(11.25 32.5) rotate(-90)">
+    <Pr bid="10" display="none"/><Pr bid="1" x="0" y="0"/>
+   </ObjView>
+   <text transform="translate(11.25 51.5) rotate(-90)" text-anchor="middle" font-size="3.65" class="text">АСУ ТП</text>
+   <text x="30" y="50" text-anchor="middle" font-size="3.65" class="text">RS-485</text>
+   <text x="30" y="55" text-anchor="middle" font-size="3.65" class="text">RTU</text>
+   <REPEAT COUNT="{bank_count}" START="{bank_first}" INDEX="n">
+    <g transform="translate({55+n_index*85} 0)">
+     <text x="-10" y="-23" text-anchor="middle" font-size="3.65" class="text">{n*2-1}</text>
+     <path d="M -10 -22 V 5" fill="none" stroke="#000000" stroke-width="0.2"/>
+     <ObjView Name="sensor{n}" tip="SA" transform="translate(-12 -2) rotate(-90)">
+      <Pr bid="sa_body" display="none"/><Pr bid="sa_address" display="inline"/>
+     </ObjView>
+     <ObjView Name="sensor{n}" tip="SA" transform="translate(-10 10)"/>
+     <text x="10" y="-23" text-anchor="middle" font-size="3.65" class="text">{n*2}</text>
+     <path d="M 10 -22 V 27.5 M -10 15 V 32.5 H 5" fill="none" stroke="#000000" stroke-width="0.2" stroke-dasharray="2 1"/>
+     <ObjView Name="vfd{n}" tip="SA" transform="translate(8 -2) rotate(-90)">
+      <Pr bid="sa_body" display="none"/><Pr bid="sa_address" display="inline"/>
+     </ObjView>
+     <ObjView Name="sensor{n}" tip="SA" transform="translate(-12 31.8) rotate(-90)">
+      <Pr bid="sa_body" display="none"/><Pr bid="sa_signal" display="inline"/>
+     </ObjView>
+     <path id="ctrl" d="M 10 32.5 H 50" fill="none" stroke="#000000" stroke-width="0.2" stroke-dasharray="2 1"/>
+     <ObjView Name="vfd{n}" tip="SA" transform="translate(10 32.5)"/>
+     <ObjView Name="sa{n}" tip="SA" transform="translate(30 32.5)"/>
+     <ObjView Name="sb{n}" tip="SA" transform="translate(50 32.5)"/>
+     <Bl Name="Rs" transform="translate(10 37.5)"><Pr bid="view">SA</Pr><Pr bid="length">13.2</Pr></Bl>
+    </g>
+   </REPEAT>
+  </g>
+  <g IF="pumps&lt;=2" transform="translate({97.5-bank_count*37.5} 169)">
+   <path d="M 0 0 H {30+bank_count*75} V 58 H 0 Z M 0 20 H {30+bank_count*75} M 0 45 H {30+bank_count*75} M 20 0 V 58 M 40 45 V 58" fill="none" stroke="#000000" stroke-width="0.2"/>
+   <text transform="translate(11.25 10) rotate(-90)" text-anchor="middle" font-size="3.65" class="text">По месту</text>
+   <ObjView Name="panel" tip="SA" transform="translate(11.25 32.5) rotate(-90)">
+    <Pr bid="10" display="none"/><Pr bid="1" x="0" y="0"/>
+   </ObjView>
+   <text transform="translate(11.25 51.5) rotate(-90)" text-anchor="middle" font-size="3.65" class="text">АСУ ТП</text>
+   <text x="30" y="50" text-anchor="middle" font-size="3.65" class="text">RS-485</text>
+   <text x="30" y="55" text-anchor="middle" font-size="3.65" class="text">RTU</text>
+   <REPEAT COUNT="{bank_count}" START="{bank_first}" INDEX="n">
+    <g transform="translate({45+n_index*75} 0)">
+     <text x="-10" y="-23" text-anchor="middle" font-size="3.65" class="text">{n*2-1}</text>
+     <path d="M -10 -22 V 5" fill="none" stroke="#000000" stroke-width="0.2"/>
+     <ObjView Name="sensor{n}" tip="SA" transform="translate(-12 -2) rotate(-90)">
+      <Pr bid="sa_body" display="none"/><Pr bid="sa_address" display="inline"/>
+     </ObjView>
+     <ObjView Name="sensor{n}" tip="SA" transform="translate(-10 10)"/>
+     <text x="10" y="-23" text-anchor="middle" font-size="3.65" class="text">{n*2}</text>
+     <path d="M 10 -22 V 27.5 M -10 15 V 32.5 H 5" fill="none" stroke="#000000" stroke-width="0.2" stroke-dasharray="2 1"/>
+     <ObjView Name="vfd{n}" tip="SA" transform="translate(8 -2) rotate(-90)">
+      <Pr bid="sa_body" display="none"/><Pr bid="sa_address" display="inline"/>
+     </ObjView>
+     <ObjView Name="sensor{n}" tip="SA" transform="translate(-12 31.8) rotate(-90)">
+      <Pr bid="sa_body" display="none"/><Pr bid="sa_signal" display="inline"/>
+     </ObjView>
+     <path id="ctrl" d="M 10 32.5 H 50" fill="none" stroke="#000000" stroke-width="0.2" stroke-dasharray="2 1"/>
+     <ObjView Name="vfd{n}" tip="SA" transform="translate(10 32.5)"/>
+     <ObjView Name="sa{n}" tip="SA" transform="translate(30 32.5)"/>
+     <ObjView Name="sb{n}" tip="SA" transform="translate(50 32.5)"/>
+     <Bl Name="Rs" transform="translate(10 37.5)"><Pr bid="view">SA</Pr><Pr bid="length">13.2</Pr></Bl>
+    </g>
+   </REPEAT>
+  </g>
+ </svg>
+</Bl>

@@ -1,0 +1,22 @@
+<El Name="Кнопка аварийного останова">
+ <var id="flip" default="1"/>
+ <var id="caption_x" default="7.5"/><var id="caption_y" default="-6"/>
+ <!-- В Ns НЗ контакт подключён к X3 как команда функционального
+      останова ПЧ. Сертифицированная функция STO этим не подтверждается.
+      Настройки торможения и повторного запуска ещё не определены. -->
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Кнопка аварийного останова с фиксацией, 1НЗ, диаметр 22 мм</SNAME>
+ <UNIT>шт</UNIT><PIN>21</PIN><PIN>22</PIN>
+ <svg tip="SA" viewBox="-7 -7 14 14" xmlns="http://www.w3.org/2000/svg">
+  <Bl Name="PriborSA">
+   <Pr bid="outline" fill="#FFFFFF"/>
+   <Pr bid="1" visibility="visible"/><Pr bid="2">HS</Pr><Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg tip="SP" viewBox="{10.5*flip-14.5} -12 29 22" xmlns="http://www.w3.org/2000/svg">
+  <g transform="scale({flip} 1)">
+  <Bl Name="SB2"><Pr bid="2" x="{caption_x}" y="{caption_y}" transform="translate({caption_x-caption_x*flip} 0) scale({flip} 1)">{POS}</Pr><Pr id="n21" bid="3" font-size="3.65" transform="scale({flip} 1)">21</Pr><Pr id="n22" bid="4" font-size="3.65" transform="scale({flip} 1)">22</Pr></Bl>
+  <circle cx="0" cy="0" r="0" PIN="21"/><circle cx="15" cy="0" r="0" PIN="22"/>
+  </g>
+ </svg>
+</El>

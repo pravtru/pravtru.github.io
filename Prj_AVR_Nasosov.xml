@@ -21,7 +21,7 @@
  </OBJS>
 
  <CHAINS>
-  <CHAIN id="phase" number="L"><PIN id="Ввод.L" object="Ввод" name="L"/><PIN id="QF3.1" object="QF3" name="1"/><ROUTE d="M {QF3.1.x} 80 V {QF3.1.y}"/></CHAIN>
+  <CHAIN id="phase" number="L"><PIN id="QF3.1" object="QF3" name="1"/><ROUTE d="M {QF3.1.x} 80 V {QF3.1.y}"/></CHAIN>
   <CHAIN id="neutral" number="N"><PIN id="Ввод.N" object="Ввод" name="N"/><PIN id="A1.1" object="A1" name="1"/><PIN id="KM1.A2" object="KM1" name="A2"/><PIN id="SA1-HL.X2" object="SA1-HL" name="X2"/><PIN id="Ввод 2.N" object="Ввод 2" name="N"/><PIN id="KM2.A2" object="KM2" name="A2"/><PIN id="SA2-HL.X2" object="SA2-HL" name="X2"/><PIN id="A1.3" object="A1" name="3"/><ROUTE d="M 103 80 V {A1.3.y} H {A1.3.x} M 103 {A1.1.y} H {A1.1.x}"/></CHAIN>
   <CHAIN id="common" number="501"><PIN id="QF3.2" object="QF3" name="2"/><PIN id="A1.2" object="A1" name="2"/><PIN id="PDS1.1" object="PDS1" name="1"/><PIN id="KM1.13" object="KM1" name="13"/><PIN id="KM2.13" object="KM2" name="13"/><ROUTE d="M {QF3.2.x} {QF3.2.y} V {KM2.13.y} M {QF3.2.x} {A1.2.y} H {A1.2.x}"/><ROUTE d="M {QF3.2.x} {PDS1.1.y} H {PDS1.1.x} M {QF3.2.x} {KM1.13.y} H {KM1.13.x} M {QF3.2.x} {KM2.13.y} H {KM2.13.x}"/></CHAIN>
   <CHAIN id="pressure" number="502"><PIN id="PDS1.3" object="PDS1" name="3"/><PIN id="A1.4" object="A1" name="4"/><ROUTE d="M {PDS1.3.x} {PDS1.3.y} H {A1.4.x} V {A1.4.y}"/></CHAIN>

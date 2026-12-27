@@ -1,0 +1,13 @@
+<El Name="Клемма защитная PE">
+ <var id="caption" default="{POS}"/>
+ <var id="caption_x" default="0"/><var id="caption_y" default="4"/><var id="caption_anchor" default="middle"/>
+ <TYPE>электроаппарат</TYPE><SNAME>Клемма защитная PE</SNAME><UNIT>шт</UNIT>
+ <PIN>PE</PIN>
+ <svg tip="SP" viewBox="-10 -3 20 10" xmlns="http://www.w3.org/2000/svg">
+  <Bl Name="XT1"><Pr bid="2" x="{caption_x}" y="{caption_y}" text-anchor="{caption_anchor}">{caption}</Pr></Bl>
+  <circle cx="0" cy="0" r="0" PIN="PE"/>
+ </svg>
+ <svg tip="SV" viewBox="-3 -8 11 19" xmlns="http://www.w3.org/2000/svg">
+  <El Name="Xt" tip="SV"><Pr bid="number">PE</Pr><Pr bid="pin" PIN="PE"/></El>
+ </svg>
+</El>

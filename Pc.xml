@@ -1,0 +1,18 @@
+<Bl Name="Межлистовое продолжение коллектора">
+ <var id="label" name="Наименование трубопровода" default="Трубопровод"/>
+ <var id="anchor" default="start"/>
+ <var id="enabled" type="i" default="1" min="0"/>
+ <var id="x" default="3"/>
+ <var id="dy" default="15"/>
+ <var id="y" default="8"/>
+ <var id="sheet" name="Лист продолжения" type="i" default="0" min="0"/>
+ <svg viewBox="-80 -15 160 30" xmlns="http://www.w3.org/2000/svg">
+  <g IF="enabled>0">
+   <path d="M 0 0 V {dy}" fill="none" stroke="#000000" stroke-width="0.7"/>
+   <g font-size="3.65" text-anchor="{anchor}" class="text">
+    <text x="{x}" y="{y}">{label}</text>
+    <text x="{x}" y="{y+5}">см. лист ({sheet})</text>
+   </g>
+  </g>
+ </svg>
+</Bl>

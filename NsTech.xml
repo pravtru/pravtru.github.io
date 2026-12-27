@@ -1,0 +1,75 @@
+<Bl Name="Технология насосной станции">
+ <OBJS>
+  <REPEAT COUNT="{pumps}" INDEX="n">
+   <OBJ id="pump{n}"><SNAME>Насос повысительный с электродвигателем</SNAME><POS>Н{n}</POS><TPL>PmpE</TPL><ADDRESS>{n*2}</ADDRESS><QTY>1</QTY><NOTE>Заказан в технологической части проекта</NOTE></OBJ>
+   <OBJ id="vin{n}"><SNAME>Задвижка</SNAME><POS>З{n*2-1}</POS><TPL>Vl</TPL><QTY>1</QTY><NOTE>Заказана в технологической части проекта</NOTE></OBJ>
+   <OBJ id="vout{n}"><SNAME>Задвижка</SNAME><POS>З{n*2}</POS><TPL>Vl</TPL><QTY>1</QTY><NOTE>Заказана в технологической части проекта</NOTE></OBJ>
+   <OBJ id="cv{n}"><SNAME>Клапан обратный</SNAME><POS>КО{n}</POS><TPL>Cv</TPL><QTY>1</QTY><NOTE>Заказан в технологической части проекта</NOTE></OBJ>
+  </REPEAT>
+ </OBJS>
+ <svg viewBox="0 0 420 297">
+  <g IF="pumps>2" transform="translate(70 0)">
+  <path d="M 40 30 V {bank_count*30} M 250 30 V {bank_count*30}" fill="none" stroke="#000000" stroke-width="0.7"/>
+  <g IF="bank=1">
+   <path d="M 25 {15+bank_count*15} H 40 M 250 {15+bank_count*15} H 270" fill="none" stroke="#000000" stroke-width="0.7"/>
+   <Bl Name="Pfl" transform="translate(35 {15+bank_count*15})"/>
+   <Bl Name="Pfl" transform="translate(265 {15+bank_count*15})"/>
+   <g font-size="3.65" class="text">
+    <text x="37" y="{11+bank_count*15}" text-anchor="end">Общий всасывающий коллектор</text>
+    <text x="253" y="{11+bank_count*15}">Общий напорный коллектор</text>
+   </g>
+  </g>
+  <g IF="bank_index>0">
+   <Bl Name="Pc" transform="translate(40 30)">
+    <Pr bid="label">Общий всасывающий коллектор</Pr><Pr bid="anchor">end</Pr><Pr bid="x">-3</Pr>
+    <Pr bid="dy">-15</Pr><Pr bid="y">-12</Pr><Pr bid="sheet">{SHT-1}</Pr>
+   </Bl>
+   <Bl Name="Pc" transform="translate(250 30)">
+    <Pr bid="label">Общий напорный коллектор</Pr>
+    <Pr bid="dy">-15</Pr><Pr bid="y">-12</Pr><Pr bid="sheet">{SHT-1}</Pr>
+   </Bl>
+  </g>
+  <Bl Name="Pc" transform="translate(40 {bank_count*30})">
+   <Pr bid="label">Общий всасывающий коллектор</Pr><Pr bid="anchor">end</Pr><Pr bid="x">-3</Pr>
+   <Pr bid="enabled">{pumps-bank_first-bank_count+1}</Pr><Pr bid="sheet">{SHT+1}</Pr>
+  </Bl>
+  <Bl Name="Pc" transform="translate(250 {bank_count*30})">
+   <Pr bid="label">Общий напорный коллектор</Pr>
+   <Pr bid="enabled">{pumps-bank_first-bank_count+1}</Pr><Pr bid="sheet">{SHT+1}</Pr>
+  </Bl>
+  <REPEAT COUNT="{bank_count}" START="{bank_first}" INDEX="n">
+   <g transform="translate(0 {30+n_index*30})">
+    <path d="M 40 0 H 86 M 94 0 H 115 M 125 0 H 171 M 179 0 H 196 M 204 0 H 250" fill="none" stroke="#000000" stroke-width="0.7"/>
+    <ObjView Name="vin{n}" tip="SA" transform="translate(90 0)"/>
+    <ObjView Name="pump{n}" tip="SA" transform="translate(120 0)"/>
+    <ObjView Name="cv{n}" tip="SA" transform="translate(175 0)"/>
+    <ObjView Name="vout{n}" tip="SA" transform="translate(200 0)"/>
+    <Bl Name="Tap" transform="translate(150 0)"><Pr bid="1">{n*2-1}</Pr></Bl>
+   </g>
+  </REPEAT>
+  </g>
+  <g IF="pumps&lt;=2">
+   <path d="M 50 45 V {5+bank_count*40} M 160 45 V {5+bank_count*40}"
+         fill="none" stroke="#000000" stroke-width="0.7"/>
+   <path d="M 35 {25+bank_count*20} H 50 M 160 {25+bank_count*20} H 175"
+         fill="none" stroke="#000000" stroke-width="0.7"/>
+   <Bl Name="Pfl" transform="translate(45 {25+bank_count*20})"/>
+   <Bl Name="Pfl" transform="translate(170 {25+bank_count*20})"/>
+   <g font-size="3.65" class="text">
+    <text x="47" y="{11+bank_count*20}" text-anchor="end"><tspan x="47" y="{11+bank_count*20}">Общий </tspan><tspan x="47" y="{16+bank_count*20}">всасывающий </tspan><tspan x="47" y="{21+bank_count*20}">коллектор</tspan></text>
+    <text x="163" y="{11+bank_count*20}"><tspan x="163" y="{11+bank_count*20}">Общий </tspan><tspan x="163" y="{16+bank_count*20}">напорный </tspan><tspan x="163" y="{21+bank_count*20}">коллектор</tspan></text>
+   </g>
+   <REPEAT COUNT="{bank_count}" START="{bank_first}" INDEX="n">
+    <g transform="translate(0 {45+n_index*40})">
+     <path d="M 50 0 H 61 M 69 0 H 80 M 90 0 H 121 M 129 0 H 141 M 149 0 H 160"
+           fill="none" stroke="#000000" stroke-width="0.7"/>
+     <ObjView Name="vin{n}" tip="SA" transform="translate(65 0)"/>
+     <ObjView Name="pump{n}" tip="SA" transform="translate(85 0)"/>
+     <ObjView Name="cv{n}" tip="SA" transform="translate(125 0)"/>
+     <ObjView Name="vout{n}" tip="SA" transform="translate(145 0)"/>
+     <Bl Name="Tap" transform="translate(105 0)"><Pr bid="1">{n*2-1}</Pr></Bl>
+    </g>
+   </REPEAT>
+  </g>
+ </svg>
+</Bl>

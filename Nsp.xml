@@ -1,0 +1,53 @@
+<Bl Name="Фрагмент насосного привода с частотным управлением">
+ <var id="n" default="1"/>
+ <var id="vfd" default="UZ1"/><var id="pump" default="Н1"/><var id="sensor" default="PT1"/>
+ <var id="breaker" default="UZ1.QF"/><var id="selector" default="UZ1.SA"/><var id="stop" default="UZ1.SB"/>
+ <var id="r"/><var id="s"/><var id="t"/><var id="u"/><var id="v"/><var id="w"/>
+ <var id="common"/><var id="run"/><var id="auto"/><var id="halt"/>
+ <var id="l1"/><var id="l2"/><var id="l3"/><var id="pe"/><var id="rsplus"/><var id="rsminus"/>
+ <var id="sensor24"/><var id="sensorin"/>
+ <svg viewBox="-5 -23 208 144.5" xmlns="http://www.w3.org/2000/svg">
+  <ChainPath ref="phase1" index="{n}"/><ChainPath ref="phase2" index="{n}"/><ChainPath ref="phase3" index="{n}"/>
+  <ChainPath ref="earth" index="{n}"/>
+  <ChainPath ref="drv{n}r" index="1"/><ChainPath ref="drv{n}s" index="1"/><ChainPath ref="drv{n}t" index="1"/>
+  <ChainPath ref="drv{n}u" index="1"/><ChainPath ref="drv{n}v" index="1"/><ChainPath ref="drv{n}w" index="1"/>
+  <ChainPath ref="drv{n}com" index="1"/><ChainPath ref="drv{n}run" index="1"/>
+  <ChainPath ref="drv{n}auto" index="1"/><ChainPath ref="drv{n}stop" index="1"/>
+  <ChainPath ref="rsplus" index="{n}"/><ChainPath ref="rsminus" index="{n}"/>
+  <ChainPath ref="drv{n}sensor24" index="1"/><ChainPath ref="drv{n}sensorin" index="1"/>
+  <ObjView Name="{vfd}" tip="SP" transform="translate(75 20)"><Pr bid="sp_layout">vertical</Pr></ObjView>
+  <ObjView Name="{sensor}" tip="SP" transform="translate(40 20)"/>
+  <ObjView Name="{selector}" tip="SP" transform="translate(50 55)"><Pr bid="pitch">10</Pr><Pr bid="mech_side">-1</Pr></ObjView>
+  <ObjView Name="{stop}" tip="SP" transform="translate(45 40)"><Pr bid="caption_x">-10</Pr><Pr bid="caption_y">-2.5</Pr><Pr bid="n21" x="0" y="-2.5" text-anchor="middle"/><Pr bid="n22" x="0" y="-2.5" text-anchor="middle"/></ObjView>
+  <ObjView Name="{breaker}" tip="SP" transform="translate(87.5 10)"/>
+  <ObjView Name="{pump}" tip="SP" transform="translate(97.5 90)"/>
+  <g font-size="3.65" text-anchor="middle" class="text">
+   <text x="87.5" y="-17.5">{l1}</text><text x="97.5" y="-17.5">{l2}</text><text x="107.5" y="-17.5">{l3}</text><text x="10" y="-17.5">{pe}</text>
+   <text x="86.8" y="15.5" transform="rotate(-90 86.8 15.5)">{r}</text><text x="96.8" y="15.5" transform="rotate(-90 96.8 15.5)">{s}</text><text x="106.8" y="15.5" transform="rotate(-90 106.8 15.5)">{t}</text>
+   <text x="86.8" y="84.5" transform="rotate(-90 86.8 84.5)">{u}</text><text x="96.8" y="84.5" transform="rotate(-90 96.8 84.5)">{v}</text><text x="106.8" y="84.5" transform="rotate(-90 106.8 84.5)">{w}</text>
+   <text x="19.3" y="60" transform="rotate(-90 19.3 60)">{common}</text><text x="68" y="54">{run}</text><text x="68" y="64">{auto}</text><text x="68" y="39">{halt}</text>
+   <text x="126.5" y="66.5">{rsplus}</text><text x="126.5" y="71.5">{rsminus}</text>
+   <text x="67.5" y="21.5">{sensor24}</text><text x="67.5" y="26.5">{sensorin}</text>
+  </g>
+  <circle cx="20" cy="40" r="0.5" fill="#000000"/>
+  <circle cx="20" cy="55" r="0.5" fill="#000000"/>
+  <circle cx="10" cy="75" r="0.5" fill="#000000"/>
+  <Bl Name="Rs" transform="translate(130 65)">
+   <Pr bid="view">SP</Pr><Pr bid="compact">0</Pr><Pr bid="box_width">30</Pr>
+   <Pr bid="sp_ports" display="none"/><Pr bid="sp_box" display="none"/>
+   <Pr bid="sp_target" y="4.5" font-size="5.11"/><Pr bid="sp_level" y="10" font-size="5.11"/><Pr bid="sp_protocol" y="15.5" font-size="5.11"/>
+  </Bl>
+  <g>
+   <path d="M 148 -20 H 198 V 118.5 H 148 Z M 148 15 H 198 M 148 35 H 198 M 148 65 H 198 M 148 82.5 H 198" fill="none" stroke="#000000" stroke-width="0.2"/>
+   <g font-size="5.11" text-anchor="middle" class="text">
+    <text x="173" y="-0.75">Ввод питания ~380 В</text>
+    <ObjView Name="{pump}" field="POS" x="173" y="23.75">Давление насоса {POS}</ObjView>
+    <ObjView Name="{sensor}" field="POS" x="173" y="29.75">Датчик {POS}</ObjView>
+    <text x="173" y="48.75">Цепи управления</text>
+    <ObjView Name="{pump}" field="POS" x="173" y="54.75">насосом {POS}</ObjView>
+    <ObjView Name="{pump}" field="POS" x="173" y="99.25">Насос {POS}</ObjView>
+    <text x="173" y="105.25">с электродвигателем</text>
+   </g>
+  </g>
+ </svg>
+</Bl>

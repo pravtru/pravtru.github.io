@@ -1,0 +1,14 @@
+<El Name="Щит управления насосной станцией">
+ <TYPE>щит</TYPE><SNAME>Щит управления насосной станцией</SNAME><UNIT>компл.</UNIT>
+ <svg tip="SA" viewBox="-1 -1 82 27" xmlns="http://www.w3.org/2000/svg">
+  <rect id="10" x="0" y="0" width="80" height="25" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <text id="1" x="40" y="6" font-size="5.11" text-anchor="middle" class="text">Щит {POS}</text>
+ </svg>
+ <svg tip="SV" viewBox="-2 -2 84 24" xmlns="http://www.w3.org/2000/svg">
+  <rect id="10" x="0" y="0" width="80" height="20" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <text id="1" x="40" y="11.2" font-size="5.11" text-anchor="middle" class="text">Щит управления насосами {POS}</text>
+ </svg>
+ <svg tip="PL" viewBox="-5 -3 10 6" xmlns="http://www.w3.org/2000/svg">
+  <El Name="Shchit_ShA" tip="PL"/>
+ </svg>
+</El>

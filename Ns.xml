@@ -1,0 +1,435 @@
+<Prj Name="Насосная станция с частотным управлением">
+ <var id="pumps" name="Количество насосов" type="i" default="2" min="1" />
+ <var id="model" name="Частотник FST-650L — мощность G / P" type="e" default="FST-650L-011G/015PT4">
+  <opt value="FST-650L-0R7G/1R5PT4" name="FST-650L-0R7G/1R5PT4 — 0.75 / 1.5 кВт" />
+  <opt value="FST-650L-1R5G/2R2PT4" name="FST-650L-1R5G/2R2PT4 — 1.5 / 2.2 кВт" />
+  <opt value="FST-650L-2R2G/4R0PT4" name="FST-650L-2R2G/4R0PT4 — 2.2 / 4 кВт" />
+  <opt value="FST-650L-4R0G/5R5PT4" name="FST-650L-4R0G/5R5PT4 — 4 / 5.5 кВт" />
+  <opt value="FST-650L-5R5G/7R5PT4" name="FST-650L-5R5G/7R5PT4 — 5.5 / 7.5 кВт" />
+  <opt value="FST-650L-7R5G/011PT4" name="FST-650L-7R5G/011PT4 — 7.5 / 11 кВт" />
+  <opt value="FST-650L-011G/015PT4" name="FST-650L-011G/015PT4 — 11 / 15 кВт" />
+  <opt value="FST-650L-015G/018PT4" name="FST-650L-015G/018PT4 — 15 / 18 кВт" />
+  <opt value="FST-650L-018G/022PT4" name="FST-650L-018G/022PT4 — 18 / 22 кВт" />
+  <opt value="FST-650L-022G/030PT4" name="FST-650L-022G/030PT4 — 22 / 30 кВт" />
+  <opt value="FST-650L-030G/037PT4" name="FST-650L-030G/037PT4 — 30 / 37 кВт" />
+  <opt value="FST-650L-037G/045PT4" name="FST-650L-037G/045PT4 — 37 / 45 кВт" />
+  <opt value="FST-650L-045G/055PT4" name="FST-650L-045G/055PT4 — 45 / 55 кВт" />
+  <opt value="FST-650L-055G/075PT4" name="FST-650L-055G/075PT4 — 55 / 75 кВт" />
+  <opt value="FST-650L-075G/090PT4" name="FST-650L-075G/090PT4 — 75 / 90 кВт" />
+  <opt value="FST-650L-090G/110PT4" name="FST-650L-090G/110PT4 — 90 / 110 кВт" />
+  <opt value="FST-650L-110G/132PT4" name="FST-650L-110G/132PT4 — 110 / 132 кВт" />
+  <opt value="FST-650L-132G/160PT4" name="FST-650L-132G/160PT4 — 132 / 160 кВт" />
+  <opt value="FST-650L-160G/185PT4" name="FST-650L-160G/185PT4 — 160 / 185 кВт" />
+  <opt value="FST-650L-185G/200PT4" name="FST-650L-185G/200PT4 — 185 / 200 кВт" />
+  <opt value="FST-650L-200G/220PT4" name="FST-650L-200G/220PT4 — 200 / 220 кВт" />
+  <opt value="FST-650L-220G/245PT4" name="FST-650L-220G/245PT4 — 220 / 245 кВт" />
+  <opt value="FST-650L-245G/280PT4" name="FST-650L-245G/280PT4 — 245 / 280 кВт" />
+  <opt value="FST-650L-280G/315PT4" name="FST-650L-280G/315PT4 — 280 / 315 кВт" />
+  <opt value="FST-650L-315G/355PT4" name="FST-650L-315G/355PT4 — 315 / 355 кВт" />
+  <opt value="FST-650L-355G/400PT4" name="FST-650L-355G/400PT4 — 355 / 400 кВт" />
+  <opt value="FST-650L-245G/280PT4C" name="FST-650L-245G/280PT4C — 245 / 280 кВт" />
+  <opt value="FST-650L-280G/315PT4C" name="FST-650L-280G/315PT4C — 280 / 315 кВт" />
+  <opt value="FST-650L-315G/355PT4C" name="FST-650L-315G/355PT4C — 315 / 355 кВт" />
+  <opt value="FST-650L-355G/400PT4C" name="FST-650L-355G/400PT4C — 355 / 400 кВт" />
+  <opt value="FST-650L-400G/450PT4C" name="FST-650L-400G/450PT4C — 400 / 450 кВт" />
+  <opt value="FST-650L-450G/500PT4C" name="FST-650L-450G/500PT4C — 450 / 500 кВт" />
+  <opt value="FST-650L-500G/560PT4C" name="FST-650L-500G/560PT4C — 500 / 560 кВт" />
+ </var>
+ <var id="sensor_cable" name="Марка и сечение кабеля к датчикам давления" type="e" default="МКЭШ 3х0,5">
+  <opt value="МКЭШ 3х0,5" name="МКЭШ 3х0,5" />
+  <opt value="МКЭШнг(А)-LS 3х0,5" name="МКЭШнг(А)-LS 3х0,5" />
+  <opt value="SAS 4х0,23" name="SAS 4х0,23" />
+ </var>
+ <var id="sensor_length" name="Длина кабеля к PT{index}, м" type="i" repeat="pumps" default="15" min="1" />
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит управления насосной станцией</SNAME>
+   <POS>ЩН</POS>
+   <TPL>ShN</TPL>
+   <QTY>1</QTY>
+   <VIEW>
+    <TYPE>схема внешних соединений</TYPE>
+   </VIEW>
+   <OBJS>
+    <REPEAT COUNT="{pumps}" GROUP_SIZE="4" INDEX="bank">
+     <REPEAT COUNT="{bank_count}" INDEX="n" START="{bank_first}">
+      <OBJ id="vfd{n}">
+       <SNAME>Преобразователь частоты</SNAME>
+       <POS>UZ{n}</POS>
+       <TPL>Fst</TPL>
+       <MARK>{model}</MARK>
+       <QTY>1</QTY>
+       <VIEW>
+        <TYPE>схема внешних соединений</TYPE>
+        <REF>sv{bank}</REF>
+       </VIEW>
+      </OBJ>
+      <OBJ id="qf{n}">
+       <SNAME>Выключатель автоматический трёхполюсный</SNAME>
+       <POS>UZ{n}.QF</POS>
+       <TPL>Qb</TPL>
+       <QTY>1</QTY>
+      </OBJ>
+      <OBJ id="sa{n}">
+       <SNAME>Переключатель трёхпозиционный с фиксацией, «Раб. — 0 — Авт.», диаметр 22 мм</SNAME>
+       <POS>UZ{n}.SA</POS>
+       <TPL>Sa3</TPL>
+       <QTY>1</QTY>
+      </OBJ>
+      <OBJ id="sb{n}">
+       <SNAME>Кнопка аварийного останова с фиксацией, 1НЗ, диаметр 22 мм</SNAME>
+       <POS>UZ{n}.SB</POS>
+       <TPL>Est</TPL>
+       <QTY>1</QTY>
+      </OBJ>
+     </REPEAT>
+    </REPEAT>
+   </OBJS>
+  </OBJ>
+  <REPEAT COUNT="{pumps}" GROUP_SIZE="4" INDEX="bank">
+   <REPEAT COUNT="{bank_count}" START="{bank_first}" INDEX="n">
+    <OBJ id="sensor{n}">
+     <SNAME>Преобразователь давления</SNAME>
+     <POS>PT{n}</POS>
+     <TPL>Pd1</TPL>
+     <QTY>1</QTY>
+     <VIEW>
+      <TYPE>схема внешних соединений</TYPE>
+      <REF>sv{bank}</REF>
+      <SNAME>Давление после насоса Н{n}</SNAME>
+     </VIEW>
+    </OBJ>
+    <OBJ id="cable{n}">
+     <SNAME>Кабель контрольный экранированный</SNAME>
+     <POS>{n}</POS>
+     <TPL>Kabel</TPL>
+     <MARK>{sensor_cable}</MARK>
+     <UNIT>м</UNIT>
+     <QTY>{sensor_length_{n}}</QTY>
+     <FROM>
+      <SNAME>ЩН</SNAME>
+     </FROM>
+     <TO>
+      <SNAME>PT{n}</SNAME>
+     </TO>
+     <VIEW>
+      <TYPE>схема внешних соединений</TYPE>
+      <REF>sv{bank}</REF>
+     </VIEW>
+    </OBJ>
+   </REPEAT>
+  </REPEAT>
+  <INCLUDE TPL="NsTech" ELEMENT="OBJS" />
+ </OBJS>
+ <CHAINS>
+  <CHAIN id="phase1" number="L1">
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="q{n}1" object="UZ{n}.QF" name="1" />
+    <ROUTE d="M {q{n}1.x} -15 V {q{n}1.y}" />
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="phase2" number="L2">
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="q{n}3" object="UZ{n}.QF" name="3" />
+    <ROUTE d="M {q{n}3.x} -15 V {q{n}3.y}" />
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="phase3" number="L3">
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="q{n}5" object="UZ{n}.QF" name="5" />
+    <ROUTE d="M {q{n}5.x} -15 V {q{n}5.y}" />
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="earth" number="PE">
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="v{n}pe" object="UZ{n}" name="PE" />
+    <PIN id="p{n}pe" object="Н{n}" name="PE" />
+    <ROUTE d="M 10 -15 V {p{n}pe.y} H {p{n}pe.x} M 10 {v{n}pe.y} H {v{n}pe.x}" />
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="rsplus" number="RS-485+">
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="b{n}p" object="UZ{n}" name="485+" />
+    <ROUTE d="M {b{n}p.x} {b{n}p.y} H 143" />
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="rsminus" number="RS-485-">
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="b{n}m" object="UZ{n}" name="485-" />
+    <ROUTE d="M {b{n}m.x} {b{n}m.y} H 143" />
+   </REPEAT>
+  </CHAIN>
+  <REPEAT COUNT="{pumps}" INDEX="n">
+   <CHAIN id="drv{n}r" number="{n*12-11}">
+    <PIN id="q{n}2" object="UZ{n}.QF" name="2" />
+    <PIN id="v{n}r" object="UZ{n}" name="R" />
+    <ROUTE d="M {q{n}2.x} {q{n}2.y} V {v{n}r.y}" />
+   </CHAIN>
+   <CHAIN id="drv{n}s" number="{n*12-10}">
+    <PIN id="q{n}4" object="UZ{n}.QF" name="4" />
+    <PIN id="v{n}s" object="UZ{n}" name="S" />
+    <ROUTE d="M {q{n}4.x} {q{n}4.y} V {v{n}s.y}" />
+   </CHAIN>
+   <CHAIN id="drv{n}t" number="{n*12-9}">
+    <PIN id="q{n}6" object="UZ{n}.QF" name="6" />
+    <PIN id="v{n}t" object="UZ{n}" name="T" />
+    <ROUTE d="M {q{n}6.x} {q{n}6.y} V {v{n}t.y}" />
+   </CHAIN>
+   <CHAIN id="drv{n}u" number="{n*12-8}">
+    <PIN id="v{n}u" object="UZ{n}" name="U" />
+    <PIN id="p{n}u" object="Н{n}" name="U" />
+    <ROUTE d="M {v{n}u.x} {v{n}u.y} V {p{n}u.y}" />
+   </CHAIN>
+   <CHAIN id="drv{n}v" number="{n*12-7}">
+    <PIN id="v{n}v" object="UZ{n}" name="V" />
+    <PIN id="p{n}v" object="Н{n}" name="V" />
+    <ROUTE d="M {v{n}v.x} {v{n}v.y} V {p{n}v.y}" />
+   </CHAIN>
+   <CHAIN id="drv{n}w" number="{n*12-6}">
+    <PIN id="v{n}w" object="UZ{n}" name="W" />
+    <PIN id="p{n}w" object="Н{n}" name="W" />
+    <ROUTE d="M {v{n}w.x} {v{n}w.y} V {p{n}w.y}" />
+   </CHAIN>
+   <CHAIN id="drv{n}com" number="{n*12-2}">
+    <PIN id="v{n}com" object="UZ{n}" name="COM" />
+    <PIN id="a{n}13" object="UZ{n}.SA" name="13" />
+    <PIN id="a{n}23" object="UZ{n}.SA" name="23" />
+    <PIN id="e{n}21" object="UZ{n}.SB" name="21" />
+    <ROUTE d="M {v{n}com.x} {v{n}com.y} H 20 V {a{n}23.y} H {a{n}23.x} M 20 {e{n}21.y} H {e{n}21.x} M 20 {a{n}13.y} H {a{n}13.x}" />
+   </CHAIN>
+   <CHAIN id="drv{n}run" number="{n*12-4}">
+    <PIN id="a{n}14" object="UZ{n}.SA" name="14" />
+    <PIN id="v{n}X1" object="UZ{n}" name="X1" />
+    <ROUTE d="M {a{n}14.x} {a{n}14.y} H {v{n}X1.x}" />
+   </CHAIN>
+   <CHAIN id="drv{n}auto" number="{n*12-3}">
+    <PIN id="a{n}24" object="UZ{n}.SA" name="24" />
+    <PIN id="v{n}X2" object="UZ{n}" name="X2" />
+    <ROUTE d="M {a{n}24.x} {a{n}24.y} H {v{n}X2.x}" />
+   </CHAIN>
+   <CHAIN id="drv{n}stop" number="{n*12-5}">
+    <PIN id="e{n}22" object="UZ{n}.SB" name="22" />
+    <PIN id="v{n}X3" object="UZ{n}" name="X3" />
+    <ROUTE d="M {e{n}22.x} {e{n}22.y} H {v{n}X3.x}" />
+   </CHAIN>
+   <CHAIN id="drv{n}sensor24" number="{n*12-1}">
+    <PIN id="v{n}24" object="UZ{n}" name="+24" />
+    <PIN id="s{n}1" object="PT{n}" name="1" />
+    <ROUTE d="M {s{n}1.x} {s{n}1.y} H {v{n}24.x}" />
+   </CHAIN>
+   <CHAIN id="drv{n}sensorin" number="{n*12}">
+    <PIN id="v{n}ai" object="UZ{n}" name="CCI" />
+    <PIN id="s{n}2" object="PT{n}" name="2" />
+    <ROUTE d="M {s{n}2.x} {s{n}2.y} H {v{n}ai.x}" />
+   </CHAIN>
+  </REPEAT>
+ </CHAINS>
+ <LNKS>
+  <REPEAT COUNT="{pumps}" INDEX="n">
+   <LNK GROUP="drv{n}">
+    <TYPE>цепь</TYPE>
+    <POS>{chain_drv{n}sensor24}</POS>
+    <FROM>
+     <SNAME>PT{n}</SNAME>
+     <PIN>1</PIN>
+    </FROM>
+    <TO>
+     <SNAME>UZ{n}</SNAME>
+     <PIN>+24</PIN>
+    </TO>
+    <VIA>{n}</VIA>
+   </LNK>
+   <LNK GROUP="drv{n}">
+    <TYPE>цепь</TYPE>
+    <POS>{chain_drv{n}sensorin}</POS>
+    <FROM>
+     <SNAME>PT{n}</SNAME>
+     <PIN>2</PIN>
+    </FROM>
+    <TO>
+     <SNAME>UZ{n}</SNAME>
+     <PIN>CCI</PIN>
+    </TO>
+    <VIA>{n}</VIA>
+   </LNK>
+  </REPEAT>
+ </LNKS>
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE>
+   <SNAME>{FNAME}</SNAME>
+   <TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT>
+     <SNAME>Общие данные</SNAME>
+     <TYPE>ведомость</TYPE>
+     <FMT>A4</FMT>
+    </SHT>
+    <SHT>
+     <SNAME>Общие данные</SNAME>
+     <TYPE>текст</TYPE>
+     <FMT>A4</FMT>
+     <svg viewBox="0 0 210 297">
+      <text x="30" y="25" font-size="5.11" class="text">Насосная станция с частотным управлением</text>
+      <text x="25" y="40" font-size="3.65" class="text">Количество насосов — {pumps}. Для каждого предусмотрен отдельный частотник.</text>
+      <text x="25" y="47" font-size="3.65" class="text">Переключатели «Раб. — 0 — Авт.» и аварийные кнопки установлены на щите ЩН.</text>
+      <text x="25" y="54" font-size="3.65" class="text">Дистанционное управление — RS-485, Modbus RTU.</text>
+      <text x="25" y="61" font-size="3.65" class="text">Отбор давления расположен после каждого насоса, перед обратным клапаном.</text>
+      <text x="25" y="68" font-size="3.65" class="text">Насос с двигателем имеет единую позицию Н1…Н{pumps}.</text>
+      <text font-size="3.65" class="text" x="25" y="82">В режиме «Раб.» насос поддерживает давление встроенным ПИД-регулятором.</text>
+      <text font-size="3.65" class="text" x="25" y="89">Проект схемы для согласования. Номиналы защиты и настройки останова уточняются.</text>
+      <text font-size="3.65" class="text" x="25" y="96">Питание PT от ПЧ. Возврат измерительной петли GND–COM не подключён.</text>
+      <text font-size="3.65" class="text" x="25" y="103">Подключение возврата петли требует подтверждения изготовителя FST-650L.</text>
+      <text font-size="3.65" class="text" x="25" y="110">НЗ кнопка SB подаёт команду функционального останова через X3.</text>
+      <text font-size="3.65" class="text" x="25" y="117">Способ торможения и повторный пуск после SB должны быть определены до выпуска.</text>
+      <text font-size="3.65" class="text" x="25" y="124">Уставка давления, масштаб CCI и параметры ПИД назначаются до рабочего выпуска.</text>
+      <text font-size="3.65" class="text" x="25" y="131">Реакции на потерю связи и обрыв датчика должны быть заданы и проверены.</text>
+     </svg>
+    </SHT>
+    <REPEAT COUNT="{pumps}" GROUP_SIZE="4" INDEX="bank">
+     <SHT id="sa{bank}">
+      <SNAME>Схема автоматизации насосной станции</SNAME>
+      <TYPE>текст</TYPE>
+      <FMT IF="pumps&lt;=2">A4</FMT>
+      <FMT IF="pumps>2">A3</FMT>
+      <svg IF="pumps&lt;=2" viewBox="0 0 210 297">
+       <INCLUDE TPL="NsTech" ELEMENT="svg" />
+       <INCLUDE TPL="NsSA" ELEMENT="svg" />
+      </svg>
+      <svg IF="pumps>2" viewBox="0 0 420 297">
+       <INCLUDE TPL="NsTech" ELEMENT="svg" />
+       <g IF="bank=1"><INCLUDE TPL="NsSA" ELEMENT="svg" /></g>
+       <g IF="bank>1" transform="translate(0 40)"><INCLUDE TPL="NsSA" ELEMENT="svg" /></g>
+      </svg>
+     </SHT>
+    </REPEAT>
+    <REPEAT COUNT="{pumps}" GROUP_SIZE="2" INDEX="sheet">
+     <SHT id="sp{sheet}">
+      <SNAME>Принципиальная схема насосных приводов. Проект</SNAME>
+      <TYPE>схема принципиальная</TYPE>
+      <FMT>A3</FMT>
+      <svg viewBox="0 0 420 297">
+       <REPEAT COUNT="{sheet_count}" START="{sheet_first}" INDEX="n">
+        <Bl Name="Nsp" transform="translate(27 {30+n_index*140.5})">
+         <Pr bid="vfd">vfd{n}</Pr>
+         <Pr bid="pump">pump{n}</Pr>
+         <Pr bid="sensor">sensor{n}</Pr>
+         <Pr bid="breaker">qf{n}</Pr>
+         <Pr bid="selector">sa{n}</Pr>
+         <Pr bid="stop">sb{n}</Pr>
+         <Pr bid="n">{n}</Pr>
+         <Pr bid="r">{chain_drv{n}r}</Pr>
+         <Pr bid="s">{chain_drv{n}s}</Pr>
+         <Pr bid="t">{chain_drv{n}t}</Pr>
+         <Pr bid="u">{chain_drv{n}u}</Pr>
+         <Pr bid="v">{chain_drv{n}v}</Pr>
+         <Pr bid="w">{chain_drv{n}w}</Pr>
+         <Pr bid="common">{chain_drv{n}com}</Pr>
+         <Pr bid="run">{chain_drv{n}run}</Pr>
+         <Pr bid="auto">{chain_drv{n}auto}</Pr>
+         <Pr bid="halt">{chain_drv{n}stop}</Pr>
+         <Pr bid="sensor24">{chain_drv{n}sensor24}</Pr>
+         <Pr bid="sensorin">{chain_drv{n}sensorin}</Pr>
+         <Pr bid="l1">{chain_phase1}</Pr>
+         <Pr bid="l2">{chain_phase2}</Pr>
+         <Pr bid="l3">{chain_phase3}</Pr>
+         <Pr bid="pe">{chain_earth}</Pr>
+         <Pr bid="rsplus">{chain_rsplus}</Pr>
+         <Pr bid="rsminus">{chain_rsminus}</Pr>
+        </Bl>
+       </REPEAT>
+      </svg>
+     </SHT>
+    </REPEAT>
+    <REPEAT COUNT="{pumps}" GROUP_SIZE="4" INDEX="bank">
+     <SHT id="sv{bank}" TABLE_Y="55" DEVICE_GAP="1" FIT_CABLE_MARKS="1">
+      <SNAME>Схема внешних соединений</SNAME>
+      <TYPE>схема внешних соединений</TYPE>
+      <FMT>A3</FMT>
+     </SHT>
+    </REPEAT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME>
+   <TYPE>спецификация оборудования</TYPE>
+   <svg viewBox="0 0 420 297">
+    <text x="21.5" y="234.5" font-size="3.65" class="text">Возможна замена оборудования на аналогичное.</text>
+   </svg>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Приборы по месту</SNAME>
+     <OBJS>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>sensor{n}</REF>
+       </OBJ>
+      </REPEAT>
+     </OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>2. Щит управления и аппаратура</SNAME>
+     <OBJS>
+      <OBJ>
+       <REF>panel</REF>
+      </OBJ>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>vfd{n}</REF>
+       </OBJ>
+      </REPEAT>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>qf{n}</REF>
+       </OBJ>
+      </REPEAT>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>sa{n}</REF>
+       </OBJ>
+      </REPEAT>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>sb{n}</REF>
+       </OBJ>
+      </REPEAT>
+     </OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>3. Кабельные изделия</SNAME>
+     <OBJS>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>cable{n}</REF>
+       </OBJ>
+      </REPEAT>
+     </OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>4. Оборудование технологической части</SNAME>
+     <OBJS>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>pump{n}</REF>
+       </OBJ>
+      </REPEAT>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>vin{n}</REF>
+       </OBJ>
+       <OBJ>
+        <REF>vout{n}</REF>
+       </OBJ>
+      </REPEAT>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <OBJ>
+        <REF>cv{n}</REF>
+       </OBJ>
+      </REPEAT>
+     </OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>
