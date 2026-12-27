@@ -1,0 +1,140 @@
+<El Name="Модуль ввода аналоговых сигналов ОВЕН МВ110-224.8А">
+ <TYPE>прибор</TYPE>
+ <MARK>МВ110-224.8А</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>МВ110-224.8А</ALIAS>
+ <PIN>1</PIN>
+ <PIN>2</PIN>
+ <PIN>4</PIN>
+ <PIN>3</PIN>
+ <PIN>7</PIN>
+ <PIN>6</PIN>
+ <PIN>9</PIN>
+ <PIN>8</PIN>
+ <PIN>12</PIN>
+ <PIN>11</PIN>
+ <PIN>16</PIN>
+ <PIN>15</PIN>
+ <PIN>19</PIN>
+ <PIN>18</PIN>
+ <PIN>21</PIN>
+ <PIN>20</PIN>
+ <PIN>24</PIN>
+ <PIN>23</PIN>
+
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 26.6 205.2">
+  <!--Схема.dwg, лист 6, A2. МВ110-224.8А, изображение входов на листе. Корпус 24,6 × 197,2 мм, показаны только выводы схемы.-->
+  <Bl0 Name="Font" />
+  <Bl Name="Dev">
+   <Pr bid="1" width="24.6" height="197.2" />
+   <Pr bid="2" x="12.3" y="-2">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 4.7)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">1</Pr>
+   <Pr bid="4" PIN="1" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 9.7)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">2</Pr>
+   <Pr bid="4" PIN="2" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 27.2)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">4</Pr>
+   <Pr bid="4" PIN="4" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 32.2)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">3</Pr>
+   <Pr bid="4" PIN="3" cx="0" />
+  </Bl>
+  <rect x="5" y="24.7" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="29.7" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 29.7)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 1</text>
+  <Bl Name="Trm" transform="translate(0 49.5)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">7</Pr>
+   <Pr bid="4" PIN="7" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 54.5)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">6</Pr>
+   <Pr bid="4" PIN="6" cx="0" />
+  </Bl>
+  <rect x="5" y="47.0" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="52.0" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 52.0)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 2</text>
+  <Bl Name="Trm" transform="translate(0 71.8)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">9</Pr>
+   <Pr bid="4" PIN="9" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 76.8)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">8</Pr>
+   <Pr bid="4" PIN="8" cx="0" />
+  </Bl>
+  <rect x="5" y="69.3" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="74.3" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 74.3)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 3</text>
+  <Bl Name="Trm" transform="translate(0 94.1)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">12</Pr>
+   <Pr bid="4" PIN="12" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 99.1)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">11</Pr>
+   <Pr bid="4" PIN="11" cx="0" />
+  </Bl>
+  <rect x="5" y="91.6" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="96.6" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 96.6)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 4</text>
+  <Bl Name="Trm" transform="translate(0 116.4)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">16</Pr>
+   <Pr bid="4" PIN="16" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 121.4)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">15</Pr>
+   <Pr bid="4" PIN="15" cx="0" />
+  </Bl>
+  <rect x="5" y="113.9" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="118.9" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 118.9)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 5</text>
+  <Bl Name="Trm" transform="translate(0 138.7)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">19</Pr>
+   <Pr bid="4" PIN="19" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 143.7)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">18</Pr>
+   <Pr bid="4" PIN="18" cx="0" />
+  </Bl>
+  <rect x="5" y="136.2" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="141.2" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 141.2)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 6</text>
+  <Bl Name="Trm" transform="translate(0 161.0)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">21</Pr>
+   <Pr bid="4" PIN="21" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 166.0)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">20</Pr>
+   <Pr bid="4" PIN="20" cx="0" />
+  </Bl>
+  <rect x="5" y="158.5" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="163.5" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 163.5)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 7</text>
+  <Bl Name="Trm" transform="translate(0 183.4)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">24</Pr>
+   <Pr bid="4" PIN="24" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 188.4)">
+   <Pr bid="1" width="5"/>
+   <Pr bid="2" x="2.5">23</Pr>
+   <Pr bid="4" PIN="23" cx="0" />
+  </Bl>
+  <rect x="5" y="180.9" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+  <text x="7.5" y="185.9" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 7.5 185.9)" font-size="3.65" class="text" font-family="gost" fill="black">Вход 8</text>
+ </svg>
+</El>

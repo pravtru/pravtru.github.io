@@ -1,0 +1,15 @@
+<El Name="Шунтирующий резистор для токового входа">
+ <TYPE>электроаппарат</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>1</PIN>
+ <PIN>2</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -3 22 11">
+  <Bl0 Name="Font"/>
+  <!-- ГОСТ 2.728-74. Геометрия блока R1 сохраняется, подпись под резистором. -->
+  <Bl Name="R1">
+   <Pr bid="caption" y="6">{POS}</Pr>
+  </Bl>
+  <circle cx="0" cy="0" r="0" PIN="1"/>
+  <circle cx="20" cy="0" r="0" PIN="2"/>
+ </svg>
+</El>

@@ -1,0 +1,18 @@
+<El Name="Клемма проходная">
+ <var id="caption" default="{POS}"/>
+ <var id="show_block" default="0"/>
+ <var id="caption_x" default="0"/><var id="caption_y" default="4"/><var id="caption_anchor" default="middle"/>
+ <TYPE>электроаппарат</TYPE><SNAME>Клемма проходная</SNAME><UNIT>шт</UNIT>
+ <PIN>1</PIN>
+ <svg tip="SP" viewBox="-10 -3 20 10" xmlns="http://www.w3.org/2000/svg">
+  <text IF="show_block=1" x="0" y="-4" font-size="3.65" text-anchor="middle" class="text">{BLOCK}</text>
+  <Bl Name="XT1"><Pr bid="2" x="{caption_x}" y="{caption_y}" text-anchor="{caption_anchor}">{caption}</Pr></Bl>
+  <circle cx="0" cy="0" r="0" PIN="1"/>
+ </svg>
+ <svg tip="SV" viewBox="-3 -8 11 19" xmlns="http://www.w3.org/2000/svg">
+  <text id="block" x="2.5" y="-3" font-size="5.11" text-anchor="middle" class="text">{BLOCK}</text>
+  <rect x="0" y="0" width="5" height="10" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
+  <text id="number" x="0" y="0" transform="translate(3.75 5) rotate(-90)" font-size="3.65" text-anchor="middle" class="text">{NUMBER}</text>
+  <circle id="pin" cx="2.5" cy="0" r="0" PIN="1"/>
+ </svg>
+</El>
