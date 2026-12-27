@@ -1,0 +1,60 @@
+<El Name="Погружной гидростатический уровнемер ОВЕН ПД100И-ДГ0,06-167-0,25-5">
+ <TYPE>прибор</TYPE>
+ <SNAME>Погружной гидростатический уровнемер</SNAME>
+ <FAMILY>ПД100И · 167</FAMILY>
+ <MARK>ПД100И-ДГ0,06-167-0,25-5</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/pd100i_model_167</SOURCE>
+ <ALIAS>ПД100И-ДГ0,06-167-0,25-5</ALIAS>
+ <PRM>4–20 мА, кабель 5 м с капилляром</PRM>
+ <FUNC>LT</FUNC>
+ <PIN>P</PIN>
+ <PIN>I</PIN>
+ <PIN>PE</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA">
+   <Pr bid="2">LT</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 26 18">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="24" height="10"/>
+   <Pr bid="2" x="12" y="-2">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 2.5)">
+   <Pr bid="1" width="5"/><Pr bid="2" x="2.5">+</Pr><Pr bid="4" PIN="P"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(19 2.5)">
+   <Pr bid="1" width="5"/><Pr bid="2" x="2.5">-</Pr><Pr bid="4" PIN="I" cx="5"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(19 7.5)">
+   <Pr bid="1" width="5"/><Pr bid="2" x="2.5">PE</Pr><Pr bid="4" PIN="PE" cx="5"/>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -7 26 37">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="24" height="14"/>
+   <Pr bid="2" x="12" y="-2">{POS}</Pr>
+  </Bl>
+  <g stroke="#000000" stroke-width="0.2" fill="none">
+   <path d="M 0 9 H 24 M 8 9 V 14 M 16 9 V 14"/>
+   <path d="M 4 14 V 28 M 12 14 V 28 M 20 14 V 28"/>
+  </g>
+  <g font-size="3.65" text-anchor="middle" class="text">
+   <text x="4" y="12.75">+</text>
+   <text x="12" y="12.75">-</text>
+   <text x="20" y="12.75">PE</text>
+   <text transform="translate(3.2 21) rotate(-90)">{LNK_P}</text>
+   <text transform="translate(11.2 21) rotate(-90)">{LNK_I}</text>
+   <text transform="translate(19.2 21) rotate(-90)">{LNK_PE}</text>
+  </g>
+  <circle cx="4" cy="28" r="0" PIN="P"/>
+  <circle cx="12" cy="28" r="0" PIN="I"/>
+  <circle cx="20" cy="28" r="0" PIN="PE"/>
+ </svg>
+</El>

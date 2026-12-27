@@ -1,0 +1,125 @@
+<El Name="Панельный контроллер с Ethernet ОВЕН СПК1хх [М01]">
+ <TYPE>прибор</TYPE>
+ <SNAME>Панельный контроллер с Ethernet</SNAME>
+ <FAMILY>СПК1хх [М01]</FAMILY>
+ <MARK>СПК110 [М01]</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <PRM>питание 24 В, адаптер СПК1ХХ в комплекте</PRM>
+ <MANUAL>https://docs.owen.ru/product/spk1xx/doc/rukovodstvo-po-ekspluatacii-spk1hh-m01/podklucenie</MANUAL>
+ <SOURCE>https://owen.ru/product/spk1xx</SOURCE>
+ <ALIAS>СПК107</ALIAS>
+ <ALIAS>СПК110</ALIAS>
+ <PROTOCOL name="Modbus RTU / ASCII / TCP" interface="RS-485, Ethernet" source="https://owen.ru/product/spk1xx/specifications">
+  <NOTE name="Применимость">Роли портов и адреса переменных определяются прикладным проектом. Для сверки используйте конфигурацию устройства и таблицу переменных проекта.</NOTE>
+ </PROTOCOL>
+ <PARAMETERS source="https://owen.ru/product/spk1xx/specifications">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485, Ethernet" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus RTU / ASCII / TCP" default="—" access="—"/>
+   <PARAM code="Режим" name="Роль в сети" range="Master / Slave" default="—" access="—"/>
+  </GROUP>
+ </PARAMETERS>
+ <var id="MARK" name="Исполнение" default="СПК110 [М01]">
+  <opt value="СПК110 [М01]" name="СПК110 [М01]"/>
+  <opt value="СПК107 [М01]" name="СПК107 [М01]"/>
+ </var>
+ <var id="port" name="Канал адаптера СПК1ХХ" default="2">
+  <opt value="1" name="RS-485-1 (COM1)"/>
+  <opt value="2" name="RS-485-2 (COM2)"/>
+  <opt value="3" name="RS-485-3 (COM2)"/>
+ </var>
+ <!-- Номера справа относятся к комплектному адаптеру СПК1ХХ, слева к разъёму питания. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 38 38">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="36" height="30"/>
+   <Pr bid="2" x="18" y="-2">{POS}</Pr>
+   <Pr bid="3" x="18" y="5">{MARK}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 10)">
+   <Pr bid="1" width="5"/><Pr bid="2" x="2.5">3</Pr>
+   <Pr bid="3" x="7" text-anchor="start">+24 В</Pr>
+   <Pr bid="4" cx="0" PIN="PWR:3"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 16)">
+   <Pr bid="1" width="5"/><Pr bid="2" x="2.5">2</Pr>
+   <Pr bid="3" x="7" text-anchor="start">GND</Pr>
+   <Pr bid="4" cx="0" PIN="PWR:2"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 22)">
+   <Pr bid="1" width="5"/><Pr bid="2" x="2.5">1</Pr>
+   <Pr bid="3" x="7" text-anchor="start">FE</Pr>
+   <Pr bid="4" cx="0" PIN="PWR:1"/>
+  </Bl>
+  <text x="27" y="11.2" text-anchor="middle" class="text" font-size="3.65">RS-485-{port}</text>
+  <g IF="port=1">
+   <Bl Name="Trm" transform="translate(31 16)">
+    <Pr bid="1" width="5"/><Pr bid="2" x="2.5">1</Pr>
+    <Pr bid="3" x="-2" text-anchor="end">A</Pr>
+    <Pr bid="4" cx="5" PIN="485-1:A"/>
+   </Bl>
+   <Bl Name="Trm" transform="translate(31 22)">
+    <Pr bid="1" width="5"/><Pr bid="2" x="2.5">2</Pr>
+    <Pr bid="3" x="-2" text-anchor="end">B</Pr>
+    <Pr bid="4" cx="5" PIN="485-1:B"/>
+   </Bl>
+  </g>
+  <g IF="port=2">
+   <Bl Name="Trm" transform="translate(31 16)">
+    <Pr bid="1" width="5"/><Pr bid="2" x="2.5">3</Pr>
+    <Pr bid="3" x="-2" text-anchor="end">A</Pr>
+    <Pr bid="4" cx="5" PIN="485-2:A"/>
+   </Bl>
+   <Bl Name="Trm" transform="translate(31 22)">
+    <Pr bid="1" width="5"/><Pr bid="2" x="2.5">4</Pr>
+    <Pr bid="3" x="-2" text-anchor="end">B</Pr>
+    <Pr bid="4" cx="5" PIN="485-2:B"/>
+   </Bl>
+  </g>
+  <g IF="port=3">
+   <Bl Name="Trm" transform="translate(31 16)">
+    <Pr bid="1" width="5"/><Pr bid="2" x="2.5">5</Pr>
+    <Pr bid="3" x="-2" text-anchor="end">A</Pr>
+    <Pr bid="4" cx="5" PIN="485-3:A"/>
+   </Bl>
+   <Bl Name="Trm" transform="translate(31 22)">
+    <Pr bid="1" width="5"/><Pr bid="2" x="2.5">6</Pr>
+    <Pr bid="3" x="-2" text-anchor="end">B</Pr>
+    <Pr bid="4" cx="5" PIN="485-3:B"/>
+   </Bl>
+  </g>
+ </svg>
+ <!-- Интерфейсная пара со стороны линии. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -7 26 37">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="24" height="14"/>
+   <Pr bid="2" x="12" y="-2">{POS}</Pr>
+   <Pr bid="3" x="12" y="6">RS-485-{port}</Pr>
+  </Bl>
+  <g stroke="#000000" stroke-width="0.2" fill="none">
+   <path d="M 0 9 H 24 M 12 9 V 14 M 6 14 V 28 M 18 14 V 28"/>
+  </g>
+  <g font-size="3.65" text-anchor="middle" class="text">
+   <g IF="port=1">
+    <text x="6" y="12.75">1 (A)</text>
+    <text x="18" y="12.75">2 (B)</text>
+    <circle cx="6" cy="28" r="0" PIN="485-1:A"/>
+    <circle cx="18" cy="28" r="0" PIN="485-1:B"/>
+   </g>
+   <g IF="port=2">
+    <text x="6" y="12.75">3 (A)</text>
+    <text x="18" y="12.75">4 (B)</text>
+    <circle cx="6" cy="28" r="0" PIN="485-2:A"/>
+    <circle cx="18" cy="28" r="0" PIN="485-2:B"/>
+   </g>
+   <g IF="port=3">
+    <text x="6" y="12.75">5 (A)</text>
+    <text x="18" y="12.75">6 (B)</text>
+    <circle cx="6" cy="28" r="0" PIN="485-3:A"/>
+    <circle cx="18" cy="28" r="0" PIN="485-3:B"/>
+   </g>
+  </g>
+ </svg>
+</El>

@@ -1,0 +1,104 @@
+<El Name="Управление вентиляцией ОВЕН ТРМ33-Щ7.ТС.RS">
+ <TYPE>прибор</TYPE>
+ <SNAME>Контроллер вентиляции</SNAME>
+ <FAMILY>ТРМ33</FAMILY>
+ <MARK>ТРМ33-Щ7.ТС.RS</MARK>
+ <ALIAS>ТРМ33</ALIAS>
+ <PRM>три входа ТС, RS-485, ~220 В</PRM>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/trm33</SOURCE>
+ <PROTOCOL name="Modbus" interface="RS-485" source="https://owen.ru/downloads/re_trm33_shh7.pdf">
+  <NOTE name="Адресация">В таблице указан начальный адрес в HEX. Учитывайте исполнение, версию ПО, тип данных и длину значения. Для настройки сверяйтесь с руководством ОВЕН.</NOTE>
+  <NOTE name="Права доступа">Если права для отдельного регистра не подтверждены, в таблице указано «Уточнить доступ».</NOTE>
+  <REGISTER address="0145" name="Причина последнего старта программы прибора exit" access="R" scale="—" page="48"/>
+  <REGISTER address="039B" name="Код последней сетевой ошибки n.Err" access="R" scale="—" page="48"/>
+  <REGISTER address="03AF" name="Скорость обмена BPS" access="RW" scale="Word 16" page="49"/>
+  <REGISTER address="03B0" name="Тип контроля четности PrtY" access="RW" scale="Word 16" page="49"/>
+  <REGISTER address="03B1" name="Количество стоп-бит Sbit" access="RW" scale="Word 16" page="49"/>
+  <REGISTER address="03B5" name="Задержка передачи квитанции rS.dL" access="RW" scale="Word 16" page="49"/>
+  <REGISTER address="03B2" name="Адрес прибора Addr" access="RW" scale="Word 16" page="49"/>
+  <REGISTER address="0478" name="Запись изменений в EEPROM и перестройка UART Aply" access="W" scale="Word 16" page="49"/>
+  <REGISTER address="0000" name="Параметры группы U PrmU" access="check" scale="—" page="49"/>
+  <REGISTER address="0100" name="Параметры группы P PrmP" access="check" scale="—" page="49"/>
+  <REGISTER address="0200" name="Параметры группы F PrmF" access="check" scale="—" page="49"/>
+  <REGISTER address="0300" name="Параметры группы A PrmA" access="check" scale="—" page="49"/>
+  <REGISTER address="B8DF" name="Измеренное значение температуры PV" access="R" scale="—" page="49"/>
+  <REGISTER address="0D1C" name="Числовое значение сдвига (∆max). ShFt" access="R" scale="—" page="50"/>
+  <REGISTER address="1190" name="Значение температуры пр-иточного воздуха (Тавар). t.AL" access="R" scale="—" page="50"/>
+  <REGISTER address="D0F3" name="Уставка по приточному воздуху. Air" access="R" scale="—" page="50"/>
+  <REGISTER address="2E50" name="Разрешенная величина снижения температуры обратной воды. t.dn" access="check" scale="—" page="50"/>
+  <REGISTER address="02BC" name="Числовое значение сдвига (∆max). ShFt" access="check" scale="—" page="50"/>
+  <REGISTER address="02C0" name="Значение температуры пр-иточного воздуха (Тавар). t.AL" access="check" scale="—" page="50"/>
+  <REGISTER address="02C4" name="Уставка по приточному воздуху. Air" access="check" scale="—" page="50"/>
+  <REGISTER address="02C8" name="Разрешенная величина снижения температуры обратной воды. t.dn" access="check" scale="—" page="50"/>
+ </PROTOCOL>
+ <PARAMETERS source="https://owen.ru/downloads/re_trm33_shh7.pdf">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus" default="—" access="—"/>
+  </GROUP>
+  <GROUP id="REG" name="Параметры прибора">
+   <PARAM code="0x03AF" name="Скорость обмена BPS" range="Word 16" default="—" access="RW" page="49"/>
+   <PARAM code="0x03B0" name="Тип контроля четности PrtY" range="Word 16" default="—" access="RW" page="49"/>
+   <PARAM code="0x03B1" name="Количество стоп-бит Sbit" range="Word 16" default="—" access="RW" page="49"/>
+   <PARAM code="0x03B5" name="Задержка передачи квитанции rS.dL" range="Word 16" default="—" access="RW" page="49"/>
+   <PARAM code="0x03B2" name="Адрес прибора Addr" range="Word 16" default="—" access="RW" page="49"/>
+   <PARAM code="0x0478" name="Запись изменений в EEPROM и перестройка UART Aply" range="Word 16" default="—" access="W" page="49"/>
+  </GROUP>
+ </PARAMETERS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*"/>
+ <var id="device_layout" name="Компоновка корпуса" default="standard">
+  <opt value="standard" name="Обычная"/>
+  <opt value="compact" name="Компактная"/>
+ </var>
+ <!-- ОВЕН ТРМ33-Щ7.ТС.RS, рисунок В.3. Только используемые клеммы, без резерва. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 107 136">
+  <Bl0 Name="Font"/>
+  <Device pos="{POS}" mark="ТРМ33-Щ7.ТС.RS" pins="{pins}" layout="{device_layout}">
+   <Group block="P230" side="L" title="Питание">
+    <Pin n="25" label="~220 В" requires="26"/>
+    <Pin n="26" label="~220 В" requires="25"/>
+   </Group>
+   <Group block="AI" side="L" title="Наружный воздух">
+    <Pin id="pin48" n="48" label="ТС, вывод 1" requires="47 46"/>
+    <Pin n="47" label="ТС, вывод 2" requires="48 46" gap="5"/>
+    <Pin n="46" label="ТС, вывод 3" requires="48 47" gap="5"/>
+   </Group>
+   <Group block="AI" side="L" title="Обратная вода">
+    <Pin id="pin44" n="44" label="ТС, вывод 1" requires="43 42"/>
+    <Pin n="43" label="ТС, вывод 2" requires="44 42" gap="5"/>
+    <Pin n="42" label="ТС, вывод 3" requires="44 43" gap="5"/>
+   </Group>
+   <Group block="AI" side="L" title="Приточный воздух">
+    <Pin id="pin38" n="38" label="ТС, вывод 1" requires="37 36"/>
+    <Pin n="37" label="ТС, вывод 2" requires="38 36" gap="5"/>
+    <Pin n="36" label="ТС, вывод 3" requires="38 37" gap="5"/>
+   </Group>
+   <Group block="DR" side="R" title="Релейные выходы">
+    <Pin n="1" label="Авария" requires="2"/>
+    <Pin n="2" label="Авария" requires="1"/>
+    <Pin n="3" label="Жалюзи, открыть" requires="4"/>
+    <Pin n="4" label="Жалюзи, общий"/>
+    <Pin n="5" label="Жалюзи, закрыть" requires="4"/>
+    <Pin n="8" label="КЗР, открыть" requires="9"/>
+    <Pin n="9" label="КЗР, общий"/>
+    <Pin n="10" label="КЗР, закрыть" requires="9"/>
+   </Group>
+   <Group block="DI" side="R" title="Дискретные входы">
+    <Pin n="13" label="Блокировка" requires="14"/>
+    <Pin n="14" label="Блокировка" requires="13"/>
+    <Pin n="15" label="С3" requires="16"/>
+    <Pin n="16" label="С3" requires="15"/>
+    <Pin n="17" label="С2" requires="18"/>
+    <Pin n="18" label="С2" requires="17"/>
+    <Pin n="19" label="С1" requires="20"/>
+    <Pin n="20" label="С1" requires="19"/>
+   </Group>
+   <Group block="R485" side="R" title="RS-485">
+    <Pin n="23" label="B" requires="24"/>
+    <Pin n="24" label="A" requires="23"/>
+   </Group>
+  </Device>
+ </svg>
+</El>

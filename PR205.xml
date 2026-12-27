@@ -16,11 +16,11 @@
     <Pin n="4" label="+24 В" requires="3"/>
    </Group>
    <Group block="AI" side="L" title="Универсальные входы">
-    <Pin n="5" label="AI1 I" requires="7"/>
+    <Pin id="pin5" n="5" label="AI1 I" requires="7"/>
     <Pin n="6" label="AI1 U" requires="7"/>
-    <Pin n="7" label="COM AI1–AI2"/>
+    <Pin id="pin7" n="7" label="COM AI1–AI2"/>
     <Pin n="8" label="AI2 U" requires="7"/>
-    <Pin n="9" label="AI2 I" requires="7"/>
+    <Pin id="pin9" n="9" label="AI2 I" requires="7"/>
     <Pin n="10" label="AI3 I" requires="12"/>
     <Pin n="11" label="AI3 U" requires="12"/>
     <Pin n="12" label="COM AI3–AI4"/>
@@ -29,13 +29,13 @@
    </Group>
    <Group block="DI" side="L">
     <Pin n="15" label="COM DI1–DI4"/>
-    <Pin n="16" label="DI1" requires="15"/>
-    <Pin n="17" label="DI2" requires="15"/>
-    <Pin n="18" label="DI3" requires="15"/>
-    <Pin n="19" label="DI4" requires="15"/>
-    <Pin n="20" label="COM DI5–DI6"/>
-    <Pin n="21" label="DI5" requires="20"/>
-    <Pin n="22" label="DI6" requires="20"/>
+    <Pin id="pin16" n="16" label="DI1" requires="15"/>
+    <Pin id="pin17" n="17" label="DI2" requires="15"/>
+    <Pin id="pin18" n="18" label="DI3" requires="15"/>
+    <Pin id="pin19" n="19" label="DI4" requires="15"/>
+    <Pin id="pin20" n="20" label="COM DI5–DI6"/>
+    <Pin id="pin21" n="21" label="DI5" requires="20"/>
+    <Pin id="pin22" n="22" label="DI6" requires="20"/>
     <Pin n="23" label="COM FDI1–FDI2"/>
     <Pin n="24" label="FDI1" requires="23"/>
     <Pin n="25" label="FDI2" requires="23"/>

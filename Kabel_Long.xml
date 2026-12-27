@@ -1,0 +1,12 @@
+<El Name="Кабель с удлинённой полкой для марки">
+ <TYPE>кабель</TYPE>
+ <UNIT>м</UNIT>
+ <PIN>1</PIN><PIN>2</PIN>
+ <svg tip="SV" viewBox="-48 -22 54 44" xmlns="http://www.w3.org/2000/svg">
+  <Bl0 Name="Font"/>
+  <El Name="Kabel">
+   <Pr bid="leader" points="0,-11 -3,-14 -46,-14"/>
+   <Pr bid="2" x="-46"/>
+  </El>
+ </svg>
+</El>

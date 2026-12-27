@@ -1,0 +1,67 @@
+<El Name="Термометр сопротивления с головкой ОВЕН ДТС045-50М.В3.60">
+ <TYPE>прибор</TYPE>
+ <SNAME>Термометр сопротивления с головкой</SNAME>
+ <FAMILY>ДТСхх5</FAMILY>
+ <MARK>ДТС045-50М.В3.60</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/dtshh5_termosoprotivleniya_s_kommutatcionnoj_golovkoj</SOURCE>
+ <ALIAS>1дТС 045 - 50М.В3.60</ALIAS>
+ <FUNC>TE</FUNC>
+ <PRM>50М, класс B, три провода, 60 мм</PRM>
+ <PIN>1</PIN>
+ <PIN>2</PIN>
+ <PIN>3</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA">
+   <Pr bid="2">TE</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -20 34 36">
+  <Bl0 Name="Font"/>
+  <!-- Общее плечо ЧЭ выведено отдельно на контакты 1 и 3. Корпус TSP без масштабирования. -->
+  <Bl Name="TSP" transform="translate(7 -2)">
+   <Pr bid="terminals" display="none"/>
+   <Pr bid="position" x="8" y="-11" font-size="5.11">{POS}</Pr>
+  </Bl>
+  <path d="M 30 -10 H 0 V 10 H 30 M 0 0 H 7 M 17 0 H 30" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <circle cx="0" cy="0" r="0.5"/>
+  <Bl Name="XT1">
+   <Pr bid="1" transform="translate(30 -10)"/><Pr bid="2">1</Pr>
+  </Bl>
+  <Bl Name="XT1">
+   <Pr bid="1" transform="translate(30 0)"/><Pr bid="2">2</Pr>
+  </Bl>
+  <Bl Name="XT1">
+   <Pr bid="1" transform="translate(30 10)"/><Pr bid="2">3</Pr>
+  </Bl>
+  <circle cx="30" cy="-10" r="0" PIN="1"/>
+  <circle cx="30" cy="0" r="0" PIN="2"/>
+  <circle cx="30" cy="10" r="0" PIN="3"/>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -7 26 37">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="24" height="14"/>
+   <Pr bid="2" x="12" y="-2">{POS}</Pr>
+   <Pr bid="3" x="12" y="6">50М</Pr>
+  </Bl>
+  <g stroke="#000000" stroke-width="0.2" fill="none">
+   <path d="M 0 9 H 24 M 8 9 V 14 M 16 9 V 14"/>
+   <path d="M 4 14 V 28 M 12 14 V 28 M 20 14 V 28"/>
+  </g>
+  <g font-size="3.65" text-anchor="middle" class="text">
+   <text x="4" y="12.75">1</text>
+   <text x="12" y="12.75">2</text>
+   <text x="20" y="12.75">3</text>
+   <text transform="translate(3.2 21) rotate(-90)">{LNK_1}</text>
+   <text transform="translate(11.2 21) rotate(-90)">{LNK_2}</text>
+   <text transform="translate(19.2 21) rotate(-90)">{LNK_3}</text>
+  </g>
+  <circle cx="4" cy="28" r="0" PIN="1"/>
+  <circle cx="12" cy="28" r="0" PIN="2"/>
+  <circle cx="20" cy="28" r="0" PIN="3"/>
+ </svg>
+</El>

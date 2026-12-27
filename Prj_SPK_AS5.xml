@@ -1,0 +1,275 @@
+<Prj Name="ОВЕН. Сеть RS-485 со СПК и АС5">
+ <var id="panel" name="Панельный контроллер" type="e" default="СПК110 [М01]">
+  <opt value="СПК110 [М01]" name="СПК110 [М01]"/>
+  <opt value="СПК107 [М01]" name="СПК107 [М01]"/>
+ </var>
+ <var id="port" name="Канал адаптера СПК1ХХ" type="e" default="2">
+  <opt value="1" name="RS-485-1 (COM1)"/>
+  <opt value="2" name="RS-485-2 (COM2)"/>
+  <opt value="3" name="RS-485-3 (COM2)"/>
+ </var>
+ <var id="repeaters" name="Количество повторителей АС5" type="i" min="1" max="4" default="1"/>
+ <var id="wire" name="Кабель внешних линий" type="e" default="КИПвЭнг(А)-LS 2х2х0,78">
+  <opt value="КИПвЭнг(А)-LS 2х2х0,78" name="КИПвЭнг(А)-LS 2х2х0,78"/>
+  <opt value="КИПвЭнг(А)-HF 2х2х0,78" name="КИПвЭнг(А)-HF 2х2х0,78"/>
+ </var>
+ <var id="length" name="Длина W{index} до первого прибора сегмента {index}, м" type="i" min="1" max="1200" default="105" repeat="repeaters"/>
+
+ <OBJS>
+  <OBJ id="cabinet">
+   <SNAME>Щит автоматизации</SNAME><POS>ЩА</POS><TPL>Shchit_ShA</TPL>
+   <VIEW><TYPE>схема внешних соединений</TYPE></VIEW>
+   <OBJS>
+    <OBJ id="spk">
+     <SNAME>Панельный контроллер</SNAME><POS>A1</POS><TPL>SPK1xx_M01</TPL>
+     <MARK>{panel}</MARK><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE></VIEW>
+    </OBJ>
+    <REPEAT COUNT="{repeaters}" INDEX="n">
+     <OBJ id="as{n}">
+      <SNAME>Повторитель RS-485</SNAME><POS>D{n}</POS><TPL>AS5</TPL><QTY>1</QTY>
+      <VIEW><TYPE>схема принципиальная</TYPE></VIEW>
+     </OBJ>
+    </REPEAT>
+    <REPEAT COUNT="{repeaters*2}" INDEX="k">
+     <OBJ id="xt{k}">
+      <SNAME>Клемма проходная</SNAME><POS>XT1.{k}</POS><TPL>Xt</TPL>
+      <BLOCK>XT1</BLOCK><NUMBER>{k}</NUMBER><QTY>1</QTY>
+      <VIEW><TYPE>схема внешних соединений</TYPE></VIEW>
+     </OBJ>
+    </REPEAT>
+   </OBJS>
+  </OBJ>
+  <REPEAT COUNT="{repeaters}" INDEX="n">
+   <OBJ id="field{n}">
+    <SNAME>Первый прибор линии</SNAME><POS>Сегмент {n}</POS><TPL>RS485_Field</TPL>
+    <VIEW><TYPE>схема внешних соединений</TYPE></VIEW>
+   </OBJ>
+   <OBJ id="cable{n}">
+    <SNAME>Кабель интерфейсный</SNAME><POS>W{n}</POS><TPL>Kabel_Long</TPL>
+    <MARK>{wire}</MARK><QTY>{length_{n}}</QTY>
+    <FROM><SNAME>ЩА</SNAME></FROM><TO><SNAME>Сегмент {n}</SNAME></TO>
+    <VIEW><TYPE>схема внешних соединений</TYPE></VIEW>
+   </OBJ>
+  </REPEAT>
+ </OBJS>
+
+ <!-- 0A и 0B идут непрерывно через входы всех АС5. Каждый выход образует свою пару. -->
+ <CHAINS>
+  <CHAIN id="plus" number="803">
+   <PIN id="p" object="A1" name="PWR:3"/>
+   <ROUTE d="M 30 {p.y} H {p.x}"/>
+  </CHAIN>
+  <CHAIN id="zero" number="804">
+   <PIN id="z" object="A1" name="PWR:2"/>
+   <ROUTE d="M 30 {z.y} H {z.x}"/>
+  </CHAIN>
+  <CHAIN id="fe" number="FE">
+   <PIN id="fe" object="A1" name="PWR:1"/>
+   <ROUTE d="M 30 {fe.y} H {fe.x}"/>
+  </CHAIN>
+  <CHAIN id="phase" number="L">
+   <ROUTE d="M 48 59 V {l{repeaters}.y}"/>
+   <REPEAT COUNT="{repeaters}" INDEX="n">
+    <PIN id="l{n}" object="D{n}" name="PWR:1"/>
+    <ROUTE d="M 48 {l{n}.y} H {l{n}.x}"/>
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="neutral" number="N">
+   <ROUTE d="M 40 59 V {n{repeaters}.y}"/>
+   <REPEAT COUNT="{repeaters}" INDEX="n">
+    <PIN id="n{n}" object="D{n}" name="PWR:2"/>
+    <ROUTE d="M 40 {n{n}.y} H {n{n}.x}"/>
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="busA" number="0A">
+   <PIN id="a" object="A1" name="485-{port}:A"/>
+   <ROUTE d="M {a.x} {a.y} H 93 V {a{repeaters}.y}"/>
+   <REPEAT COUNT="{repeaters}" INDEX="n">
+    <PIN id="a{n}" object="D{n}" name="IN:A"/>
+    <ROUTE d="M 93 {a{n}.y} H {a{n}.x}"/>
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="busB" number="0B">
+   <PIN id="b" object="A1" name="485-{port}:B"/>
+   <ROUTE d="M {b.x} {b.y} H 85 V {b{repeaters}.y}"/>
+   <REPEAT COUNT="{repeaters}" INDEX="n">
+    <PIN id="b{n}" object="D{n}" name="IN:B"/>
+    <ROUTE d="M 85 {b{n}.y} H {b{n}.x}"/>
+   </REPEAT>
+  </CHAIN>
+  <REPEAT COUNT="{repeaters}" INDEX="n">
+   <CHAIN id="outA{n}" number="{n}A">
+    <PIN id="out" object="D{n}" name="OUT:A"/>
+    <PIN id="xa" object="XT1.{n*2-1}" name="1"/>
+    <PIN id="line" object="Сегмент {n}" name="A"/>
+    <ROUTE d="M {out.x} {out.y} H 160"/>
+   </CHAIN>
+   <CHAIN id="outB{n}" number="{n}B">
+    <PIN id="out" object="D{n}" name="OUT:B"/>
+    <PIN id="xb" object="XT1.{n*2}" name="1"/>
+    <PIN id="line" object="Сегмент {n}" name="B"/>
+    <ROUTE d="M {out.x} {out.y} H 160"/>
+   </CHAIN>
+  </REPEAT>
+ </CHAINS>
+
+ <LNKS>
+  <REPEAT COUNT="{repeaters}" INDEX="n">
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_outA{n}}</POS>
+    <FROM><SNAME>Сегмент {n}</SNAME><PIN>A</PIN></FROM>
+    <TO><SNAME>XT1.{n*2-1}</SNAME><PIN>1</PIN></TO><VIA>W{n}</VIA>
+   </LNK>
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_outB{n}}</POS>
+    <FROM><SNAME>Сегмент {n}</SNAME><PIN>B</PIN></FROM>
+    <TO><SNAME>XT1.{n*2}</SNAME><PIN>1</PIN></TO><VIA>W{n}</VIA>
+   </LNK>
+  </REPEAT>
+ </LNKS>
+
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT>
+     <SNAME>Сеть RS-485. Схема электрическая принципиальная</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <ObjView Name="spk" transform="translate(42 17)">
+       <Pr bid="MARK">{panel}</Pr>
+       <Pr bid="port">{port}</Pr>
+      </ObjView>
+      <ChainPath ref="plus" index="1"/>
+      <ChainPath ref="zero" index="1"/>
+      <ChainPath ref="fe" index="1"/>
+      <ChainPath ref="phase" index="1"/>
+      <ChainPath ref="neutral" index="1"/>
+      <ChainPath ref="busA" index="1"/>
+      <ChainPath ref="busB" index="1"/>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="36" y="25.8">{chain_plus}</text>
+       <text x="36" y="31.8">{chain_zero}</text>
+       <text x="36" y="37.8">{chain_fe}</text>
+       <text x="85" y="31.8">{chain_busA}</text>
+       <text x="81.5" y="37.8">{chain_busB}</text>
+       <text x="44" y="52">~220 В</text>
+       <text x="48" y="57">{chain_phase}</text>
+       <text x="40" y="57">{chain_neutral}</text>
+      </g>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <path d="M 170 10 H 220 V {54+repeaters*42} H 170 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+       <text x="195" y="27">Контроллер A1</text>
+       <text x="195" y="33">Ведущий порт</text>
+       <text x="195" y="39">RS-485-{port}</text>
+      </g>
+      <REPEAT COUNT="{repeaters}" INDEX="n">
+       <g transform="translate(0 {16+n*42})">
+        <ObjView Name="as{n}" transform="translate(103 0)"/>
+        <ChainPath ref="phase" index="{n+1}"/>
+        <ChainPath ref="neutral" index="{n+1}"/>
+        <ChainPath ref="busA" index="{n+1}"/>
+        <ChainPath ref="busB" index="{n+1}"/>
+        <ChainPath ref="outA{n}" index="1"/>
+        <ChainPath ref="outB{n}" index="1"/>
+        <g class="text" font-size="3.65" text-anchor="middle">
+         <text x="151" y="22.8">{chain_outA{n}}</text>
+         <text x="151" y="28.8">{chain_outB{n}}</text>
+        </g>
+        <g class="text" font-size="5.11" text-anchor="middle">
+         <path d="M 170 -4 H 220" fill="none" stroke="#000000" stroke-width="0.2"/>
+         <text x="195" y="12">Повторитель D{n}</text>
+         <text x="195" y="18">Сегмент {n}</text>
+         <text x="195" y="24">Кабель W{n}</text>
+        </g>
+       </g>
+      </REPEAT>
+      <!-- Каждая следующая пара входов добавляет ответвления у предыдущего АС5.
+           Пересечения и повороты у последнего прибора остаются без точек. -->
+      <REPEAT COUNT="{repeaters}" INDEX="tap">
+       <g IF="tap_index&gt;0" transform="translate(0 {16+tap_index*42})">
+        <circle cx="48" cy="8" r="0.5"/>
+        <circle cx="40" cy="14" r="0.5"/>
+        <circle cx="93" cy="24" r="0.5"/>
+        <circle cx="85" cy="30" r="0.5"/>
+       </g>
+      </REPEAT>
+      <g class="text" font-size="3.65">
+       <text x="235" y="80" font-size="5.11">Подключение адаптера СПК1ХХ</text>
+       <text x="235" y="92">На A1 справа указаны клеммы комплектного адаптера.</text>
+       <text IF="port=1" x="235" y="100">RS-485-1. Контакты 1 и 6 разъёма COM1 соответствуют клеммам 1 (A) и 2 (B).</text>
+       <text IF="port=2" x="235" y="100">RS-485-2. Контакты 1 и 6 разъёма COM2 соответствуют клеммам 3 (A) и 4 (B).</text>
+       <text IF="port=3" x="235" y="100">RS-485-3. Контакты 7 и 8 разъёма COM2 соответствуют клеммам 5 (A) и 6 (B).</text>
+       <text x="235" y="115" font-size="5.11">Границы узла</text>
+       <text x="235" y="127">1. Панель A1 питается от источника 24 В постоянного тока в щите.</text>
+       <text x="240" y="133">Для АС5 предусмотрен отдельный ввод ~220 В. Источник и аппараты защиты</text>
+       <text x="240" y="139">в спецификацию узла не входят.</text>
+       <text x="235" y="148">2. Входы IN подключены к общей линии. Каждый выход OUT гальванически</text>
+       <text x="240" y="154">отделён от неё и обслуживает свой сегмент RS-485.</text>
+       <text x="235" y="163">3. Согласование на концах каждого сегмента выбирается по характеристикам</text>
+       <text x="240" y="169">кабеля и сети. Учесть встроенные резисторы адаптера и АС5.</text>
+       <text x="235" y="178">4. Настройка порта и протокола определяется программой контроллера.</text>
+      </g>
+     </svg>
+    </SHT>
+    <SHT id="sv" TABLE_Y="40">
+     <SNAME>Сеть RS-485. Схема внешних соединений</SNAME>
+     <TYPE>схема внешних соединений</TYPE><FMT>A3</FMT>
+     <svg tip="SV" viewBox="0 0 420 297">
+      <text x="25" y="20" font-size="5.11" class="text">Выходные сегменты RS-485. Внешние линии от щита ЩА</text>
+      <g class="text" font-size="3.65" transform="translate(5 0)">
+       <text x="260" y="51" font-size="5.11">Линии от выходов АС5</text>
+       <text x="260" y="63">Сегмент</text>
+       <text x="282" y="63">Выход</text>
+       <text x="304" y="63">Цепи A, B</text>
+       <text x="330" y="63">Клеммы XT1</text>
+       <text x="360" y="63">Кабель</text>
+       <text x="383" y="63">Длина, м</text>
+       <path d="M 260 66 H 407 M 260 {69+repeaters*9} H 407" stroke="#000000" stroke-width="0.2"/>
+       <REPEAT COUNT="{repeaters}" INDEX="n">
+        <g transform="translate(0 {65+n*9})">
+         <text x="260" y="0">{n}</text>
+         <text x="282" y="0">D{n} OUT</text>
+         <text x="304" y="0">{chain_outA{n}}, {chain_outB{n}}</text>
+         <text x="330" y="0">{n*2-1}, {n*2}</text>
+         <ObjView Name="cable{n}" field="POS" x="360" y="0">{POS}</ObjView>
+         <ObjView Name="cable{n}" field="QTY" x="383" y="0">{QTY}</ObjView>
+        </g>
+       </REPEAT>
+       <text x="260" y="120" font-size="5.11">Состав линии</text>
+       <text x="260" y="132">1. Витая пара идёт от клемм 1 (A) и 3 (B) выхода OUT повторителя.</text>
+       <text x="265" y="138">Вторая пара кабеля резервная. Подключение экранов — по проекту.</text>
+       <text x="260" y="148">2. Штриховой контур обозначает первый прибор за границей узла.</text>
+       <text x="265" y="154">В спецификации учтён кабель только до этого прибора.</text>
+       <text x="260" y="164">3. Длина всего сегмента с дальнейшей трассой — не более 1200 м.</text>
+       <text x="265" y="170">Допустимую длину уточнить по скорости и параметрам линии.</text>
+       <text x="260" y="180">4. Сигнальные линии прокладывать отдельно от силовых цепей.</text>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME>
+   <TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Аппаратура щита ЩА</SNAME>
+     <OBJS>
+      <OBJ><REF>spk</REF></OBJ>
+      <REPEAT COUNT="{repeaters}" INDEX="n"><OBJ><REF>as{n}</REF></OBJ></REPEAT>
+      <REPEAT COUNT="{repeaters*2}" INDEX="k"><OBJ><REF>xt{k}</REF></OBJ></REPEAT>
+     </OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>2. Кабельная продукция</SNAME>
+     <OBJS>
+      <REPEAT COUNT="{repeaters}" INDEX="n"><OBJ><REF>cable{n}</REF></OBJ></REPEAT>
+     </OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>

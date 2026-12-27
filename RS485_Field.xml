@@ -1,0 +1,22 @@
+<El Name="Граница внешней линии RS-485">
+ <TYPE>граница подключения</TYPE>
+ <PIN>A</PIN><PIN>B</PIN>
+ <!-- Граница задания без марки, единицы измерения и поставки прибора. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-2 -7 34 37">
+  <Bl0 Name="Font"/>
+  <g stroke="#000000" stroke-width="0.2" fill="none">
+   <path d="M 0 0 H 30 V 14 H 0 Z" stroke-dasharray="3 1"/>
+   <path d="M 9 14 V 28 M 21 14 V 28"/>
+  </g>
+  <g font-size="3.65" text-anchor="middle" class="text">
+   <text x="15" y="-2">{POS}</text>
+   <text x="15" y="5">RS-485</text>
+   <text x="9" y="12">A</text>
+   <text x="21" y="12">B</text>
+   <text transform="translate(8 21) rotate(-90)">{LNK_A}</text>
+   <text transform="translate(20 21) rotate(-90)">{LNK_B}</text>
+  </g>
+  <circle cx="9" cy="28" r="0" PIN="A"/>
+  <circle cx="21" cy="28" r="0" PIN="B"/>
+ </svg>
+</El>

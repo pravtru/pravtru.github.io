@@ -1,0 +1,50 @@
+<El Name="Поплавковый датчик уровня ОВЕН ПДУ-2Н.1.100.G1">
+ <TYPE>прибор</TYPE>
+ <SNAME>Поплавковый датчик уровня</SNAME>
+ <FAMILY>ПДУ-Н</FAMILY>
+ <MARK>ПДУ-2Н.1.100.G1</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/pdu_n</SOURCE>
+ <ALIAS>ПДУ-2Н.1.100.G1</ALIAS>
+ <PRM>один уровень, замыкающий контакт, 100 мм, G1</PRM>
+ <FUNC>LS</FUNC>
+ <PIN>2</PIN>
+ <PIN>1</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA">
+   <Pr bid="2">LS</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-3 -11 21 17">
+  <Bl0 Name="Font"/>
+  <!-- ПДУ-2Н с одним герконом. По схеме ОВЕН вывод 2 положительный. -->
+  <Bl Name="NO">
+   <Pr bid="2" y="-5.5">{POS}</Pr>
+   <Pr bid="3">2</Pr><Pr bid="4">1</Pr>
+  </Bl>
+  <circle cx="0" cy="0" r="0" PIN="2"/>
+  <circle cx="15" cy="0" r="0" PIN="1"/>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -7 26 37">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="24" height="14"/>
+   <Pr bid="2" x="12" y="-2">{POS}</Pr>
+  </Bl>
+  <g stroke="#000000" stroke-width="0.2" fill="none">
+   <path d="M 0 9 H 24 M 12 9 V 14"/>
+   <path d="M 6 14 V 28 M 18 14 V 28"/>
+  </g>
+  <g font-size="3.65" text-anchor="middle" class="text">
+   <text x="6" y="12.75">2 (+)</text>
+   <text x="18" y="12.75">1 (-)</text>
+   <text transform="translate(5.2 21) rotate(-90)">{LNK_2}</text>
+   <text transform="translate(17.2 21) rotate(-90)">{LNK_1}</text>
+  </g>
+  <circle cx="6" cy="28" r="0" PIN="2"/>
+  <circle cx="18" cy="28" r="0" PIN="1"/>
+ </svg>
+</El>
