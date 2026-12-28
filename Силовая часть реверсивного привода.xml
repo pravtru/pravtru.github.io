@@ -1,63 +1,52 @@
 ﻿<Bl Name="Схема электрическая принципиальная силовой части реверсивного электропривода">
-
-<svg viewBox="-18 -135 71 148" xmlns="http://www.w3.org/2000/svg">
+ <var id="prefix" name="Префикс позиции" default=""/>
+<svg viewBox="-23 -139 79 152" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
  <g transform="translate(0 0) rotate(0 0 0)">
   <circle cx="0" cy="0" r="5" fill="none" stroke="#000000" stroke-width="0.3"/>
   <circle cx="0" cy="0" r="10" fill="none" stroke="#000000" stroke-width="0.3"/>
-  <polyline points="-10,-10 -10,-49" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="0,-10 0,-49" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="10,-10 10,-49" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <polyline points="-10,-10 -10,-51" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <polyline points="0,-10 0,-51" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <polyline points="10,-10 10,-51" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="10,-10 7,-7" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="-10,-10 -7,-7" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <g transform="translate(-10 -50)"><Bl Name="KM1"><Pr bid="pz">КМ1</Pr></Bl></g>
+  <text font-size="5.11" x="-16" y="-57.5" text-anchor="middle" transform="rotate(-90 -16 -57.5)" class="text" font-family="gost">{prefix}KM1</text>
+  <Bl Name="NO"><Pr bid="1" transform="translate(-10 -50) rotate(-90 0 0)"/><Pr bid="2"> </Pr><Pr bid="3">2</Pr><Pr bid="4">1</Pr></Bl>
+  <Bl Name="NO"><Pr bid="1" transform="translate(0 -50) rotate(-90 0 0)"/><Pr bid="2"> </Pr><Pr bid="3">4</Pr><Pr bid="4">3</Pr></Bl>
+  <Bl Name="NO"><Pr bid="1" transform="translate(10 -50) rotate(-90 0 0)"/><Pr bid="2"> </Pr><Pr bid="3">6</Pr><Pr bid="4">5</Pr></Bl>
   <polyline points="-10,-66 -10,-104" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="0,-66 0,-104" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="10,-66 10,-104" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="30,-40 30,-49" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="40,-30 40,-49" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="50,-20 50,-49" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <g transform="translate(30 -50)"><Bl Name="KM1"><Pr bid="pz">КМ2</Pr></Bl></g>
+  <polyline points="30,-40 30,-51" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <polyline points="40,-30 40,-51" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <polyline points="50,-20 50,-51" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <text font-size="5.11" x="24" y="-57.5" text-anchor="middle" transform="rotate(-90 24 -57.5)" class="text" font-family="gost">{prefix}KM2</text>
+  <Bl Name="NO"><Pr bid="1" transform="translate(30 -50) rotate(-90 0 0)"/><Pr bid="2"> </Pr><Pr bid="3">2</Pr><Pr bid="4">1</Pr></Bl>
+  <Bl Name="NO"><Pr bid="1" transform="translate(40 -50) rotate(-90 0 0)"/><Pr bid="2"> </Pr><Pr bid="3">4</Pr><Pr bid="4">3</Pr></Bl>
+  <Bl Name="NO"><Pr bid="1" transform="translate(50 -50) rotate(-90 0 0)"/><Pr bid="2"> </Pr><Pr bid="3">6</Pr><Pr bid="4">5</Pr></Bl>
   <polyline points="30,-66 30,-75" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="40,-66 40,-85" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="50,-66 50,-95" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="-10" cy="-40" r="0.5" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="-10" cy="-40" r="0.5" fill="#000000" stroke="none"/>
   <polyline points="-10,-40 30,-40" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="10" cy="-30" r="0.5" fill="none" stroke="#000000" stroke-width="1"/>
-  <polyline points="10,-30 40,-30" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="0" cy="-20" r="0.5" fill="none" stroke="#000000" stroke-width="1"/>
-  <polyline points="0,-20 50,-20" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="-10" cy="-75" r="0.5" fill="none" stroke="#000000" stroke-width="1"/>
-  <polyline points="-10,-75 30,-75" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="0" cy="-85" r="0.5" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="0" cy="-30" r="0.5" fill="#000000" stroke="none"/>
+  <polyline points="0,-30 40,-30" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <circle cx="10" cy="-20" r="0.5" fill="#000000" stroke="none"/>
+  <polyline points="10,-20 50,-20" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <circle cx="10" cy="-75" r="0.5" fill="#000000" stroke="none"/>
+  <polyline points="10,-75 30,-75" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <circle cx="0" cy="-85" r="0.5" fill="#000000" stroke="none"/>
   <polyline points="0,-85 40,-85" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="10" cy="-95" r="0.5" fill="none" stroke="#000000" stroke-width="1"/>
-  <polyline points="10,-95 50,-95" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <text font-size="3.5" x="-15" y="-112.5" text-anchor="middle" class="text" font-family="gost" transform="rotate(-90 -15 -112.5)">QF1</text>
-  <circle cx="-10" cy="-105" r="1" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="-10,-106 -10,-109" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="-10,-109 -13.5,-115" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="-10,-115 -10,-119" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="-10" cy="-120" r="1" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="-10.99,-110.7 -11.86,-110.2 -13.37,-112.79 -12.51,-113.3" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="0" cy="-105" r="1" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="0,-106 0,-109" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="0,-109 -3.5,-115" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="0,-115 0,-119" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="0" cy="-120" r="1" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="10" cy="-105" r="1" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="10,-106 10,-109" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="10,-109 6.5,-115" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="0,-115 0,-119" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <circle cx="10" cy="-120" r="1" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <circle cx="-10" cy="-95" r="0.5" fill="#000000" stroke="none"/>
+  <polyline points="-10,-95 50,-95" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <text font-size="5.11" x="-16" y="-112.5" text-anchor="middle" transform="rotate(-90 -16 -112.5)" class="text" font-family="gost">{prefix}QF1</text>
+  <Bl Name="QF3"><Pr bid="1" transform="translate(-10 -105) rotate(-90 0 0)"/><Pr bid="2"> </Pr><Pr bid="3"> </Pr><Pr bid="4"> </Pr><Pr bid="5"> </Pr><Pr bid="6"> </Pr><Pr bid="7"> </Pr><Pr bid="8"> </Pr></Bl>
   <polyline points="-10,-121 -10,-130" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="0,-121 0,-130" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="10,-121 10,-130" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="-11.31,-111.25 8.69,-111.25" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <polyline points="-12.19,-112.75 7.81,-112.75" fill="none" stroke="#000000" stroke-width="0.2"/>
-  <text font-size="3.5" x="-10" y="-132" text-anchor="middle" class="text" font-family="gost">L1</text>
-  <text font-size="3.5" x="0" y="-132" text-anchor="middle" class="text" font-family="gost">L2</text>
-  <text font-size="3.5" x="10" y="-132" text-anchor="middle" class="text" font-family="gost">L3</text>
+  <text font-size="5.11" x="-10" y="-132" text-anchor="middle" class="text" font-family="gost">L1</text>
+  <text font-size="5.11" x="0" y="-132" text-anchor="middle" class="text" font-family="gost">L2</text>
+  <text font-size="5.11" x="10" y="-132" text-anchor="middle" class="text" font-family="gost">L3</text>
 </g>
 </svg>
 

@@ -28,17 +28,21 @@
  <text font-size="2.5" x="1.5" y="10.9" class="text">-</text>
 </svg>
 
-<svg tip="SV" viewBox="-9 -7 38 30" xmlns="http://www.w3.org/2000/svg">
- <Bl0 Name="Font"></Bl0>
- <text font-size="3.5" x="10.0" y="-2" text-anchor="middle" class="text">{POS}</text>
- <rect x="0" y="0" width="20" height="16" fill="none" stroke="#000000" stroke-width="0.3"/>
- <text font-size="2.5" x="10.0" y="20" text-anchor="middle" class="text">ПД100-ДИ</text>
- <line x1="20" y1="5" x2="26" y2="5" stroke="#000000" stroke-width="0.2"/>
- <circle cx="26" cy="5" r="0.8" PIN="+" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
- <text font-size="2.5" x="18.5" y="5.9" text-anchor="end" class="text">+</text>
- <line x1="20" y1="10" x2="26" y2="10" stroke="#000000" stroke-width="0.2"/>
- <circle cx="26" cy="10" r="0.8" PIN="-" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
- <text font-size="2.5" x="18.5" y="10.9" text-anchor="end" class="text">-</text>
+<svg tip="SV" viewBox="-2 -8 22 20" xmlns="http://www.w3.org/2000/svg">
+ <!-- Корпус 18 × 10 мм, клеммы + и − снизу. -->
+ <Bl0 Name="Font"/>
+ <Bl Name="Dev">
+  <Pr bid="1" width="18" height="10"/>
+  <Pr bid="2" x="9" y="-2">{POS}</Pr>
+ </Bl>
+ <Bl Name="Trm" transform="translate(4 7.5)">
+  <Pr bid="2">+</Pr>
+  <Pr bid="4" PIN="+" cx="2.5" cy="2.5"/>
+ </Bl>
+ <Bl Name="Trm" transform="translate(9 7.5)">
+  <Pr bid="2">-</Pr>
+  <Pr bid="4" PIN="-" cx="2.5" cy="2.5"/>
+ </Bl>
 </svg>
 
 </El>

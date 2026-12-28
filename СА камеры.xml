@@ -1,6 +1,6 @@
 ﻿<Bl Name="Схема автоматизации камеры">
 
-<svg viewBox="-3 -53 144 56" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-3 -70 144 76" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
  <g transform="translate(0 0) rotate(0 0 0)">
   <text font-size="3.5" x="0" y="-50" dominant-baseline="middle" class="text" font-family="gost">Ввод 1</text>

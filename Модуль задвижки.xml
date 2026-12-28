@@ -1,9 +1,9 @@
 ﻿<Bl Name="Модуль задвижки">
 
-<svg viewBox="-3 -25 46 28" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-3 -27 46 30" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
  <g transform="translate(0 0) rotate(0 0 0)">
-  <text id="1" font-size="3.5" x="20" y="-22" text-anchor="middle" class="text" font-family="gost">A1</text>
+  <text id="1" font-size="5.11" x="20" y="-22" text-anchor="middle" class="text" font-family="gost">A1</text>
   <polyline points="0,-20 40,-20 40,0 0,0 0,-20" fill="none" stroke="#000000" stroke-width="0.2"/>
   <g transform="translate(0 -10)"><Bl Name="Kl1" transform="translate(0 -5)"><Pr bid="3">14</Pr></Bl></g>
   <g transform="translate(0 -5)"><Bl Name="Kl1" transform="translate(0 -5)"><Pr bid="3">13</Pr></Bl></g>

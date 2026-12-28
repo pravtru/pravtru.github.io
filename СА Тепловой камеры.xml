@@ -1,6 +1,6 @@
 ﻿<Bl Name="Схема автоматизации тепловой камеры">
 
-<svg viewBox="-113 -38 334 151" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-113 -48 334 161" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
  <g transform="translate(0 0) rotate(0 0 0)">
   <text font-size="3.5" x="-110" y="-25" dominant-baseline="middle" class="text" font-family="gost">T1 в тепловую сеть</text>
@@ -30,7 +30,7 @@
   <polyline points="70,50 205,50" fill="none" stroke="#000000" stroke-width="1"/>
   <g transform="translate(205 50)"><Bl Name="TreugolnikSA"></Bl></g>
   <text font-size="3.5" x="218" y="50" dominant-baseline="middle" class="text" font-family="gost">Резерв в тоннель</text>
-  <polyline points="-5,-35 145,-35 145,70 -5,70 -5,-35" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <polyline points="-5,-45 145,-45 145,70 -5,70 -5,-45" fill="none" stroke="#000000" stroke-width="0.2"/>
   <polyline points="30,70 30,90 -5,90 -5,70" fill="none" stroke="#000000" stroke-width="0.2"/>
   <text font-size="3.5" x="-110" y="50" dominant-baseline="middle" class="text" font-family="gost">В канализацию</text>
   <polyline points="-64,50 20,50" fill="none" stroke="#000000" stroke-width="1"/>
