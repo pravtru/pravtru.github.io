@@ -25,7 +25,7 @@
  </svg>
  <svg tip="SV" viewBox="-2 -16 22 40" xmlns="http://www.w3.org/2000/svg">
   <Bl0 Name="Font"/>
-  <!-- Отбор и экран по 164_20-АТМ, л. 11 и 003-2019-АТМ, л. 15. Ось графы и кабеля x=9. -->
+  <!-- Отбор и экран. Ось графы и кабеля x=9. -->
   <g data-object="{POS}">
    <g stroke="#000000" stroke-width="0.2" fill="none">
     <path d="M 6.5 -15.5 H 11.5 M 9 -15.5 V -11.5 M 9 -3.5 V 0"/>
