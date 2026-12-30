@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<replays version="1">
+  <case id="tr-001" medium="water" boilers="3" individual="1" connection="exchange" exchangers="2">
+    <branch use="network" mode="direct" pumps="3" />
+  </case>
+  <case id="tr-002" medium="water" boilers="2" connection="separator">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-003" medium="water" boilers="2" individual="1" connection="direct">
+    <branch use="heating" mode="direct" pumps="2" />
+    <branch use="dhw" mode="single" pumps="2" units="2" primary="2" />
+  </case>
+  <case id="tr-004" medium="water" boilers="3" connection="direct">
+    <branch use="heating" mode="exchange" pumps="2" units="2" primary="2" />
+    <branch use="dhw" mode="single" pumps="2" units="2" primary="2" />
+  </case>
+  <case id="tr-005" medium="steam" boilers="3" individual="2" />
+  <case id="tr-006" medium="steam" boilers="3" individual="2" />
+  <case id="tr-007" medium="water" boilers="2" connection="separator">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-008" medium="steam" boilers="2" />
+  <case id="tr-009" medium="water" boilers="2" individual="2" connection="direct">
+    <branch use="network" mode="exchange" pumps="2" units="2" />
+    <branch use="dhw" mode="single" pumps="2" units="2" />
+  </case>
+  <case id="tr-010" medium="water" boilers="2" individual="1" connection="exchange" exchangers="2">
+    <branch use="heating" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-011" medium="water" boilers="3" individual="1" connection="direct">
+    <branch use="network" mode="exchange" pumps="2" units="2" />
+    <branch use="dhw" mode="single" pumps="2" units="2" />
+  </case>
+  <case id="tr-012" medium="water" boilers="2" individual="1" connection="direct">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-013" medium="water" boilers="3" connection="exchange" exchangers="2">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-014" medium="water" boilers="1" individual="1" connection="direct">
+    <branch use="heating" mode="direct" pumps="1" />
+    <branch use="heating" mode="direct" pumps="1" />
+    <branch use="heating" mode="direct" pumps="1" />
+    <branch use="air" mode="direct" pumps="1" />
+    <branch use="dhw" mode="single" pumps="1" units="1" primary="1" />
+  </case>
+  <case id="tr-015" medium="steam" boilers="1" individual="2" />
+  <case id="tr-016" medium="water" boilers="2" common="2" connection="separator" recirculation="true">
+    <branch use="combined" mode="direct" pumps="2" />
+    <branch use="dhw" mode="single" pumps="1" units="2" />
+  </case>
+  <case id="tr-017" medium="water" boilers="5" connection="direct">
+    <branch use="heating" mode="direct" pumps="2" />
+    <branch use="heating" mode="direct" pumps="2" />
+    <branch use="air" mode="direct" pumps="1" />
+    <branch use="dhw" mode="single" units="1" primary="1" />
+  </case>
+  <case id="tr-018" medium="water" boilers="3" common="2" makeup="2" connection="exchange" exchangers="3" recirculation="true">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-019" medium="water" boilers="3" common="2" makeup="2" connection="direct" recirculation="true">
+    <branch use="network" mode="exchange" pumps="2" units="3" />
+    <branch use="dhw" mode="single" units="1" />
+  </case>
+  <case id="tr-020" medium="water" boilers="3" common="2" makeup="2" connection="direct" recirculation="true">
+    <branch use="network" mode="exchange" pumps="2" units="4" />
+    <branch use="dhw" mode="single" pumps="1" units="1" />
+  </case>
+  <case id="tr-021" medium="steam" boilers="3" individual="2" />
+  <case id="tr-022" medium="steam" boilers="3" individual="2" />
+  <case id="tr-023" medium="steam" boilers="2" common="4" />
+  <case id="tr-024" medium="steam" boilers="3" individual="2" />
+  <case id="tr-025" medium="water" boilers="2" individual="1" connection="direct">
+    <branch use="heating" mode="mix" pumps="1" />
+    <branch use="dhw" mode="single" units="1" primary="1" />
+  </case>
+  <case id="tr-026" medium="water" boilers="3" makeup="1" connection="direct">
+    <branch use="network" mode="direct" pumps="2" />
+    <branch use="dhw" mode="single" pumps="1" units="1" primary="2" />
+  </case>
+  <case id="tr-027" medium="water" boilers="3" makeup="1" connection="direct">
+    <branch use="network" mode="direct" pumps="2" />
+    <branch use="dhw" mode="single" pumps="1" units="1" primary="2" />
+  </case>
+  <case id="tr-028" medium="water" boilers="3" individual="1" connection="direct">
+    <branch use="network" mode="direct" pumps="3" />
+  </case>
+  <case id="tr-029" medium="water" boilers="4" individual="1" connection="direct">
+    <branch use="network" mode="exchange" pumps="4" units="4" />
+    <branch use="own" mode="exchange" pumps="2" units="2" />
+  </case>
+  <case id="tr-030" medium="water" boilers="3" individual="1" connection="exchange" exchangers="2" secondary="2">
+    <branch use="network" mode="direct" />
+    <branch use="own" mode="direct" />
+  </case>
+  <case id="tr-031" medium="water" boilers="3" individual="1" makeup="2" connection="separator">
+    <branch use="network" mode="direct" pumps="2" />
+    <branch use="network" mode="direct" pumps="2" />
+    <branch use="network" mode="direct" />
+    <branch use="dhw" mode="single" pumps="2" units="2" primary="2" />
+  </case>
+  <case id="tr-032" medium="water" boilers="2" individual="1" connection="separator">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-033" medium="water" boilers="10" individual="1" connection="separator">
+    <branch use="heating" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-034" medium="water" boilers="3" individual="1" connection="direct">
+    <branch use="heating" mode="exchange" pumps="2" units="3" />
+    <branch use="dhw" mode="single" pumps="2" units="2" />
+  </case>
+  <case id="tr-035" medium="water" boilers="12" individual="1" connection="separator">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-036" medium="water" boilers="2" individual="2" makeup="2" connection="direct" recirculation="true">
+    <branch use="process" mode="exchange" pumps="2" units="2" split="true" />
+    <branch use="dhw" mode="single" pumps="2" units="2" />
+    <branch use="heating" mode="exchange" pumps="2" units="2" />
+  </case>
+  <case id="tr-037" medium="water" boilers="3" connection="direct">
+    <branch use="network" mode="direct" />
+  </case>
+  <case id="tr-038" medium="water" boilers="3" common="3" connection="exchange" exchangers="2">
+    <branch use="network" mode="direct" pumps="3" />
+  </case>
+  <case id="tr-039" medium="water" boilers="3" connection="direct">
+    <branch use="network" mode="direct" pumps="3" />
+    <branch use="own" mode="exchange" pumps="1" units="1" primary="1" />
+  </case>
+  <case id="tr-040" medium="water" boilers="2" connection="direct" recirculation="true">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-041" medium="water" boilers="10" individual="1" connection="separator">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-042" medium="water" boilers="2" connection="direct">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-043" medium="water" boilers="3" common="3" makeup="2" connection="direct" recirculation="true">
+    <branch use="network" mode="exchange" pumps="2" units="2" />
+    <branch use="dhw" mode="single" pumps="2" units="2" />
+  </case>
+  <case id="tr-044" medium="water" boilers="3" individual="1" connection="separator">
+    <branch use="network" mode="direct" pumps="3" />
+  </case>
+  <case id="tr-045" medium="water" boilers="2" connection="direct">
+    <branch use="heating" mode="mix" pumps="2" />
+    <branch use="dhw" mode="single" pumps="1" units="1" primary="1" />
+  </case>
+  <case id="tr-046" medium="water" boilers="3" connection="direct" recirculation="true">
+    <branch use="network" mode="direct" pumps="2" />
+  </case>
+  <case id="tr-047" medium="water" boilers="3" connection="direct">
+    <branch use="heating" mode="exchange" pumps="2" units="3" primary="2" split="true" />
+    <branch use="dhw" mode="single" units="2" />
+  </case>
+  <case id="tr-048" medium="water" boilers="3" individual="2" makeup="2" connection="direct">
+    <branch use="network" mode="exchange" pumps="5" units="3" />
+    <branch use="dhw" mode="single" pumps="1" units="1" />
+  </case>
+  <case id="tr-049" medium="water" boilers="2" common="2" connection="direct">
+    <branch use="heating" mode="exchange" pumps="1" units="1" />
+    <branch use="heating" mode="exchange" pumps="1" units="1" />
+    <branch use="dhw" mode="single" pumps="1" units="1" primary="1" />
+  </case>
+  <case id="tr-050" medium="water" boilers="2" common="2" connection="direct">
+    <branch use="heating" mode="exchange" pumps="1" units="1" />
+    <branch use="heating" mode="exchange" pumps="1" units="1" />
+    <branch use="dhw" mode="single" pumps="1" units="1" primary="1" />
+  </case>
+  <case id="tr-051" medium="water" boilers="3" common="3" connection="direct" recirculation="true">
+    <branch use="network" mode="direct" />
+  </case>
+  <case id="tr-052" medium="water" boilers="3" common="3" connection="direct" recirculation="true">
+    <branch use="network" mode="direct" />
+  </case>
+  <case id="tr-053" medium="water" boilers="3" common="3" connection="direct" recirculation="true">
+    <branch use="network" mode="direct" />
+  </case>
+  <case id="tr-054" medium="water" boilers="3" common="3" connection="direct" recirculation="true">
+    <branch use="network" mode="direct" />
+  </case>
+  <case id="tr-055" medium="water" boilers="5" connection="direct" recirculation="true">
+    <branch use="network" mode="direct" pumps="2" />
+    <branch use="network" mode="direct" pumps="2" />
+    <branch use="network" mode="direct" />
+  </case>
+</replays>
