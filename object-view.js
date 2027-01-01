@@ -27,8 +27,34 @@ function holds(condition, values) {
   return ({'=':a==b,'!=':a!=b,'>':a>b,'<':a<b,'>=':a>=b,'<=':a<=b})[m[2]];
  });
 }
+function expandRows(root, values, replace) {
+ const scope={...values};
+ for(const rows of root.querySelectorAll('Rows')){
+  const source=replace(rows.getAttribute('source'));
+  if(!Object.hasOwn(values,source))continue;
+  const fields=rows.getAttribute('fields').trim().split(/\s+/);
+  const records=values[source].split(/[,;\r\n]/).map(s=>s.trim()).filter(Boolean)
+   .map(record=>record.split(':').map(value=>value.trim()));
+  if(records.some(record=>record.length!==fields.length||record.some(value=>!value))){
+   throw Error('Формат записи '+fields.join(':'));
+  }
+  scope[source+'_count']=records.length;
+  fields.forEach((field,column)=>{
+   scope[field+'_length']=records.reduce((max,record)=>Math.max(max,record[column].length),1);
+  });
+  const content=root.ownerDocument.createDocumentFragment();
+  records.forEach((record,index)=>{
+   const local={...scope,row_index:index};
+   fields.forEach((field,column)=>local[field]=record[column]);
+   const row=rows.cloneNode(true);
+   apply(row,local);
+   content.append(...row.children);
+  });
+  rows.replaceWith(content);
+ }
+ return scope;
+}
 function apply(root, values) {
- for(const n of Array.from(root.querySelectorAll('[IF]'))){if(!holds(n.getAttribute('IF'),values))n.remove();else n.removeAttribute('IF');}
  const replace = s => s.replace(/\{([^{}]+)\}/g,(all,key)=>{
   if(Object.hasOwn(values,key))return values[key];
   const expr=key.replace(/[A-Za-z_]\w*/g,name=>values[name]??name);
@@ -41,6 +67,8 @@ function apply(root, values) {
   }
   return Number.isFinite(sum)?String(sum):all;
  });
+ if(root.querySelector('Rows'))values=expandRows(root,values,replace);
+ for(const n of Array.from(root.querySelectorAll('[IF]'))){if(!holds(n.getAttribute('IF'),values))n.remove();else n.removeAttribute('IF');}
  for(const n of [root,...root.querySelectorAll('*')]){
   for(const a of Array.from(n.attributes))if(a.name!=='IF')n.setAttribute(a.name,replace(a.value));
   for(const t of Array.from(n.childNodes))if(t.nodeType===3)t.nodeValue=replace(t.nodeValue);
@@ -243,11 +271,21 @@ async function render() {
  const sections={};for(const [id,title] of groups){const section=el('section',null,content);section.id=id;el('h2',title,section);sections[id]=section;}
  const general=sections.general;
  const vars=children(original,'var');if(vars.length){el('h3','Параметры объекта',general);const form=el('div',null,general,'params');for(const v of vars){
-  const label=el('label',v.getAttribute('name'),form);const opts=children(v,'opt');const input=el(opts.length?'select':'input',null,label,'form-control');
+  const label=el('label',v.getAttribute('name'),form);const opts=children(v,'opt');const isRows=v.getAttribute('type')==='rows';
+  const input=el(opts.length?'select':isRows?'textarea':'input',null,label,'form-control');
   if(opts.length)for(const o of opts){const option=el('option',o.getAttribute('name'),input);option.value=o.getAttribute('value');}
+  else if(isRows){input.rows=4;input.placeholder=v.getAttribute('placeholder')||'';}
   else {input.type=v.getAttribute('type')==='i'?'number':'text';for(const a of ['min','max'])if(v.hasAttribute(a))input.setAttribute(a,v.getAttribute(a));}
   if(v.getAttribute('id')==='SA_HEIGHT')input.step='any';
-  input.setAttribute('aria-label',v.getAttribute('name'));input.value=values[v.getAttribute("id")];input.addEventListener('change',async()=>{values[v.getAttribute("id")]=input.value;await render();});
+  const id=v.getAttribute('id');
+  input.setAttribute('aria-label',v.getAttribute('name'));input.value=values[id];
+  input.addEventListener('change',async()=>{
+   const previous=values[id];
+   values[id]=input.value;
+   try{await render();}
+   catch(error){values[id]=previous;input.setCustomValidity(error.message);input.reportValidity();}
+  });
+  if(isRows)input.addEventListener('input',()=>input.setCustomValidity(''));
  }}
  for(const v of vars.filter(v=>v.getAttribute('device')==='true')){
   const id=v.getAttribute('id'),details=el('details',null,general);
