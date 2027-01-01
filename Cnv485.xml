@@ -1,0 +1,17 @@
+<El Name="Внешний преобразователь RS-485/RS-232">
+ <TYPE>граница подключения</TYPE>
+ <PIN>A</PIN>
+ <PIN>B</PIN>
+ <PIN>RS232</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="D1"/>
+ <var id="turn" name="Поворот по часовой стрелке" default="0">
+  <opt value="0" name="0° · RS-232 сверху"/>
+  <opt value="90" name="90° · RS-232 справа"/>
+  <opt value="180" name="180° · RS-232 снизу"/>
+  <opt value="270" name="270° · RS-232 слева"/>
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-7 -7 31 31">
+  <Bl0 Name="Font"/>
+  <Bl Name="RS232_485"><Pr bid="2">{POS}</Pr><Pr bid="turn">{turn}</Pr></Bl>
+ </svg>
+</El>

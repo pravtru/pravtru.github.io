@@ -1,0 +1,5 @@
+<Bl Name="Точка соединения проводников">
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-2 -2 4 4">
+  <circle id="1" cx="0" cy="0" r="0.6" fill="#000000"/>
+ </svg>
+</Bl>

@@ -1,0 +1,50 @@
+<Bl Name="Одноканальный измеритель с питанием и RS-485">
+ <var id="supply1" name="Клемма L/+" type="s" default="1"/>
+ <var id="supply2" name="Клемма N/−" type="s" default="2"/>
+ <var id="input" name="Вход" type="s" default="Вход тока"/>
+ <var id="in1" name="Первая входная клемма" type="s" default="4"/>
+ <var id="in2" name="Вторая входная клемма" type="s" default="5"/>
+ <var id="sig1" name="Первый сигнал" type="s" default="S1"/>
+ <var id="sig2" name="Второй сигнал" type="s" default="S2"/>
+ <var id="portA" name="Клемма A" type="s" default="58"/>
+ <var id="portB" name="Клемма B" type="s" default="59"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-2 -8 74 47">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="70" height="37"/>
+   <Pr bid="2" display="none"/>
+   <Pr id="3" bid="3" x="35" y="23" font-size="5.11">Измеритель</Pr>
+  </Bl>
+  <g id="2" font-size="3.65" text-anchor="middle" class="text">
+   <text x="7" y="-3" font-size="5.11">P1</text>
+  </g>
+  <Bl Name="P230">
+   <Pr bid="1" display="none"/>
+   <Pr bid="2">
+    <Bl Name="Trm2H" transform="translate(30 0)">
+     <Pr bid="n1">{supply1}</Pr><Pr bid="n2">{supply2}</Pr>
+    </Bl>
+   </Pr>
+  </Bl>
+  <Bl Name="AI">
+   <Pr bid="1" display="none"/>
+   <Pr bid="2">
+    <Bl Name="Trm2V" transform="translate(0 12)">
+     <Pr bid="1">{input}</Pr>
+     <Pr bid="n1">{in1}</Pr><Pr bid="n2">{in2}</Pr>
+     <Pr bid="f1">{sig1}</Pr><Pr bid="f2">{sig2}</Pr>
+    </Bl>
+   </Pr>
+  </Bl>
+  <Bl Name="R485">
+   <Pr bid="1" display="none"/>
+   <Pr bid="2">
+    <Bl Name="Trm2V" transform="translate(55 12)">
+     <Pr bid="1">RS-485</Pr><Pr bid="side">R</Pr>
+     <Pr bid="n1">{portA}</Pr><Pr bid="n2">{portB}</Pr>
+     <Pr bid="f1">A</Pr><Pr bid="f2">B</Pr>
+    </Bl>
+   </Pr>
+  </Bl>
+ </svg>
+</Bl>

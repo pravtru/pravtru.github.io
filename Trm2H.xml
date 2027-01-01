@@ -1,0 +1,21 @@
+<Bl Name="Две клеммы с подключением сверху">
+ <var id="n1" type="s" name="Первая клемма" default="1"/>
+ <var id="n2" type="s" name="Вторая клемма" default="2"/>
+ <var id="f1" type="s" name="Назначение первой клеммы" default="L/+"/>
+ <var id="f2" type="s" name="Назначение второй клеммы" default="N/−"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -1 12 17">
+  <Bl0 Name="Font"/>
+  <path d="M 0 5 V 15 H 10 V 5 M 0 10 H 10 M 5 5 V 10" stroke="#000000" stroke-width="0.2" fill="none"/>
+  <text id="1" x="5" y="13.6" text-anchor="middle" class="text" font-size="3.1">Питание</text>
+  <Bl Name="Trm" transform="translate(0 2.5)">
+   <Pr bid="2">{n1}</Pr>
+   <Pr bid="3" font-size="3.1" x="2.5" y="6.2" text-anchor="middle">{f1}</Pr>
+   <Pr bid="4" cx="2.5" cy="-2.5" PIN="{n1}"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(5 2.5)">
+   <Pr bid="2">{n2}</Pr>
+   <Pr bid="3" font-size="3.1" x="2.5" y="6.2" text-anchor="middle">{f2}</Pr>
+   <Pr bid="4" cx="2.5" cy="-2.5" PIN="{n2}"/>
+  </Bl>
+ </svg>
+</Bl>

@@ -1,0 +1,15 @@
+<El Name="Предохранитель в вертикальной цепи">
+ <TYPE>электроаппарат</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>L</PIN>
+ <PIN>R</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="FU1"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-17 -2 21 24">
+  <Bl0 Name="Font"/>
+  <style>.fuse-vertical text { display: none !important }</style>
+  <g class="fuse-vertical" fill="none"><Bl Name="Fuse" transform="rotate(90)"/></g>
+  <text class="text" x="-4" y="11.5" text-anchor="end" font-size="4.3">{POS}</text>
+  <circle cx="0" cy="0" r="0" PIN="L"/>
+  <circle cx="0" cy="20" r="0" PIN="R"/>
+ </svg>
+</El>

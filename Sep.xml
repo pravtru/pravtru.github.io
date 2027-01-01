@@ -1,0 +1,5 @@
+<Bl Name="Разделительная линия листа">
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -2 52 4">
+  <line id="1" x1="0" y1="0" x2="50" y2="0" stroke="#000000" stroke-width="0.2"/>
+ </svg>
+</Bl>

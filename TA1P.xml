@@ -1,0 +1,13 @@
+<El Name="Трансформатор тока с одной вторичной обмоткой">
+ <TYPE>прибор</TYPE>
+ <UNIT>шт</UNIT>
+ <PIN>Л1</PIN>
+ <PIN>Л2</PIN>
+ <PIN>И1</PIN>
+ <PIN>И2</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="TA1"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-24 -17 36 34">
+  <Bl0 Name="Font"/>
+  <Bl Name="TA"><Pr bid="1">{POS}</Pr></Bl>
+ </svg>
+</El>
