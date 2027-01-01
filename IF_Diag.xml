@@ -1,0 +1,11 @@
+<Bl Name="Преобразователь интерфейсов, компактное обозначение">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8.5 -9 17 14">
+  <Bl0 Name="Font"/>
+  <path d="M -7.5 -3.75 H 7.5 V 3.75 H -7.5 Z M -7.5 3.75 L 7.5 -3.75" fill="none" stroke="#000000" stroke-width="0.25"/>
+  <text id="2" x="0" y="-5.25" class="text" text-anchor="middle" font-size="3.65">ПИ</text>
+  <text id="3" x="-6.6" y="-0.35" class="text" text-anchor="start" font-size="3.65">485</text>
+  <text id="4" x="6.6" y="2.85" class="text" text-anchor="end" font-size="3.65">USB</text>
+  <circle id="5" cx="-7.5" cy="0" r="0" PIN="RS485"/>
+  <circle id="6" cx="7.5" cy="0" r="0" PIN="USB"/>
+ </svg>
+</Bl>

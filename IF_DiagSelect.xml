@@ -1,0 +1,20 @@
+<Bl Name="Преобразователь интерфейсов, выбор пары">
+ <var id="POS" name="Позиционное обозначение" type="s" default="ПИ"/>
+ <var id="pair" name="Пара интерфейсов" default="usb">
+  <opt value="usb" name="485 / USB"/>
+  <opt value="serial" name="232 / 485"/>
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8.5 -9 17 14">
+  <Bl0 Name="Font"/>
+  <g IF="pair=usb">
+   <Bl Name="IF_Diag"><Pr bid="2">{POS}</Pr></Bl>
+  </g>
+  <g IF="pair=serial">
+   <Bl Name="IF_Diag">
+    <Pr bid="2">{POS}</Pr>
+    <Pr bid="3">232</Pr><Pr bid="4">485</Pr>
+    <Pr bid="5" PIN="RS232"/><Pr bid="6" PIN="RS485"/>
+   </Bl>
+  </g>
+ </svg>
+</Bl>

@@ -1,0 +1,43 @@
+<Bl Name="АС3-М, один разъём RS-232, питание и три вывода RS-485">
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-3 -8 29 39">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="25" height="30" stroke-width="0.3"/>
+   <Pr bid="2" visibility="hidden"/>
+   <Pr bid="3" visibility="hidden"/>
+  </Bl>
+  <text id="2" x="1" y="-1.5" font-size="5.11" class="text" text-anchor="middle">A8</text>
+  <path d="M 0 12 H 25 M 0 22.5 H 25" stroke="#000000" stroke-width="0.25" fill="none"/>
+  <text x="7.5" y="9.75" font-size="3.65" class="text" text-anchor="middle">=24В</text>
+  <Bl Name="R232P" transform="translate(19.5 0)">
+   <Pr bid="1" visibility="hidden"/>
+  </Bl>
+  <text x="12.5" y="19" font-size="5.11" class="text" text-anchor="middle">АС3-М</text>
+  <Bl Name="Trm" transform="translate(2.5 2.5)">
+   <Pr bid="1" fill="none"/>
+   <Pr bid="2">+</Pr>
+   <Pr bid="4" cx="2.5" cy="-2.5" PIN="PWR_PLUS"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(7.5 2.5)">
+   <Pr bid="1" fill="none"/>
+   <Pr bid="2">−</Pr>
+   <Pr bid="4" cx="2.5" cy="-2.5" PIN="PWR_MINUS"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(2.5 27.5)">
+   <Pr bid="1" fill="none"/>
+   <Pr bid="2">A</Pr>
+   <Pr bid="4" cx="2.5" cy="2.5" PIN="A"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(7.5 27.5)">
+   <Pr bid="1" fill="none"/>
+   <Pr bid="2" visibility="hidden"/>
+   <Pr bid="4" cx="2.5" cy="2.5" PIN="RS485_MID"/>
+  </Bl>
+  <Bl Name="GndT" transform="translate(10 27.5)"/>
+  <Bl Name="Trm" transform="translate(12.5 27.5)">
+   <Pr bid="1" fill="none"/>
+   <Pr bid="2">B</Pr>
+   <Pr bid="4" cx="2.5" cy="2.5" PIN="B"/>
+  </Bl>
+ </svg>
+</Bl>

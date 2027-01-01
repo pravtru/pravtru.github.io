@@ -1,0 +1,9 @@
+<Bl Name="Разъём RS-232 над корпусом прибора">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -8 12 13">
+  <Bl0 Name="Font"/>
+  <path id="1" d="M -3.5 0 H 3.5" stroke="#000000" stroke-width="0.25" stroke-linecap="square" fill="none"/>
+  <path id="2" d="M -3.5 0 V -7 H 3.5 V 0 L 0 -7 Z" stroke="#000000" stroke-width="0.25" fill="none"/>
+  <text id="3" x="0" y="3.75" font-size="3.65" class="text" text-anchor="middle">RS-232</text>
+  <circle id="4" cx="0" cy="-7" r="0" PIN="RS232"/>
+ </svg>
+</Bl>

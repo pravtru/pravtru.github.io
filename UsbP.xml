@@ -1,0 +1,9 @@
+<Bl Name="Разъём USB на принципиальной схеме">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 -3.5 15 7">
+  <Bl0 Name="Font"/>
+  <Bl Name="EthP">
+   <Pr bid="3">USB</Pr>
+   <Pr bid="4" PIN="USB"/>
+  </Bl>
+ </svg>
+</Bl>

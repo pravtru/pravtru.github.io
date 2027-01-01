@@ -1,0 +1,25 @@
+<Bl Name="Преобразователь RS-485/Ethernet с верхними клеммами A и B">
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-5 -6 22 31">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="16" height="18.5" stroke-width="0.3"/>
+   <Pr bid="2" visibility="hidden"/>
+   <Pr bid="3" visibility="hidden"/>
+  </Bl>
+  <text id="2" x="0" y="-1.5" class="text" text-anchor="middle" font-size="5.11">D2</text>
+  <text id="3" x="8" y="8.5" class="text" text-anchor="middle" font-size="3.65">МКОН</text>
+  <Bl Name="Trm" transform="translate(3 2.5)">
+   <Pr bid="1" fill="none"/>
+   <Pr bid="2">A</Pr>
+   <Pr bid="4" cx="2.5" cy="-2.5" PIN="A"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(8 2.5)">
+   <Pr bid="1" fill="none"/>
+   <Pr bid="2">B</Pr>
+   <Pr bid="4" cx="2.5" cy="-2.5" PIN="B"/>
+  </Bl>
+  <Bl Name="EthP" transform="translate(8 18.5) rotate(90)">
+   <Pr bid="3" visibility="hidden"/>
+  </Bl>
+ </svg>
+</Bl>

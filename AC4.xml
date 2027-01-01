@@ -1,0 +1,15 @@
+<El Name="Преобразователь интерфейсов USB/RS-485 АС4">
+ <TYPE>прибор</TYPE>
+ <MARK>АС4</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <PIN>A</PIN>
+ <PIN>T</PIN>
+ <PIN>B</PIN>
+ <PIN>USB</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="A1.2"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -6 27 27">
+  <Bl0 Name="Font"/>
+  <Bl Name="AC4_USB"><Pr bid="2">{POS}</Pr></Bl>
+ </svg>
+</El>

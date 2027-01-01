@@ -1,0 +1,17 @@
+<El Name="Автоматический преобразователь интерфейсов RS-232/RS-485 ОВЕН АС3-М">
+ <TYPE>прибор</TYPE>
+ <MARK>АС3-М</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>АС3-М</ALIAS>
+ <PIN>RS232</PIN>
+ <PIN>A</PIN>
+ <PIN>B</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="D1"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-5 -6 22.1 25">
+  <Bl0 Name="Font"/>
+  <Bl Name="RS232_485">
+   <Pr bid="2">{POS}</Pr>
+  </Bl>
+ </svg>
+</El>

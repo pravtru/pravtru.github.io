@@ -1,0 +1,32 @@
+<Bl Name="АС3, выбор изображения по составу выводов">
+ <var id="POS" name="Позиционное обозначение" type="s" default="D1"/>
+ <var id="variant" name="Изображение" default="serial">
+  <opt value="serial" name="RS232 одним разъёмом и A, B"/>
+  <opt value="db9" name="Только разъём DB9"/>
+  <opt value="contacts" name="RS232 контактами 2, 3, 4 и A, B"/>
+  <opt value="full" name="АС3-М-220 с тремя группами клемм"/>
+  <opt value="rxtx" name="RxD, TxD, GND и клеммы 1, 3, 2"/>
+  <opt value="power" name="Разъём RS-232, питание и три вывода RS-485"/>
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-4 -7 43 54">
+  <Bl0 Name="Font"/>
+  <g IF="variant=serial" transform="translate(9.4 14)">
+   <Bl Name="RS232_485"><Pr bid="2">{POS}</Pr></Bl>
+  </g>
+  <g IF="variant=db9" transform="translate(11 16)">
+   <Bl Name="AC3_DB9"><Pr bid="2">{POS}</Pr></Bl>
+  </g>
+  <g IF="variant=contacts" transform="translate(7.1 9)">
+   <Bl Name="AC3_234"><Pr bid="2">{POS}</Pr></Bl>
+  </g>
+  <g IF="variant=full">
+   <Bl Name="RS232_485_Trm"><Pr bid="2">{POS}</Pr></Bl>
+  </g>
+  <g IF="variant=rxtx" transform="translate(-0.5 2)">
+   <Bl Name="AC3_RxTx"><Pr bid="2">{POS}</Pr></Bl>
+  </g>
+  <g IF="variant=power" transform="translate(5 7.5)">
+   <Bl Name="AC3_Pwr"><Pr bid="2">{POS}</Pr></Bl>
+  </g>
+ </svg>
+</Bl>

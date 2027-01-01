@@ -1,0 +1,26 @@
+<El Name="Преобразователь интерфейсов RS-232/RS-485 ОВЕН АС3-М-220">
+ <TYPE>прибор</TYPE>
+ <MARK>АС3-М-220</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>АС3-М-220</ALIAS>
+ <ALIAS>AS3-M-220</ALIAS>
+ <PIN>PWR1</PIN>
+ <PIN>PWR2</PIN>
+ <PIN>PWR3</PIN>
+ <PIN>RS232_5</PIN>
+ <PIN>RS232_3</PIN>
+ <PIN>RS232_2</PIN>
+ <PIN>B</PIN>
+ <PIN>RS485_2</PIN>
+ <PIN>A</PIN>
+ <!-- Маркировка групп приведена по изображению на схеме. Обозначение исполнения и подключение питания требуют сверки с паспортом конкретного прибора. -->
+ <var id="POS" name="Позиционное обозначение" type="s" default="A5"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -6 37 52">
+  <Bl0 Name="Font"/>
+  <Bl Name="RS232_485_Trm">
+   <Pr bid="2">{POS}</Pr>
+   <Pr bid="3">АС3-М-220</Pr>
+  </Bl>
+ </svg>
+</El>

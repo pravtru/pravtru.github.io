@@ -1,0 +1,15 @@
+<El Name="Преобразователь протокола Modbus МКОН-230">
+ <TYPE>прибор</TYPE>
+ <MARK>МКОН-230</MARK>
+ <UNIT>шт</UNIT>
+ <ALIAS>МКОН-230</ALIAS>
+ <PIN>A</PIN><PIN>B</PIN><PIN>ETH</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="D2"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-5 -6 22 31">
+  <Bl0 Name="Font"/>
+  <Bl Name="RS485_Eth">
+   <Pr bid="2">{POS}</Pr>
+   <Pr bid="3">МКОН</Pr>
+  </Bl>
+ </svg>
+</El>
