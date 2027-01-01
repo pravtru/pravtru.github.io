@@ -270,7 +270,7 @@ async function render() {
  const content=document.getElementById('content');content.replaceChildren();
  const sections={};for(const [id,title] of groups){const section=el('section',null,content);section.id=id;el('h2',title,section);sections[id]=section;}
  const general=sections.general;
- const vars=children(original,'var');if(vars.length){el('h3','Параметры объекта',general);const form=el('div',null,general,'params');for(const v of vars){
+ const vars=children(original,'var').filter(v=>holds(v.getAttribute('IF'),values));if(vars.length){el('h3','Параметры объекта',general);const form=el('div',null,general,'params');for(const v of vars){
   const label=el('label',v.getAttribute('name'),form);const opts=children(v,'opt');const isRows=v.getAttribute('type')==='rows';
   const input=el(opts.length?'select':isRows?'textarea':'input',null,label,'form-control');
   if(opts.length)for(const o of opts){const option=el('option',o.getAttribute('name'),input);option.value=o.getAttribute('value');}

@@ -5,7 +5,7 @@
  <MAKER>Moeller</MAKER>
  <UNIT>шт</UNIT>
  <ALIAS>M22-WRK3</ALIAS>
- <PIN>13</PIN> <PIN>14</PIN> <PIN>23</PIN> <PIN>24</PIN>
+ <PIN>13</PIN> <PIN>14</PIN> <PIN>23</PIN> <PIN>24</PIN> <PIN>33</PIN> <PIN>34</PIN>
 
 <svg tip="SP" viewBox="-9 -7 46 30" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
@@ -25,5 +25,34 @@
  <circle cx="34" cy="10" r="0.8" PIN="24" fill="#FFFFFF" stroke="#000000" stroke-width="0.2"/>
  <text font-size="2.5" x="26.5" y="10.9" text-anchor="end" class="text">24</text>
 </svg>
-
+ <!-- Разнесённое изображение для схемы задвижек. -->
+ <svg tip="SPC" viewBox="-6 -28 38 96" xmlns="http://www.w3.org/2000/svg">
+  <Bl0 Name="Font"/>
+  <Bl Name="Perekl3">
+   <Pr bid="pitch">18</Pr>
+   <Pr bid="1" font-size="5.11" y="-5">{POS}</Pr>
+   <Pr bid="2_0" font-size="3.65">13</Pr><Pr bid="3_0" font-size="3.65">14</Pr>
+   <Pr bid="2_1" font-size="3.65">23</Pr><Pr bid="3_1" font-size="3.65">24</Pr>
+   <Pr bid="4_0" font-size="3.65" y="-10" transform="rotate(-90 15 -10)">Местн.</Pr>
+   <Pr bid="4_1" font-size="3.65" y="-10" transform="rotate(-90 20 -10)">Откл.</Pr>
+   <Pr bid="4_2" font-size="3.65" y="-10" transform="rotate(-90 25 -10)">Дистан.</Pr>
+  </Bl>
+  <circle cx="0" cy="0" r="0" PIN="13"/>
+  <circle cx="10" cy="0" r="0" PIN="14"/>
+  <circle cx="0" cy="18" r="0" PIN="23"/>
+  <circle cx="10" cy="18" r="0" PIN="24"/>
+  <g id="feedback" transform="translate(0 56)">
+   <Bl Name="Perekl3">
+    <Pr bid="contacts">1</Pr>
+    <Pr bid="active_position">3</Pr>
+    <Pr bid="1" font-size="5.11" y="-5">{POS}</Pr>
+    <Pr bid="2_0" font-size="3.65">33</Pr><Pr bid="3_0" font-size="3.65">34</Pr>
+    <Pr bid="4_0" font-size="3.65" y="-10" transform="rotate(-90 15 -10)">Местн.</Pr>
+    <Pr bid="4_1" font-size="3.65" y="-10" transform="rotate(-90 20 -10)">Откл.</Pr>
+    <Pr bid="4_2" font-size="3.65" y="-10" transform="rotate(-90 25 -10)">Дистан.</Pr>
+   </Bl>
+   <circle cx="0" cy="0" r="0" PIN="33"/>
+   <circle cx="10" cy="0" r="0" PIN="34"/>
+  </g>
+ </svg>
 </El>
