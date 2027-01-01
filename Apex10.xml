@@ -1,0 +1,121 @@
+<El Name="Регулятор отопления и ГВС ECL Apex 10">
+ <TYPE>прибор</TYPE>
+ <MARK>ECL Apex 10</MARK>
+ <MAKER>Danfoss</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>ECL Apex 10</ALIAS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*" />
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По исходной схеме" />
+  <opt value="standard" name="Обычная" />
+  <opt value="compact" name="Компактная" />
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -7 20.1 242.6">
+  <!--ECL Apex 10, рабочий вид TCU.-->
+  <Bl0 Name="Font" />
+  <Device pos="{POS}" mark="ECL Apex 10" pins="{pins}" layout="{device_layout}" source-box="-1 -7 20.1 242.6">
+   <Bl Name="Dev">
+    <Pr bid="1" width="18.1" height="234.6" />
+    <Pr bid="2" x="9.05" y="-2">{POS}</Pr>
+   </Bl>
+   <Group block="P24" side="L" title="XS11">
+    <text x="4.4" y="3.1" font-size="3.65" class="text" text-anchor="middle">XS11</text>
+    <Pin n="XS11:+" text="+" source-block="Trm" transform="translate(0 8.4)">
+     <Pr bid="2">+</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="XS11:-" text="-" source-block="Trm" transform="translate(0 13.4)">
+     <Pr bid="2">-</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="PE" source-block="point" cx="0" cy="18.4" />
+   </Group>
+   <Group block="AI" side="L" title="Входы">
+    <Pin n="1" source-block="Trm" transform="translate(0 38.4)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="2" source-block="Trm" transform="translate(0 43.4)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Входы">
+    <Pin n="9" source-block="Trm" transform="translate(0 64.3)">
+     <Pr bid="2">9</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="10" source-block="Trm" transform="translate(0 69.3)">
+     <Pr bid="2">10</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Входы">
+    <Pin n="5" source-block="Trm" transform="translate(0 90.3)">
+     <Pr bid="2">5</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="6" source-block="Trm" transform="translate(0 95.3)">
+     <Pr bid="2">6</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Входы">
+    <Pin n="7" source-block="Trm" transform="translate(0 116.2)">
+     <Pr bid="2">7</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="8" source-block="Trm" transform="translate(0 121.2)">
+     <Pr bid="2">8</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Входы">
+    <Pin n="19" source-block="Trm" transform="translate(0 141.7)">
+     <Pr bid="2">19</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="20" source-block="Trm" transform="translate(0 146.7)">
+     <Pr bid="2">20</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="DR" side="L" title="Выходы">
+    <Pin n="31" source-block="Trm" transform="translate(0 182.6)">
+     <Pr bid="2">31</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="32" source-block="Trm" transform="translate(0 187.6)">
+     <Pr bid="2">32</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="33" source-block="Trm" transform="translate(0 192.6)">
+     <Pr bid="2">33</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="34" source-block="Trm" transform="translate(0 197.6)">
+     <Pr bid="2">34</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="DR" side="L" title="Выходы">
+    <Pin n="35" source-block="Trm" transform="translate(0 211.8)">
+     <Pr bid="2">35</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="36" source-block="Trm" transform="translate(0 216.8)">
+     <Pr bid="2">36</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="37" source-block="Trm" transform="translate(0 221.8)">
+     <Pr bid="2">37</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="38" source-block="Trm" transform="translate(0 226.8)">
+     <Pr bid="2">38</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+  </Device>
+ </svg>
+</El>

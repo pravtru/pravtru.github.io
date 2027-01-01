@@ -1,0 +1,29 @@
+<El Name="Преобразователь избыточного давления ОВЕН ПД100-ДИ 1,6-0,5.И.11">
+ <TYPE>прибор</TYPE>
+ <MARK>ПД100-ДИ 1,6-0,5.И.11</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>ПД100-ДИ 1,6-0,5.И.11</ALIAS>
+ <FUNC>PT</FUNC>
+ <PRM>0…1,6 МПа</PRM>
+ <PIN>2</PIN>
+ <PIN>1</PIN>
+
+<svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 15.4 18">
+ <!--Клеммы 2 и 1, корпус 13,4 × 10 мм. PD100_DI имеет иную графику и клеммы +/−.-->
+ <Bl0 Name="Font" />
+ <Bl Name="Dev">
+  <Pr bid="1" width="13.4" height="10" />
+  <Pr bid="2" x="4.4" y="-2" font-size="5.11">{POS}</Pr>
+ </Bl>
+ <Bl Name="Trm" transform="translate(8.4 2.5)">
+  <Pr bid="2">2</Pr>
+  <Pr bid="4" PIN="2" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(8.4 7.5)">
+  <Pr bid="2">1</Pr>
+  <Pr bid="4" PIN="1" cx="5" />
+ </Bl>
+</svg>
+
+</El>

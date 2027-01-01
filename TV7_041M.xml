@@ -1,0 +1,123 @@
+<El Name="Тепловычислитель Термотроник ТВ7-04.1М">
+ <TYPE>прибор</TYPE>
+ <MARK>ТВ7-04.1М</MARK>
+ <MAKER>Термотроник</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>ТВ7-04.1М</ALIAS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*" />
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По исходной схеме" />
+  <opt value="standard" name="Обычная" />
+  <opt value="compact" name="Компактная" />
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-6 -7 25.1 232.6">
+  <!--Координаты исходника в масштабе 100:1.-->
+  <Bl0 Name="Font" />
+  <Device pos="{POS}" mark="ТВ7-04.1М" pins="{pins}" layout="{device_layout}" source-box="-6 -7 25.1 232.6">
+   <Bl Name="Dev">
+    <Pr bid="1" width="18.0" height="224.5" />
+    <Pr bid="2" x="9" y="-2">{POS}</Pr>
+   </Bl>
+   <Group block="R232" side="L" title="RS-232">
+    <polyline points="0,10 -5,12.5 0,15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <Pin n="RS232" source-block="point" cx="-5" cy="12.5" />
+   </Group>
+   <Group block="P24" side="L" title="PWR">
+    <Pin n="PWR:V+" text="V+" source-block="Trm" transform="translate(0 36.0)">
+     <Pr bid="2">V+</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="PWR:V-" text="V-" source-block="Trm" transform="translate(0 41.0)">
+     <Pr bid="2">V-</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="33.5" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(7.5 38.5) rotate(-90)">PWR</text>
+   </Group>
+   <Group block="AI" side="L" title="X1">
+    <Pin n="X1:1А" text="1А" source-block="Trm" transform="translate(0 52.0)">
+     <Pr bid="2">1А</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X1:2А" text="2А" source-block="Trm" transform="translate(0 57.0)">
+     <Pr bid="2">2А</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X1:3А" text="3А" source-block="Trm" transform="translate(0 62.0)">
+     <Pr bid="2">3А</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X1:4А" text="4А" source-block="Trm" transform="translate(0 67.0)">
+     <Pr bid="2">4А</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="49.5" width="5" height="20" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(7.5 59.5) rotate(-90)">X1</text>
+   </Group>
+   <Group block="AI" side="L" title="X1">
+    <Pin n="X1:1B" text="1B" source-block="Trm" transform="translate(0 77.9)">
+     <Pr bid="2">1B</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X1:2B" text="2B" source-block="Trm" transform="translate(0 82.9)">
+     <Pr bid="2">2B</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X1:3B" text="3B" source-block="Trm" transform="translate(0 87.9)">
+     <Pr bid="2">3B</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X1:4B" text="4B" source-block="Trm" transform="translate(0 92.9)">
+     <Pr bid="2">4B</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="75.4" width="5" height="20" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(7.5 85.4) rotate(-90)">X1</text>
+   </Group>
+   <Group block="DI" side="L" title="X4">
+    <Pin n="X4:2" text="2" source-block="Trm" transform="translate(0 105.5)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X4:1" text="1" source-block="Trm" transform="translate(0 110.5)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="103.0" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(7.5 108.0) rotate(-90)">X4</text>
+   </Group>
+   <Group block="DI" side="L" title="X4">
+    <Pin n="X4:5" text="5" source-block="Trm" transform="translate(0 142.6)">
+     <Pr bid="2">5</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X4:4" text="4" source-block="Trm" transform="translate(0 147.6)">
+     <Pr bid="2">4</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="140.1" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(7.5 145.1) rotate(-90)">X4</text>
+   </Group>
+   <Group block="AI" side="L" title="X6">
+    <Pin n="X6:1" text="1" source-block="Trm" transform="translate(0 180.1)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="177.6" width="5" height="5" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(7.5 180.1) rotate(-90)">X6</text>
+   </Group>
+   <Group block="AI" side="L" title="X6">
+    <Pin n="X6:2" text="2" source-block="Trm" transform="translate(0 202.3)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="X6:4" text="4" source-block="Trm" transform="translate(0 207.3)">
+     <Pr bid="2">4</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="199.8" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(7.5 204.8) rotate(-90)">X6</text>
+   </Group>
+  </Device>
+ </svg>
+</El>

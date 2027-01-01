@@ -1,0 +1,20 @@
+<El Name="Преобразователь давления ДДМ-03Т-16000ДИ">
+ <TYPE>прибор</TYPE>
+ <MARK>ДДМ-03Т-16000ДИ</MARK>
+ <MAKER>НПП «Промышленная автоматика» (Россия)</MAKER>
+ <UNIT>шт</UNIT>
+ <FUNC>PE</FUNC>
+ <PRM>0…1,6 МПа, 4–20 мА</PRM>
+ <ALIAS>ДДМ-03Т-16000ДИ</ALIAS>
+ <PIN>1</PIN>
+ <PIN>2</PIN>
+
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-2 -8 19 25" fill="none">
+  <!-- Клеммы 1 и 2. Полярность требует сверки. -->
+  <Bl Name="PT">
+   <Pr bid="position">{POS}</Pr>
+  </Bl>
+  <circle cx="15" cy="5" r="0" fill="none" stroke="none" PIN="1" />
+  <circle cx="15" cy="10" r="0" fill="none" stroke="none" PIN="2" />
+ </svg>
+</El>

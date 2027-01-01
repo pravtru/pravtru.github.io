@@ -1,0 +1,33 @@
+<El Name="Модуль ввода аналоговый ОВЕН МВ110-224.8АС">
+ <TYPE>прибор</TYPE>
+ <MARK>МВ110-224.8АС</MARK>
+ <ALIAS>МВ110-224.8АС</ALIAS>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <PIN>14</PIN>
+ <PIN>13</PIN>
+ <!-- Интерфейс RS-485 по схеме соединений внешних проводок, лист 22. Измерительные выводы требуют отдельного подтверждения. -->
+ <svg tip="SV" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 42.609 38.081">
+  <Bl0 Name="Font" />
+  <Bl Name="Dev">
+   <Pr bid="1" width="40.609" height="36.081" />
+   <Pr bid="2" x="4.163" y="19.292" font-size="3.65" transform="translate(4.163 18.041) rotate(-90) scale(0.8 1) translate(-4.163 -18.041)">{POS} (МВ110-224.8АС)</Pr>
+   <Pr bid="3" visibility="hidden" />
+  </Bl>
+  <line x1="7.858" y1="0" x2="7.858" y2="36.081" stroke="#000000" stroke-width="0.2" />
+  <Bl Name="Trm" transform="translate(12.906 31.079)">
+   <Pr bid="1" width="5.002" height="10.005" y="-5.003" />
+   <Pr bid="2" x="2.501" y="1.2515" transform="rotate(-90 2.501 0)">14</Pr>
+   <Pr bid="4" cx="2.501" cy="5.003" PIN="14" />
+  </Bl>
+  <rect x="12.906" y="10.680" width="5.002" height="15.396" fill="none" stroke="#000000" stroke-width="0.2" />
+  <text x="15.407" y="19.630" font-size="3.65" class="text" font-family="gost" text-anchor="middle" transform="translate(15.407 18.378) rotate(-90) scale(0.85 1) translate(-15.407 -18.378)">RS-485(A)</text>
+  <Bl Name="Trm" transform="translate(17.908 31.079)">
+   <Pr bid="1" width="5.002" height="10.005" y="-5.003" />
+   <Pr bid="2" x="2.501" y="1.2515" transform="rotate(-90 2.501 0)">13</Pr>
+   <Pr bid="4" cx="2.501" cy="5.003" PIN="13" />
+  </Bl>
+  <rect x="17.908" y="10.680" width="5.002" height="15.396" fill="none" stroke="#000000" stroke-width="0.2" />
+  <text x="20.409" y="19.630" font-size="3.65" class="text" font-family="gost" text-anchor="middle" transform="translate(20.409 18.378) rotate(-90) scale(0.85 1) translate(-20.409 -18.378)">RS-485(B)</text>
+ </svg>
+</El>

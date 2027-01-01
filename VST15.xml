@@ -1,0 +1,20 @@
+<El Name="Счётчик воды ВСТ-15">
+ <TYPE>прибор</TYPE>
+ <MARK>ВСТ-15</MARK>
+ <MAKER>Тепловодомер (Россия)</MAKER>
+ <UNIT>шт</UNIT>
+ <FUNC>FE</FUNC>
+ <ALIAS>ВСТ-15</ALIAS>
+ <ALIAS>Тепловодомер (Россия) ВСТ-15</ALIAS>
+ <PIN>1</PIN>
+ <PIN>2</PIN>
+
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-2 -8 19 40" fill="none">
+  <!-- Клеммы 1 и 2. -->
+  <Bl Name="WE">
+   <Pr bid="position">{POS}</Pr>
+  </Bl>
+  <circle cx="15" cy="12.5" r="0" fill="none" stroke="none" PIN="1" />
+  <circle cx="15" cy="17.5" r="0" fill="none" stroke="none" PIN="2" />
+ </svg>
+</El>

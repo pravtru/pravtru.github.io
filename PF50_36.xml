@@ -1,0 +1,23 @@
+<El Name="Расходомер-счётчик электромагнитный Питерфлоу РС50-36">
+ <TYPE>прибор</TYPE>
+ <MARK>Питерфлоу РС50-36</MARK>
+ <MAKER>Термотроник (Россия)</MAKER>
+ <UNIT>шт</UNIT>
+ <FUNC>FE</FUNC>
+ <ALIAS>Питерфлоу РС50-36</ALIAS>
+ <PIN>1</PIN>
+ <PIN>2</PIN>
+ <PIN>5</PIN>
+ <PIN>6</PIN>
+
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-2 -8 34 40" fill="none">
+  <!-- Схема подключения ТВ7, обозначения клемм 1, 2, 5, 6. -->
+  <Bl Name="WT">
+   <Pr bid="position">{POS}</Pr>
+  </Bl>
+  <circle cx="30" cy="5" r="0" fill="none" stroke="none" PIN="1" />
+  <circle cx="30" cy="10" r="0" fill="none" stroke="none" PIN="2" />
+  <circle cx="30" cy="20" r="0" fill="none" stroke="none" PIN="5" />
+  <circle cx="30" cy="25" r="0" fill="none" stroke="none" PIN="6" />
+ </svg>
+</El>

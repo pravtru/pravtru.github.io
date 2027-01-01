@@ -1,0 +1,1315 @@
+<El Name="Преобразователь частоты Schneider Electric Altivar 212 (ATV212)">
+ <TYPE>электроаппарат</TYPE>
+ <FAMILY>Altivar 212</FAMILY>
+ <MARK>{art}</MARK>
+ <MAKER>Schneider Electric</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://www.se.com/us/en/faqs/FA279758/</SOURCE>
+ <MANUAL>https://download.se.com/files?p_Doc_Ref=S1A53832&amp;p_File_name=ATV212-Installation-manual-EN-S1A53832-06.pdf</MANUAL>
+ <MANUAL>https://download.se.com/files?p_Doc_Ref=S1A53838&amp;p_File_name=ATV212_programming_manual_EN_S1A53838_04.pdf</MANUAL>
+ <MANUAL>https://download.se.com/files?p_Doc_Ref=S1A53844&amp;p_File_name=ATV212_Modbus_manual_EN_S1A53844_02.pdf</MANUAL>
+ <MANUAL>https://se.my.site.com/ckmContent/sfc/servlet.shepherd/document/download/069Kj00000bXre0IAC</MANUAL>
+ <var id="drive" name="Исполнение ATV212" device="true" type="e" default="ATV212HD11N4">
+  <opt value="ATV212H075M3X" name="ATV212H075M3X · 0,75 кВт · 4,6 А · 200–240 В · IP21" data-art="ATV212H075M3X" data-power="0,75" data-current="4,6" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HU15M3X" name="ATV212HU15M3X · 1,5 кВт · 7,5 А · 200–240 В · IP21" data-art="ATV212HU15M3X" data-power="1,5" data-current="7,5" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HU22M3X" name="ATV212HU22M3X · 2,2 кВт · 10,6 А · 200–240 В · IP21" data-art="ATV212HU22M3X" data-power="2,2" data-current="10,6" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HU30M3X" name="ATV212HU30M3X · 3 кВт · 13,7 А · 200–240 В · IP21" data-art="ATV212HU30M3X" data-power="3" data-current="13,7" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HU40M3X" name="ATV212HU40M3X · 4 кВт · 18,7 А · 200–240 В · IP21" data-art="ATV212HU40M3X" data-power="4" data-current="18,7" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HU55M3X" name="ATV212HU55M3X · 5,5 кВт · 24,2 А · 200–240 В · IP21" data-art="ATV212HU55M3X" data-power="5,5" data-current="24,2" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HU75M3X" name="ATV212HU75M3X · 7,5 кВт · 32,0 А · 200–240 В · IP21" data-art="ATV212HU75M3X" data-power="7,5" data-current="32,0" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HD11M3X" name="ATV212HD11M3X · 11 кВт · 46,2 А · 200–240 В · IP21" data-art="ATV212HD11M3X" data-power="11" data-current="46,2" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HD15M3X" name="ATV212HD15M3X · 15 кВт · 61,0 А · 200–240 В · IP21" data-art="ATV212HD15M3X" data-power="15" data-current="61,0" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HD18M3X" name="ATV212HD18M3X · 18,5 кВт · 74,8 А · 200–240 В · IP21" data-art="ATV212HD18M3X" data-power="18,5" data-current="74,8" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HD22M3X" name="ATV212HD22M3X · 22 кВт · 88,0 А · 200–240 В · IP21" data-art="ATV212HD22M3X" data-power="22" data-current="88,0" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212HD30M3X" name="ATV212HD30M3X · 30 кВт · 117,0 А · 200–240 В · IP21" data-art="ATV212HD30M3X" data-power="30" data-current="117,0" data-voltage="200–240 В" data-ip="IP21" />
+  <opt value="ATV212H075N4" name="ATV212H075N4 · 0,75 кВт · 2,2 А · 380–480 В · IP21" data-art="ATV212H075N4" data-power="0,75" data-current="2,2" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HU15N4" name="ATV212HU15N4 · 1,5 кВт · 3,7 А · 380–480 В · IP21" data-art="ATV212HU15N4" data-power="1,5" data-current="3,7" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HU22N4" name="ATV212HU22N4 · 2,2 кВт · 5,1 А · 380–480 В · IP21" data-art="ATV212HU22N4" data-power="2,2" data-current="5,1" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HU30N4" name="ATV212HU30N4 · 3 кВт · 7,2 А · 380–480 В · IP21" data-art="ATV212HU30N4" data-power="3" data-current="7,2" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HU40N4" name="ATV212HU40N4 · 4 кВт · 9,1 А · 380–480 В · IP21" data-art="ATV212HU40N4" data-power="4" data-current="9,1" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HU55N4" name="ATV212HU55N4 · 5,5 кВт · 12,0 А · 380–480 В · IP21" data-art="ATV212HU55N4" data-power="5,5" data-current="12,0" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HU75N4" name="ATV212HU75N4 · 7,5 кВт · 16,0 А · 380–480 В · IP21" data-art="ATV212HU75N4" data-power="7,5" data-current="16,0" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD11N4" name="ATV212HD11N4 · 11 кВт · 22,5 А · 380–480 В · IP21" data-art="ATV212HD11N4" data-power="11" data-current="22,5" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD15N4" name="ATV212HD15N4 · 15 кВт · 30,5 А · 380–480 В · IP21" data-art="ATV212HD15N4" data-power="15" data-current="30,5" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD18N4" name="ATV212HD18N4 · 18,5 кВт · 37,0 А · 380–480 В · IP21" data-art="ATV212HD18N4" data-power="18,5" data-current="37,0" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD22N4S" name="ATV212HD22N4S · 22 кВт · 43,5 А · 380–480 В · IP21" data-art="ATV212HD22N4S" data-power="22" data-current="43,5" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD22N4" name="ATV212HD22N4 · 22 кВт · 43,5 А · 380–480 В · IP21" data-art="ATV212HD22N4" data-power="22" data-current="43,5" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD30N4" name="ATV212HD30N4 · 30 кВт · 58,5 А · 380–480 В · IP21" data-art="ATV212HD30N4" data-power="30" data-current="58,5" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD37N4" name="ATV212HD37N4 · 37 кВт · 79 А · 380–480 В · IP21" data-art="ATV212HD37N4" data-power="37" data-current="79" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD45N4" name="ATV212HD45N4 · 45 кВт · 94 А · 380–480 В · IP21" data-art="ATV212HD45N4" data-power="45" data-current="94" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD55N4" name="ATV212HD55N4 · 55 кВт · 116 А · 380–480 В · IP21" data-art="ATV212HD55N4" data-power="55" data-current="116" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212HD75N4" name="ATV212HD75N4 · 75 кВт · 160 А · 380–480 В · IP21" data-art="ATV212HD75N4" data-power="75" data-current="160" data-voltage="380–480 В" data-ip="IP21" />
+  <opt value="ATV212W075N4" name="ATV212W075N4 · 0,75 кВт · 2,2 А · 380–480 В · IP55" data-art="ATV212W075N4" data-power="0,75" data-current="2,2" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU15N4" name="ATV212WU15N4 · 1,5 кВт · 3,7 А · 380–480 В · IP55" data-art="ATV212WU15N4" data-power="1,5" data-current="3,7" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU22N4" name="ATV212WU22N4 · 2,2 кВт · 5,1 А · 380–480 В · IP55" data-art="ATV212WU22N4" data-power="2,2" data-current="5,1" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU30N4" name="ATV212WU30N4 · 3 кВт · 7,2 А · 380–480 В · IP55" data-art="ATV212WU30N4" data-power="3" data-current="7,2" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU40N4" name="ATV212WU40N4 · 4 кВт · 9,1 А · 380–480 В · IP55" data-art="ATV212WU40N4" data-power="4" data-current="9,1" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU55N4" name="ATV212WU55N4 · 5,5 кВт · 12 А · 380–480 В · IP55" data-art="ATV212WU55N4" data-power="5,5" data-current="12" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU75N4" name="ATV212WU75N4 · 7,5 кВт · 16 А · 380–480 В · IP55" data-art="ATV212WU75N4" data-power="7,5" data-current="16" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD11N4" name="ATV212WD11N4 · 11 кВт · 22,5 А · 380–480 В · IP55" data-art="ATV212WD11N4" data-power="11" data-current="22,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD15N4" name="ATV212WD15N4 · 15 кВт · 30,5 А · 380–480 В · IP55" data-art="ATV212WD15N4" data-power="15" data-current="30,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD18N4" name="ATV212WD18N4 · 18,5 кВт · 37 А · 380–480 В · IP55" data-art="ATV212WD18N4" data-power="18,5" data-current="37" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD22N4" name="ATV212WD22N4 · 22 кВт · 43,5 А · 380–480 В · IP55" data-art="ATV212WD22N4" data-power="22" data-current="43,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD30N4" name="ATV212WD30N4 · 30 кВт · 58,5 А · 380–480 В · IP55" data-art="ATV212WD30N4" data-power="30" data-current="58,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD37N4" name="ATV212WD37N4 · 37 кВт · 79 А · 380–480 В · IP55" data-art="ATV212WD37N4" data-power="37" data-current="79" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD45N4" name="ATV212WD45N4 · 45 кВт · 94 А · 380–480 В · IP55" data-art="ATV212WD45N4" data-power="45" data-current="94" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD55N4" name="ATV212WD55N4 · 55 кВт · 116 А · 380–480 В · IP55" data-art="ATV212WD55N4" data-power="55" data-current="116" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD75N4" name="ATV212WD75N4 · 75 кВт · 160 А · 380–480 В · IP55" data-art="ATV212WD75N4" data-power="75" data-current="160" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212W075N4C" name="ATV212W075N4C · 0,75 кВт · 2,2 А · 380–480 В · IP55" data-art="ATV212W075N4C" data-power="0,75" data-current="2,2" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU15N4C" name="ATV212WU15N4C · 1,5 кВт · 3,7 А · 380–480 В · IP55" data-art="ATV212WU15N4C" data-power="1,5" data-current="3,7" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU22N4C" name="ATV212WU22N4C · 2,2 кВт · 5,1 А · 380–480 В · IP55" data-art="ATV212WU22N4C" data-power="2,2" data-current="5,1" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU30N4C" name="ATV212WU30N4C · 3 кВт · 7,2 А · 380–480 В · IP55" data-art="ATV212WU30N4C" data-power="3" data-current="7,2" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU40N4C" name="ATV212WU40N4C · 4 кВт · 9,1 А · 380–480 В · IP55" data-art="ATV212WU40N4C" data-power="4" data-current="9,1" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU55N4C" name="ATV212WU55N4C · 5,5 кВт · 12 А · 380–480 В · IP55" data-art="ATV212WU55N4C" data-power="5,5" data-current="12" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WU75N4C" name="ATV212WU75N4C · 7,5 кВт · 16 А · 380–480 В · IP55" data-art="ATV212WU75N4C" data-power="7,5" data-current="16" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD11N4C" name="ATV212WD11N4C · 11 кВт · 22,5 А · 380–480 В · IP55" data-art="ATV212WD11N4C" data-power="11" data-current="22,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD15N4C" name="ATV212WD15N4C · 15 кВт · 30,5 А · 380–480 В · IP55" data-art="ATV212WD15N4C" data-power="15" data-current="30,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD18N4C" name="ATV212WD18N4C · 18,5 кВт · 37 А · 380–480 В · IP55" data-art="ATV212WD18N4C" data-power="18,5" data-current="37" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD22N4C" name="ATV212WD22N4C · 22 кВт · 43,5 А · 380–480 В · IP55" data-art="ATV212WD22N4C" data-power="22" data-current="43,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD30N4C" name="ATV212WD30N4C · 30 кВт · 58,5 А · 380–480 В · IP55" data-art="ATV212WD30N4C" data-power="30" data-current="58,5" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD37N4C" name="ATV212WD37N4C · 37 кВт · 79 А · 380–480 В · IP55" data-art="ATV212WD37N4C" data-power="37" data-current="79" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD45N4C" name="ATV212WD45N4C · 45 кВт · 94 А · 380–480 В · IP55" data-art="ATV212WD45N4C" data-power="45" data-current="94" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD55N4C" name="ATV212WD55N4C · 55 кВт · 116 А · 380–480 В · IP55" data-art="ATV212WD55N4C" data-power="55" data-current="116" data-voltage="380–480 В" data-ip="IP55" />
+  <opt value="ATV212WD75N4C" name="ATV212WD75N4C · 75 кВт · 160 А · 380–480 В · IP55" data-art="ATV212WD75N4C" data-power="75" data-current="160" data-voltage="380–480 В" data-ip="IP55" />
+ </var>
+ <var id="POS" type="s" name="Позиционное обозначение" default="UZ1" />
+ <!-- Исполнения и номинальный выходной ток по S1A53832, стр. 37–38. Трёхфазное питание 50/60 Гц. На схеме показаны функциональные цепи базовой платы, а не физическая раскладка клемм. Общие точки CC и PE показаны один раз. Разъём RJ45 обозначен целиком, распиновка приведена в разделе Modbus. Сервисные и неиспользуемые выводы шины DC опущены. -->
+ <PROTOCOL name="Modbus RTU" interface="RS-485" source="https://download.se.com/files?p_Doc_Ref=S1A53844&amp;p_File_name=ATV212_Modbus_manual_EN_S1A53844_02.pdf">
+  <NOTE name="Два порта" page="20">F807 выбирает канал команд. Заводской вариант 1 — клеммник Open Style, F829 = 1 для Modbus RTU. Для RJ45 предусмотрен код 0. Одновременный мониторинг возможен по обоим портам. У каждого порта свои скорость и чётность.</NOTE>
+  <NOTE name="Обмен по умолчанию" page="20">Узел 1 (F802), 19 200 бит/с, 8 бит данных, чётность Even. Скорость и чётность задают F800/F801 для RJ45 и F820/F821 для Open Style. ПЧ передаёт два стоп-бита, принимает один или два. Контроль паузы F803 по умолчанию 3 с. Реакцию уточняйте в F851.</NOTE>
+  <NOTE name="Режим управления" page="21">В дистанционном режиме CMOd = 2 выбирает команды по сети, FMOd = 4 — задание по сети. Проверьте приоритеты FA00, фактические источники FE45 и FE46 и местный режим в FD01. Для наблюдения передавать управление сети не требуется.</NOTE>
+  <NOTE name="Интерфейс и разъёмы" page="13">Open Style — B (D1, плюс), A (D0, минус), GND (общий), SCR (экран). Встроенное согласование 120 Ом, SW103. У RJ45 выводы 4 и 5 — D1 и D0, 2 и 8 — общий, 7 — питание 10 В. Это последовательный порт.</NOTE>
+  <NOTE name="Функции и адресация" page="33">В кадре адрес HEX без смещения. Данные и адрес передаются старшим байтом вперёд, CRC16 — младшим. 03H читает одно слово, 06H записывает одно, 10H записывает одно или специальный блок из двух. 2BH/0EH — идентификация устройства. Обычный запрос нескольких соседних регистров не поддерживается.</NOTE>
+  <NOTE name="Пример чтения без пуска" page="33">Чтение FD00 у узла 1 — 01 03 FD 00 00 01 B5 A6. Ответ 01 03 02 17 70 B6 50 содержит 1770H = 6000, то есть 60,00 Гц. Страница справочная, запросы на оборудование не отправляются.</NOTE>
+  <NOTE name="Косвенные блоки" page="27">Состав чтения с 1875H выбирают в F875–F879, состав записи с 1870H — в F870 и F871. Коды 0875H и 0870H относятся к настройкам состава. После изменения состава требуется новое включение.</NOTE>
+  <NOTE name="Память и единицы" page="45">Оперативные команды и задания FA00, FA20, FA01, FA13, FA50 и FA51 хранятся в ОЗУ и возвращаются к исходным значениям после сброса или отключения питания. В таблице параметров приведены физические значения. Шаг на панели может отличаться от шага по сети.</NOTE>
+  <NOTE name="Источники карты" page="44">Сопоставление адресов по таблице Schneider Electric FA279758 (столбец HEX) и S1A53844, ред. 02. Имена, ограничения и режимы изменения — S1A53838, ред. 04. Ссылка у настройки ведёт на её подробное описание. Если подтверждённого адреса нет, ищите код в параметрах. Регистр букв важен для UL и uL.</NOTE>
+  <NOTE name="Диагностика" page="41">В ответе об ошибке к функции добавляется 80H. Код 01 — неподдерживаемая функция, 02 — адрес, 03 — недопустимое значение или количество слов, 04 — отказ выполнения. Аварии самого привода читаются через FC90, предупреждения — через FC91.</NOTE>
+  <REGISTER address="FD00" name="Выходная частота" scale="0,01 Гц" page="46" access="R">Текущее значение. Например, 2500 соответствует 25,00 Гц. Задание от сети — FA01, снимок при аварии — FE00.</REGISTER>
+  <REGISTER address="FD01" name="Состояние привода" scale="Маска 16 бит" page="51" access="R">Единичные биты. 0 — FL, 1 — авария, 2 — предупреждение, 3 — MOFF, 4 — двигатель 2, 5 — ПИД отключён, 6 — вторая пара времён, 7 — торможение постоянным током, 9 — реверс, 10 — работа, 11 — выбег, 12 — аварийный останов, 13 и 14 — готовность, 15 — местное управление. Бит 8 зарезервирован.</REGISTER>
+  <REGISTER address="FA00" name="Командное слово 1" scale="Маска 16 бит" page="48" access="RW">Биты 0–2 — номер скорости, 4 — двигатель 2, 5 — запрет ПИД, 6 — вторая пара времён, 7 — торможение постоянным током, 9 — реверс, 10 — пуск, 11 — выбег, 12 — аварийный останов, 13 — сброс, 14 — приоритет сетевого задания, 15 — приоритет сетевых команд. 3 и 8 — резерв. Приоритеты могут изменить источник управления.</REGISTER>
+  <REGISTER address="FA01" name="Задание частоты по сети" scale="0,01 Гц, 0…FH" page="50" access="RW">Действует при сетевом источнике FMOd = 4 или приоритете бита 14 в FA00. Внутреннее задание и фактическую частоту проверяйте раздельно.</REGISTER>
+  <REGISTER address="FA13" name="Задание скорости по сети" scale="1 об/мин, 0…24 000" page="50" access="RW">Привод переводит обороты в частоту с учётом числа полюсов, заданного кодом F856.</REGISTER>
+  <REGISTER address="FA20" name="Командное слово 2" scale="Маска 16 бит" page="49" access="RW">Бит 1 — сброс счётчиков FE76 и FE77, бит 12 — переключение уровня ограничения тока. Остальные биты зарезервированы.</REGISTER>
+  <REGISTER address="FA49" name="Подтверждение положения заслонки" scale="0 или 1" page="57" access="W">Состояние концевика через порт F807. При F580 = 3 активен ноль, при F580 = 4 единица. Времена контроля задают F581 и F582.</REGISTER>
+  <REGISTER address="FA50" name="Управление реле" scale="Биты 0 и 1" page="56" access="RW">0 — FL, 1 — RY. Для FL используются функции 38/39, для RY — 40/41. Обратная связь FD07 имеет другую нумерацию битов.</REGISTER>
+  <REGISTER address="FA51" name="Задание на выход FM" scale="0…1023" page="56" access="RW">Действует при FMSL = 18. Значение 1000 соответствует полной шкале по S1A53838, стр. 118. 1023 — граница десятибитного слова.</REGISTER>
+  <REGISTER address="FC90" name="Код активной аварии" scale="Код HEX" page="54" access="R">0000H — аварии нет. Расшифровка по коду панели приведена выше. Для последних четырёх событий см. FE10–FE13.</REGISTER>
+  <REGISTER address="FC91" name="Предупреждения" scale="Маска 16 бит" page="53" access="R">Биты 0…5 — сверхток, перегрузка ПЧ, перегрузка двигателя, перегрев, перенапряжение, пониженное напряжение. 7 — малый ток, 8 — момент, 10 — наработка, 13 — напряжение главной цепи, 14 — замедление при потере питания, 15 — останов на нижнем пределе.</REGISTER>
+  <REGISTER address="FE79" name="Ресурс и обслуживание" scale="Маска 16 бит" page="53" access="R">Биты 0…3 — вентилятор, плата, конденсатор силовой цепи и заданное пользователем время работы.</REGISTER>
+  <REGISTER address="FD42" name="Состояние привода 2" scale="Маска 16 бит" page="52" access="R">Бит 1 — сброс счётчиков энергии, 8 — второй профиль разгона и торможения, 12 — второй предел тока.</REGISTER>
+  <REGISTER address="FD49" name="Состояние привода 3" scale="Маска 16 бит" page="52" access="R">Бит 0 — удержание RY, 12 — достижение задания, 13 — достижение порога F101. Допуск определяется F102.</REGISTER>
+  <REGISTER address="FE45" name="Фактический источник команд" scale="0…2" page="52" access="R">0 — клеммы, 1 — панель, 2 — линия связи. Для настройки см. CMOd.</REGISTER>
+  <REGISTER address="FE46" name="Фактический источник задания" scale="Код" page="52" access="R">1 — VIA, 2 — VIB, 3 — панель, 4 — связь, 5 — входы изменения скорости, 255 — предустановленная скорость.</REGISTER>
+  <REGISTER address="FD06" name="Состояние входов" scale="Маска 16 бит" page="55" access="R">Установленные биты. 0 — F, 1 — R, 2 — RES, 7 — VIA в дискретном режиме.</REGISTER>
+  <REGISTER address="FD07" name="Состояние реле" scale="Маска 16 бит" page="55" access="R">Установленные биты. 0 — RY, 2 — FL. Для задания реле в FA50 используется другая маска.</REGISTER>
+  <REGISTER address="FE00" name="Выходная частота при аварии" scale="0,01 Гц" page="46" access="R">Снимок перед отключением. Текущее значение и расшифровка — FD00H.</REGISTER>
+  <REGISTER address="FE01" name="Состояние привода при аварии" scale="Маска 16 бит" page="46" access="R">Снимок перед отключением. Текущее значение и расшифровка — FD01H.</REGISTER>
+  <REGISTER address="FE42" name="Состояние привода 2 при аварии" scale="Маска 16 бит" page="46" access="R">Снимок перед отключением. Текущее значение и расшифровка — FD42H.</REGISTER>
+  <REGISTER address="FE49" name="Состояние привода 3 при аварии" scale="Маска 16 бит" page="46" access="R">Снимок перед отключением. Текущее значение и расшифровка — FD49H.</REGISTER>
+  <REGISTER address="FE06" name="Состояние входов при аварии" scale="Маска 16 бит" page="55" access="R">Снимок перед отключением. Текущее значение и расшифровка — FD06H.</REGISTER>
+  <REGISTER address="FE07" name="Состояние реле при аварии" scale="Маска 16 бит" page="55" access="R" check="true">Снимок перед отключением. Текущее значение и расшифровка — FD07H. В десятичной колонке повторено число от FE06. Для FE07H правильный перевод — 65031.</REGISTER>
+  <REGISTER address="FE10" name="Журнал аварий, запись 1" scale="Код HEX" page="54" access="R">Последняя авария.</REGISTER>
+  <REGISTER address="FE11" name="Журнал аварий, запись 2" scale="Код HEX" page="54" access="R">На 1 событие старше последней записи FE10. Коды совпадают с FC90.</REGISTER>
+  <REGISTER address="FE12" name="Журнал аварий, запись 3" scale="Код HEX" page="54" access="R">На 2 событие старше последней записи FE10. Коды совпадают с FC90.</REGISTER>
+  <REGISTER address="FE13" name="Журнал аварий, запись 4" scale="Код HEX" page="54" access="R">На 3 событие старше последней записи FE10. Коды совпадают с FC90.</REGISTER>
+  <REGISTER address="FE02" name="Задание до разгона" scale="0,01 Гц" page="46" access="R">До ПИД-регулятора и формирования траектории скорости. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE15" name="Задание после разгона" scale="0,01 Гц" page="46" access="R">После ПИД-регулятора и формирования траектории скорости. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE16" name="Оценка скорости" scale="0,01 Гц" page="46" access="R">Оценка в единицах частоты. Обороты см. FE90. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE22" name="Обратная связь ПИД" scale="0,01 Гц" page="46" access="R">Измерение с входа F360 в масштабе частоты. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE90" name="Скорость на выходе" scale="1 об/мин" page="46" access="R">При сравнении с частотой учитывайте число полюсов F856.</REGISTER>
+  <REGISTER address="FE03" name="Ток двигателя" scale="0,01 %" page="46" access="R">За 100 % принят номинальный выходной ток привода.</REGISTER>
+  <REGISTER address="FE18" name="Крутящий момент" scale="0,01 %" page="46" access="R">Расчётное относительное значение момента.</REGISTER>
+  <REGISTER address="FE20" name="Моментная составляющая тока" scale="0,01 %" page="46" access="R">Составляющая тока, создающая момент. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE21" name="Ток возбуждения" scale="0,01 %" page="46" access="R">Составляющая тока, создающая магнитный поток. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE04" name="Напряжение звена постоянного тока" scale="0,01 %" page="46" access="R">Напряжение шины DC в относительных единицах.</REGISTER>
+  <REGISTER address="FE05" name="Выходное напряжение" scale="0,01 %" page="46" access="R">Относительный уровень напряжения на выходе. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE29" name="Входная мощность" scale="0,01 кВт" page="47" access="R">Мощность на стороне сети. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE30" name="Выходная мощность" scale="0,01 кВт" page="47" access="R">Мощность на стороне двигателя. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE76" name="Энергия на входе" scale="1 Вт·ч" page="47" access="R">Счётчик потребления. Контроль сброса — FD42, бит 1.</REGISTER>
+  <REGISTER address="FE77" name="Энергия на выходе" scale="1 Вт·ч" page="47" access="R">Счётчик отдачи. Контроль сброса — FD42, бит 1.</REGISTER>
+  <REGISTER address="FE26" name="Загрузка двигателя" scale="1 %" page="47" access="R">Сравнивайте с загрузкой самого преобразователя FE27. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE27" name="Загрузка преобразователя" scale="1 %" page="47" access="R">Загрузка силовой части. FE26 относится к двигателю. В таблице отмечено значение перед аварией.</REGISTER>
+  <REGISTER address="FE14" name="Суммарное время работы" scale="0,01 ч" page="47" access="R">Накопленное время работы двигателя.</REGISTER>
+  <REGISTER address="FE80" name="Суммарное время под питанием" scale="0,01 ч" page="47" access="R">Учитывает периоды ожидания при включённом питании.</REGISTER>
+  <REGISTER address="FE35" name="Сигнал входа VIA" scale="0…1023" page="56" access="R">Десятибитное значение. Кривая задания — F201–F204.</REGISTER>
+  <REGISTER address="FE36" name="Сигнал входа VIB" scale="0…1023" page="56" access="R">Десятибитное значение. Кривая задания — F210–F213.</REGISTER>
+  <REGISTER address="1875" name="Косвенное чтение" scale="До 5 слов" page="34" access="R">Начальный адрес специального блока 03H. Выбор слов в F875–F879. Для одного значения предпочтителен прямой адрес. Для нескольких предусмотрено 2…5 слов.</REGISTER>
+  <REGISTER address="1870" name="Косвенная запись" scale="2 слова" page="38" access="W">Функция 10H. Фиксированный блок из двух слов, определённых F870 и F871.</REGISTER>
+  <FAULT value="0000" name="NErr — Нет аварии" page="54" />
+  <FAULT value="0001" name="OC1 — Сверхток при разгоне" page="54" />
+  <FAULT value="0002" name="OC2 — Сверхток при замедлении" page="54" />
+  <FAULT value="0003" name="OC3 — Сверхток на постоянной скорости" page="54" />
+  <FAULT value="0004" name="OCL — Сверхток при пуске" page="54" />
+  <FAULT value="0005" name="OCA — Короткое замыкание в силовом плече" page="54" />
+  <FAULT value="0008" name="EPHI — Потеря входной фазы" page="54" />
+  <FAULT value="0009" name="EPHO — Обрыв фазы двигателя" page="54" />
+  <FAULT value="000A" name="OP1 — Перенапряжение при разгоне" page="54" />
+  <FAULT value="000B" name="OP2 — Перенапряжение при замедлении" page="54" />
+  <FAULT value="000C" name="OP3 — Перенапряжение на постоянной скорости" page="54" />
+  <FAULT value="000D" name="OL1 — Перегрузка ПЧ" page="54" />
+  <FAULT value="000E" name="OL2 — Перегрузка двигателя" page="54" />
+  <FAULT value="0010" name="OH — Перегрев" page="54" />
+  <FAULT value="0011" name="E — Аварийный останов" page="54" />
+  <FAULT value="0012" name="EEP1 — Ошибка записи EEPROM" page="54" />
+  <FAULT value="0013" name="EEP2 — Ошибка чтения EEPROM" page="54" />
+  <FAULT value="0014" name="EEP3 — Ошибка EEPROM" page="54" />
+  <FAULT value="0015" name="Err2 — Сбой ОЗУ" page="54" />
+  <FAULT value="0016" name="Err3 — Сбой ПЗУ" page="54" />
+  <FAULT value="0017" name="Err4 — Сбой процессора" page="54" />
+  <FAULT value="0018" name="Err5 — Ошибка связи" page="54" />
+  <FAULT value="001A" name="Err7 — Отказ датчика тока" page="54" />
+  <FAULT value="001B" name="Err8 — Ошибка платы связи" page="54" />
+  <FAULT value="001C" name="Err9 — Потеря связи с графической панелью" page="54" />
+  <FAULT value="001D" name="UC — Малый ток" page="54" />
+  <FAULT value="001E" name="UP1 — Пониженное напряжение" page="54" />
+  <FAULT value="0020" name="Ot — Превышение момента" page="54" />
+  <FAULT value="0022" name="EF2 — Замыкание на землю" page="54" />
+  <FAULT value="0025" name="OC1P — Сверхток силового элемента при разгоне" page="54" />
+  <FAULT value="0026" name="OC2P — Сверхток силового элемента при торможении" page="54" />
+  <FAULT value="0027" name="OC3P — Сверхток силового элемента на постоянной скорости" page="54" />
+  <FAULT value="0029" name="EtYP — Ошибка типа привода" page="54" />
+  <FAULT value="002E" name="OH2 — Внешняя тепловая защита" page="54" />
+  <FAULT value="002F" name="SOUt — Обрыв линии VIA" page="54" />
+  <FAULT value="0032" name="E-18 — Потеря аналогового сигнала" page="54" />
+  <FAULT value="0033" name="E-19 — Ошибка процессора" page="54" />
+  <FAULT value="0034" name="E-20 — Чрезмерный подъём момента" page="54" />
+  <FAULT value="0035" name="E-21 — Ошибка процессора" page="54" />
+  <FAULT value="0054" name="Etn1 — Сбой автонастройки" page="54" />
+  <FAULT value="0048" name="Fd1 — Заслонка не открылась" page="54" />
+  <FAULT value="0049" name="Fd2 — Заслонка не закрылась" page="54" />
+ </PROTOCOL>
+ <PARAMETERS source="https://download.se.com/files?p_Doc_Ref=S1A53838&amp;p_File_name=ATV212_programming_manual_EN_S1A53838_04.pdf">
+  <OPTIONS id="source" name="Источники задания" page="87">
+   <OPTION value="1" name="Аналоговый вход VIA" />
+   <OPTION value="2" name="Аналоговый вход VIB" />
+   <OPTION value="3" name="Панель оператора" />
+   <OPTION value="4" name="Последовательная связь" />
+   <OPTION value="5" name="Дискретные команды «быстрее / медленнее»" />
+  </OPTIONS>
+  <OPTIONS id="ao" name="Назначение FM" page="118">
+   <OPTION value="0" name="Частота на выходе" />
+   <OPTION value="1" name="Выходной ток" />
+   <OPTION value="2" name="Задание скорости" />
+   <OPTION value="3" name="Напряжение звена DC" />
+   <OPTION value="4" name="Напряжение двигателя" />
+   <OPTION value="5" name="Входная мощность" />
+   <OPTION value="6" name="Выходная мощность" />
+   <OPTION value="7" name="Расчётный момент" />
+   <OPTION value="8" name="Ток момента" />
+   <OPTION value="9" name="Тепловая загрузка двигателя" />
+   <OPTION value="10" name="Тепловая загрузка ПЧ" />
+   <OPTION value="11" name="Не использовать" />
+   <OPTION value="12" name="Задание после ПИД" />
+   <OPTION value="13" name="Значение VIA" />
+   <OPTION value="14" name="Значение VIB" />
+   <OPTION value="15" name="Калибровка тока, 100 %" />
+   <OPTION value="16" name="Калибровка тока, 50 %" />
+   <OPTION value="17" name="Калибровка остальных шкал, 100 %" />
+   <OPTION value="18" name="Сетевое значение FA51" />
+   <OPTION value="19" name="Не использовать" />
+  </OPTIONS>
+  <OPTIONS id="therm" name="Охлаждение и защита" page="146">
+   <OPTION value="0" name="Самовентиляция, тепловая защита" />
+   <OPTION value="1" name="Самовентиляция, защита и ограничение при перегрузке" />
+   <OPTION value="2" name="Самовентиляция, без тепловой защиты" />
+   <OPTION value="3" name="Самовентиляция, только ограничение" />
+   <OPTION value="4" name="Независимое охлаждение, тепловая защита" />
+   <OPTION value="5" name="Независимое охлаждение, защита и ограничение" />
+   <OPTION value="6" name="Независимое охлаждение, без тепловой защиты" />
+   <OPTION value="7" name="Независимое охлаждение, только ограничение" />
+  </OPTIONS>
+  <OPTIONS id="di" name="Назначения логических входов" page="101">
+   <OPTION value="0" name="Нет действия" />
+   <OPTION value="1" name="Разрешение работы" />
+   <OPTION value="2" name="Ход вперёд" />
+   <OPTION value="3" name="Ход назад" />
+   <OPTION value="5" name="Вторая пара времён разгона и замедления" />
+   <OPTION value="6" name="Выбор скорости, PS1" />
+   <OPTION value="7" name="Выбор скорости, PS2" />
+   <OPTION value="8" name="Выбор скорости, PS3" />
+   <OPTION value="10" name="Сброс аварии" />
+   <OPTION value="11" name="Внешняя неисправность" />
+   <OPTION value="13" name="Торможение постоянным током" />
+   <OPTION value="14" name="Отключение ПИД" />
+   <OPTION value="15" name="Разрешение редактирования" />
+   <OPTION value="16" name="Разрешение работы, при снятии — выбег и сброс устранённой аварии" />
+   <OPTION value="20" name="Вперёд, профиль 2" />
+   <OPTION value="21" name="Назад, профиль 2" />
+   <OPTION value="22" name="Вперёд, PS1" />
+   <OPTION value="23" name="Назад, PS1" />
+   <OPTION value="24" name="Вперёд, PS2" />
+   <OPTION value="25" name="Назад, PS2" />
+   <OPTION value="26" name="Вперёд, PS3" />
+   <OPTION value="27" name="Назад, PS3" />
+   <OPTION value="30" name="Вперёд, профиль 2 и PS1" />
+   <OPTION value="31" name="Назад, профиль 2 и PS1" />
+   <OPTION value="32" name="Вперёд, профиль 2 и PS2" />
+   <OPTION value="33" name="Назад, профиль 2 и PS2" />
+   <OPTION value="34" name="Вперёд, профиль 2 и PS3" />
+   <OPTION value="35" name="Назад, профиль 2 и PS3" />
+   <OPTION value="38" name="Переключение FMOd / F207" />
+   <OPTION value="39" name="Смена двигателя, внутренняя тепловая защита отключается" />
+   <OPTION value="40" name="Смена параметров двигателя, внутренняя тепловая защита отключается" />
+   <OPTION value="41" name="Увеличение задания" />
+   <OPTION value="42" name="Уменьшение задания" />
+   <OPTION value="43" name="Сброс задания «быстрее / медленнее»" />
+   <OPTION value="44" name="Сброс задания и аварии" />
+   <OPTION value="45" name="Внешняя неисправность, инверсный вход" />
+   <OPTION value="46" name="Перегрев от внешней защиты" />
+   <OPTION value="47" name="Внешний перегрев, инверсный вход" />
+   <OPTION value="48" name="Принудительное местное управление" />
+   <OPTION value="49" name="Трёхпроводное управление" />
+   <OPTION value="51" name="Обнуление счётчика энергии" />
+   <OPTION value="52" name="Принудительный режим" />
+   <OPTION value="53" name="Противопожарный режим" />
+   <OPTION value="54" name="Разрешение работы, инверсный вход" />
+   <OPTION value="55" name="Сброс аварии, инверсный вход" />
+   <OPTION value="56" name="Разрешение и ход вперёд" />
+   <OPTION value="57" name="Разрешение и ход назад" />
+   <OPTION value="61" name="Переключение токоограничения" />
+   <OPTION value="62" name="Удержание выхода RY" />
+   <OPTION value="64" name="Отмена команды панели" />
+   <OPTION value="65" name="Сброс интеграла ПИД" />
+   <OPTION value="66" name="Разрешение, вперёд, скорость 1" />
+   <OPTION value="67" name="Разрешение, назад, скорость 1" />
+   <OPTION value="68" name="Разрешение, вперёд, скорость 2" />
+   <OPTION value="69" name="Разрешение, назад, скорость 2" />
+   <OPTION value="70" name="Разрешение, вперёд, скорость 4" />
+   <OPTION value="71" name="Разрешение, назад, скорость 4" />
+   <OPTION value="72" name="Инверсия ошибки регулятора" />
+   <OPTION value="73" name="Контакт положения заслонки" />
+  </OPTIONS>
+  <OPTIONS id="relay" name="Функции реле" page="108">
+   <OPTION value="0" name="Нижний предел скорости" />
+   <OPTION value="1" name="Инверсия сигнала «Нижний предел скорости»" />
+   <OPTION value="2" name="Верхний предел скорости" />
+   <OPTION value="3" name="Инверсия сигнала «Верхний предел скорости»" />
+   <OPTION value="4" name="Достигнута частота F100" />
+   <OPTION value="5" name="Инверсия сигнала «Достигнута частота F100»" />
+   <OPTION value="6" name="Выход на задание" />
+   <OPTION value="7" name="Инверсия сигнала «Выход на задание»" />
+   <OPTION value="8" name="Достигнута частота F101" />
+   <OPTION value="9" name="Инверсия сигнала «Достигнута частота F101»" />
+   <OPTION value="10" name="Авария привода" />
+   <OPTION value="11" name="Инверсия сигнала «Авария привода»" />
+   <OPTION value="12" name="Авария по моменту" />
+   <OPTION value="13" name="Инверсия сигнала «Авария по моменту»" />
+   <OPTION value="14" name="Привод работает" />
+   <OPTION value="15" name="Инверсия сигнала «Привод работает»" />
+   <OPTION value="16" name="Перегрузка двигателя" />
+   <OPTION value="17" name="Инверсия сигнала «Перегрузка двигателя»" />
+   <OPTION value="20" name="Предупреждение по моменту" />
+   <OPTION value="21" name="Инверсия сигнала «Предупреждение по моменту»" />
+   <OPTION value="22" name="Общее предупреждение" />
+   <OPTION value="23" name="Инверсия сигнала «Общее предупреждение»" />
+   <OPTION value="24" name="Недогрузка" />
+   <OPTION value="25" name="Инверсия сигнала «Недогрузка»" />
+   <OPTION value="26" name="Авария с ручным сбросом" />
+   <OPTION value="27" name="Инверсия сигнала «Авария с ручным сбросом»" />
+   <OPTION value="28" name="Авария после попыток автосброса" />
+   <OPTION value="29" name="Инверсия сигнала «Авария после попыток автосброса»" />
+   <OPTION value="30" name="Готовность 1" />
+   <OPTION value="31" name="Инверсия сигнала «Готовность 1»" />
+   <OPTION value="32" name="Готовность 2" />
+   <OPTION value="33" name="Инверсия сигнала «Готовность 2»" />
+   <OPTION value="34" name="Выбор VIB как источника" />
+   <OPTION value="35" name="Инверсия сигнала «Выбор VIB как источника»" />
+   <OPTION value="36" name="Авария с учётом автосброса" />
+   <OPTION value="37" name="Инверсия сигнала «Авария с учётом автосброса»" />
+   <OPTION value="38" name="FL по сети, FA50.0" />
+   <OPTION value="39" name="Инверсия сигнала «FL по сети, FA50.0»" />
+   <OPTION value="40" name="RY по сети, FA50.1" />
+   <OPTION value="41" name="Инверсия сигнала «RY по сети, FA50.1»" />
+   <OPTION value="42" name="Достигнута заданная наработка" />
+   <OPTION value="43" name="Инверсия сигнала «Достигнута заданная наработка»" />
+   <OPTION value="44" name="Срок обслуживания" />
+   <OPTION value="45" name="Инверсия сигнала «Срок обслуживания»" />
+   <OPTION value="48" name="Состояние F" />
+   <OPTION value="49" name="Инверсия сигнала «Состояние F»" />
+   <OPTION value="50" name="Состояние R" />
+   <OPTION value="51" name="Инверсия сигнала «Состояние R»" />
+   <OPTION value="52" name="Задание от VIA" />
+   <OPTION value="53" name="Инверсия сигнала «Задание от VIA»" />
+   <OPTION value="54" name="Низкое напряжение" />
+   <OPTION value="55" name="Инверсия сигнала «Низкое напряжение»" />
+   <OPTION value="56" name="Переключение местного и дистанционного управления" />
+   <OPTION value="57" name="Инверсия сигнала «Переключение местного и дистанционного управления»" />
+   <OPTION value="58" name="Перегрев по PTC" />
+   <OPTION value="59" name="Инверсия сигнала «Перегрев по PTC»" />
+   <OPTION value="60" name="Задание от VIB" />
+   <OPTION value="61" name="Инверсия сигнала «Задание от VIB»" />
+   <OPTION value="62" name="Порог VIA" />
+   <OPTION value="63" name="Инверсия сигнала «Порог VIA»" />
+   <OPTION value="64" name="Порог VIB" />
+   <OPTION value="65" name="Инверсия сигнала «Порог VIB»" />
+   <OPTION value="66" name="Достижение частоты с гистерезисом" />
+   <OPTION value="67" name="Инверсия сигнала «Достижение частоты с гистерезисом»" />
+   <OPTION value="68" name="Открытие заслонки" />
+   <OPTION value="69" name="Инверсия сигнала «Открытие заслонки»" />
+   <OPTION value="254" name="Всегда отключено" />
+   <OPTION value="255" name="Всегда включено" />
+  </OPTIONS>
+  <OPTIONS id="secondary" name="Функции реле" page="108">
+   <OPTION value="0" name="Нижний предел скорости" />
+   <OPTION value="1" name="Инверсия сигнала «Нижний предел скорости»" />
+   <OPTION value="2" name="Верхний предел скорости" />
+   <OPTION value="3" name="Инверсия сигнала «Верхний предел скорости»" />
+   <OPTION value="4" name="Достигнута частота F100" />
+   <OPTION value="5" name="Инверсия сигнала «Достигнута частота F100»" />
+   <OPTION value="6" name="Выход на задание" />
+   <OPTION value="7" name="Инверсия сигнала «Выход на задание»" />
+   <OPTION value="8" name="Достигнута частота F101" />
+   <OPTION value="9" name="Инверсия сигнала «Достигнута частота F101»" />
+   <OPTION value="10" name="Авария привода" />
+   <OPTION value="11" name="Инверсия сигнала «Авария привода»" />
+   <OPTION value="12" name="Авария по моменту" />
+   <OPTION value="13" name="Инверсия сигнала «Авария по моменту»" />
+   <OPTION value="14" name="Привод работает" />
+   <OPTION value="15" name="Инверсия сигнала «Привод работает»" />
+   <OPTION value="16" name="Перегрузка двигателя" />
+   <OPTION value="17" name="Инверсия сигнала «Перегрузка двигателя»" />
+   <OPTION value="20" name="Предупреждение по моменту" />
+   <OPTION value="21" name="Инверсия сигнала «Предупреждение по моменту»" />
+   <OPTION value="22" name="Общее предупреждение" />
+   <OPTION value="23" name="Инверсия сигнала «Общее предупреждение»" />
+   <OPTION value="24" name="Недогрузка" />
+   <OPTION value="25" name="Инверсия сигнала «Недогрузка»" />
+   <OPTION value="26" name="Авария с ручным сбросом" />
+   <OPTION value="27" name="Инверсия сигнала «Авария с ручным сбросом»" />
+   <OPTION value="28" name="Авария после попыток автосброса" />
+   <OPTION value="29" name="Инверсия сигнала «Авария после попыток автосброса»" />
+   <OPTION value="30" name="Готовность 1" />
+   <OPTION value="31" name="Инверсия сигнала «Готовность 1»" />
+   <OPTION value="32" name="Готовность 2" />
+   <OPTION value="33" name="Инверсия сигнала «Готовность 2»" />
+   <OPTION value="34" name="Выбор VIB как источника" />
+   <OPTION value="35" name="Инверсия сигнала «Выбор VIB как источника»" />
+   <OPTION value="36" name="Авария с учётом автосброса" />
+   <OPTION value="37" name="Инверсия сигнала «Авария с учётом автосброса»" />
+   <OPTION value="38" name="FL по сети, FA50.0" />
+   <OPTION value="39" name="Инверсия сигнала «FL по сети, FA50.0»" />
+   <OPTION value="40" name="RY по сети, FA50.1" />
+   <OPTION value="41" name="Инверсия сигнала «RY по сети, FA50.1»" />
+   <OPTION value="42" name="Достигнута заданная наработка" />
+   <OPTION value="43" name="Инверсия сигнала «Достигнута заданная наработка»" />
+   <OPTION value="44" name="Срок обслуживания" />
+   <OPTION value="45" name="Инверсия сигнала «Срок обслуживания»" />
+   <OPTION value="48" name="Состояние F" />
+   <OPTION value="49" name="Инверсия сигнала «Состояние F»" />
+   <OPTION value="50" name="Состояние R" />
+   <OPTION value="51" name="Инверсия сигнала «Состояние R»" />
+   <OPTION value="52" name="Задание от VIA" />
+   <OPTION value="53" name="Инверсия сигнала «Задание от VIA»" />
+   <OPTION value="54" name="Низкое напряжение" />
+   <OPTION value="55" name="Инверсия сигнала «Низкое напряжение»" />
+   <OPTION value="56" name="Переключение местного и дистанционного управления" />
+   <OPTION value="57" name="Инверсия сигнала «Переключение местного и дистанционного управления»" />
+   <OPTION value="58" name="Перегрев по PTC" />
+   <OPTION value="59" name="Инверсия сигнала «Перегрев по PTC»" />
+   <OPTION value="60" name="Задание от VIB" />
+   <OPTION value="61" name="Инверсия сигнала «Задание от VIB»" />
+   <OPTION value="254" name="Всегда отключено" />
+   <OPTION value="255" name="Всегда включено" />
+  </OPTIONS>
+  <OPTIONS id="view" name="Индикация после включения" page="130">
+   <OPTION value="0" name="Частота двигателя" />
+   <OPTION value="1" name="Задание частоты" />
+   <OPTION value="2" name="Ток двигателя" />
+   <OPTION value="3" name="Номинальный ток преобразователя" />
+   <OPTION value="4" name="Тепловое состояние ПЧ" />
+   <OPTION value="5" name="Мощность двигателя" />
+   <OPTION value="6" name="Внутреннее задание" />
+   <OPTION value="7" name="Данные связи" />
+   <OPTION value="8" name="Обороты двигателя" />
+   <OPTION value="9" name="Счётчик связи" />
+   <OPTION value="10" name="Счётчик штатного обмена" />
+  </OPTIONS>
+  <OPTIONS id="baud" name="Скорость обмена" page="148">
+   <OPTION value="0" name="9600 бит/с" />
+   <OPTION value="1" name="19 200 бит/с" />
+  </OPTIONS>
+  <OPTIONS id="parity" name="Контроль чётности" page="148">
+   <OPTION value="0" name="Без контроля" />
+   <OPTION value="1" name="Чётная (Even)" />
+   <OPTION value="2" name="Нечётная (Odd)" />
+  </OPTIONS>
+  <OPTIONS id="blockw" name="Слова для записи" page="150">
+   <OPTION value="0" name="Не выбрано" />
+   <OPTION value="1" name="Команды 1, FA00" />
+   <OPTION value="2" name="Команды 2, FA20" />
+   <OPTION value="3" name="Частота FA01" />
+   <OPTION value="4" name="Реле FA50" />
+   <OPTION value="5" name="Выход FM, FA51" />
+   <OPTION value="6" name="Скорость FA13" />
+  </OPTIONS>
+  <OPTIONS id="blockr" name="Слова для чтения" page="150">
+   <OPTION value="0" name="Не выбрано" />
+   <OPTION value="1" name="Состояние FD01" />
+   <OPTION value="2" name="Частота FD00" />
+   <OPTION value="3" name="Ток FE03" />
+   <OPTION value="4" name="Напряжение FE05" />
+   <OPTION value="5" name="Предупреждения FC91" />
+   <OPTION value="6" name="Обратная связь ПИД FE22" />
+   <OPTION value="7" name="Входы FD06" />
+   <OPTION value="8" name="Реле FD07" />
+   <OPTION value="9" name="Сигнал VIA, FE35" />
+   <OPTION value="10" name="Сигнал VIB, FE36" />
+   <OPTION value="11" name="Скорость FE90" />
+  </OPTIONS>
+  <OPTIONS id="model-ACC" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="10 с" />
+   <OPTION value="ATV212HU15M3X" name="10 с" />
+   <OPTION value="ATV212HU22M3X" name="10 с" />
+   <OPTION value="ATV212HU30M3X" name="10 с" />
+   <OPTION value="ATV212HU40M3X" name="10 с" />
+   <OPTION value="ATV212HU55M3X" name="10 с" />
+   <OPTION value="ATV212HU75M3X" name="10 с" />
+   <OPTION value="ATV212HD11M3X" name="10 с" />
+   <OPTION value="ATV212HD15M3X" name="10 с" />
+   <OPTION value="ATV212HD18M3X" name="30 с" />
+   <OPTION value="ATV212HD22M3X" name="30 с" />
+   <OPTION value="ATV212HD30M3X" name="30 с" />
+   <OPTION value="ATV212H075N4" name="10 с" />
+   <OPTION value="ATV212HU15N4" name="10 с" />
+   <OPTION value="ATV212HU22N4" name="10 с" />
+   <OPTION value="ATV212HU30N4" name="10 с" />
+   <OPTION value="ATV212HU40N4" name="10 с" />
+   <OPTION value="ATV212HU55N4" name="10 с" />
+   <OPTION value="ATV212HU75N4" name="10 с" />
+   <OPTION value="ATV212HD11N4" name="10 с" />
+   <OPTION value="ATV212HD15N4" name="10 с" />
+   <OPTION value="ATV212HD18N4" name="30 с" />
+   <OPTION value="ATV212HD22N4S" name="30 с" />
+   <OPTION value="ATV212HD22N4" name="30 с" />
+   <OPTION value="ATV212HD30N4" name="30 с" />
+   <OPTION value="ATV212HD37N4" name="30 с" />
+   <OPTION value="ATV212HD45N4" name="30 с" />
+   <OPTION value="ATV212HD55N4" name="30 с" />
+   <OPTION value="ATV212HD75N4" name="30 с" />
+  </OPTIONS>
+  <OPTIONS id="model-dEC" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="10 с" />
+   <OPTION value="ATV212HU15M3X" name="10 с" />
+   <OPTION value="ATV212HU22M3X" name="10 с" />
+   <OPTION value="ATV212HU30M3X" name="10 с" />
+   <OPTION value="ATV212HU40M3X" name="10 с" />
+   <OPTION value="ATV212HU55M3X" name="10 с" />
+   <OPTION value="ATV212HU75M3X" name="10 с" />
+   <OPTION value="ATV212HD11M3X" name="10 с" />
+   <OPTION value="ATV212HD15M3X" name="10 с" />
+   <OPTION value="ATV212HD18M3X" name="30 с" />
+   <OPTION value="ATV212HD22M3X" name="30 с" />
+   <OPTION value="ATV212HD30M3X" name="30 с" />
+   <OPTION value="ATV212H075N4" name="10 с" />
+   <OPTION value="ATV212HU15N4" name="10 с" />
+   <OPTION value="ATV212HU22N4" name="10 с" />
+   <OPTION value="ATV212HU30N4" name="10 с" />
+   <OPTION value="ATV212HU40N4" name="10 с" />
+   <OPTION value="ATV212HU55N4" name="10 с" />
+   <OPTION value="ATV212HU75N4" name="10 с" />
+   <OPTION value="ATV212HD11N4" name="10 с" />
+   <OPTION value="ATV212HD15N4" name="10 с" />
+   <OPTION value="ATV212HD18N4" name="30 с" />
+   <OPTION value="ATV212HD22N4S" name="30 с" />
+   <OPTION value="ATV212HD22N4" name="30 с" />
+   <OPTION value="ATV212HD30N4" name="30 с" />
+   <OPTION value="ATV212HD37N4" name="30 с" />
+   <OPTION value="ATV212HD45N4" name="30 с" />
+   <OPTION value="ATV212HD55N4" name="30 с" />
+   <OPTION value="ATV212HD75N4" name="30 с" />
+  </OPTIONS>
+  <OPTIONS id="model-uLu" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="200 В" />
+   <OPTION value="ATV212HU15M3X" name="200 В" />
+   <OPTION value="ATV212HU22M3X" name="200 В" />
+   <OPTION value="ATV212HU30M3X" name="200 В" />
+   <OPTION value="ATV212HU40M3X" name="200 В" />
+   <OPTION value="ATV212HU55M3X" name="200 В" />
+   <OPTION value="ATV212HU75M3X" name="200 В" />
+   <OPTION value="ATV212HD11M3X" name="200 В" />
+   <OPTION value="ATV212HD15M3X" name="200 В" />
+   <OPTION value="ATV212HD18M3X" name="200 В" />
+   <OPTION value="ATV212HD22M3X" name="200 В" />
+   <OPTION value="ATV212HD30M3X" name="200 В" />
+   <OPTION value="ATV212H075N4" name="400 В" />
+   <OPTION value="ATV212HU15N4" name="400 В" />
+   <OPTION value="ATV212HU22N4" name="400 В" />
+   <OPTION value="ATV212HU30N4" name="400 В" />
+   <OPTION value="ATV212HU40N4" name="400 В" />
+   <OPTION value="ATV212HU55N4" name="400 В" />
+   <OPTION value="ATV212HU75N4" name="400 В" />
+   <OPTION value="ATV212HD11N4" name="400 В" />
+   <OPTION value="ATV212HD15N4" name="400 В" />
+   <OPTION value="ATV212HD18N4" name="400 В" />
+   <OPTION value="ATV212HD22N4S" name="400 В" />
+   <OPTION value="ATV212HD22N4" name="400 В" />
+   <OPTION value="ATV212HD30N4" name="400 В" />
+   <OPTION value="ATV212HD37N4" name="400 В" />
+   <OPTION value="ATV212HD45N4" name="400 В" />
+   <OPTION value="ATV212HD55N4" name="400 В" />
+   <OPTION value="ATV212HD75N4" name="400 В" />
+  </OPTIONS>
+  <OPTIONS id="model-ub" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="6 %" />
+   <OPTION value="ATV212HU15M3X" name="6 %" />
+   <OPTION value="ATV212HU22M3X" name="5 %" />
+   <OPTION value="ATV212HU30M3X" name="5 %" />
+   <OPTION value="ATV212HU40M3X" name="5 %" />
+   <OPTION value="ATV212HU55M3X" name="4 %" />
+   <OPTION value="ATV212HU75M3X" name="3 %" />
+   <OPTION value="ATV212HD11M3X" name="2 %" />
+   <OPTION value="ATV212HD15M3X" name="2 %" />
+   <OPTION value="ATV212HD18M3X" name="2 %" />
+   <OPTION value="ATV212HD22M3X" name="2 %" />
+   <OPTION value="ATV212HD30M3X" name="2 %" />
+   <OPTION value="ATV212H075N4" name="6 %" />
+   <OPTION value="ATV212HU15N4" name="6 %" />
+   <OPTION value="ATV212HU22N4" name="5 %" />
+   <OPTION value="ATV212HU30N4" name="5 %" />
+   <OPTION value="ATV212HU40N4" name="5 %" />
+   <OPTION value="ATV212HU55N4" name="4 %" />
+   <OPTION value="ATV212HU75N4" name="3 %" />
+   <OPTION value="ATV212HD11N4" name="2 %" />
+   <OPTION value="ATV212HD15N4" name="2 %" />
+   <OPTION value="ATV212HD18N4" name="2 %" />
+   <OPTION value="ATV212HD22N4S" name="2 %" />
+   <OPTION value="ATV212HD22N4" name="2 %" />
+   <OPTION value="ATV212HD30N4" name="2 %" />
+   <OPTION value="ATV212HD37N4" name="2 %" />
+   <OPTION value="ATV212HD45N4" name="2 %" />
+   <OPTION value="ATV212HD55N4" name="2 %" />
+   <OPTION value="ATV212HD75N4" name="2 %" />
+  </OPTIONS>
+  <OPTIONS id="model-F171" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="200 В" />
+   <OPTION value="ATV212HU15M3X" name="200 В" />
+   <OPTION value="ATV212HU22M3X" name="200 В" />
+   <OPTION value="ATV212HU30M3X" name="200 В" />
+   <OPTION value="ATV212HU40M3X" name="200 В" />
+   <OPTION value="ATV212HU55M3X" name="200 В" />
+   <OPTION value="ATV212HU75M3X" name="200 В" />
+   <OPTION value="ATV212HD11M3X" name="200 В" />
+   <OPTION value="ATV212HD15M3X" name="200 В" />
+   <OPTION value="ATV212HD18M3X" name="200 В" />
+   <OPTION value="ATV212HD22M3X" name="200 В" />
+   <OPTION value="ATV212HD30M3X" name="200 В" />
+   <OPTION value="ATV212H075N4" name="400 В" />
+   <OPTION value="ATV212HU15N4" name="400 В" />
+   <OPTION value="ATV212HU22N4" name="400 В" />
+   <OPTION value="ATV212HU30N4" name="400 В" />
+   <OPTION value="ATV212HU40N4" name="400 В" />
+   <OPTION value="ATV212HU55N4" name="400 В" />
+   <OPTION value="ATV212HU75N4" name="400 В" />
+   <OPTION value="ATV212HD11N4" name="400 В" />
+   <OPTION value="ATV212HD15N4" name="400 В" />
+   <OPTION value="ATV212HD18N4" name="400 В" />
+   <OPTION value="ATV212HD22N4S" name="400 В" />
+   <OPTION value="ATV212HD22N4" name="400 В" />
+   <OPTION value="ATV212HD30N4" name="400 В" />
+   <OPTION value="ATV212HD37N4" name="400 В" />
+   <OPTION value="ATV212HD45N4" name="400 В" />
+   <OPTION value="ATV212HD55N4" name="400 В" />
+   <OPTION value="ATV212HD75N4" name="400 В" />
+  </OPTIONS>
+  <OPTIONS id="model-F172" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="6 %" />
+   <OPTION value="ATV212HU15M3X" name="6 %" />
+   <OPTION value="ATV212HU22M3X" name="5 %" />
+   <OPTION value="ATV212HU30M3X" name="5 %" />
+   <OPTION value="ATV212HU40M3X" name="5 %" />
+   <OPTION value="ATV212HU55M3X" name="4 %" />
+   <OPTION value="ATV212HU75M3X" name="3 %" />
+   <OPTION value="ATV212HD11M3X" name="2 %" />
+   <OPTION value="ATV212HD15M3X" name="2 %" />
+   <OPTION value="ATV212HD18M3X" name="2 %" />
+   <OPTION value="ATV212HD22M3X" name="2 %" />
+   <OPTION value="ATV212HD30M3X" name="2 %" />
+   <OPTION value="ATV212H075N4" name="6 %" />
+   <OPTION value="ATV212HU15N4" name="6 %" />
+   <OPTION value="ATV212HU22N4" name="5 %" />
+   <OPTION value="ATV212HU30N4" name="5 %" />
+   <OPTION value="ATV212HU40N4" name="5 %" />
+   <OPTION value="ATV212HU55N4" name="4 %" />
+   <OPTION value="ATV212HU75N4" name="3 %" />
+   <OPTION value="ATV212HD11N4" name="2 %" />
+   <OPTION value="ATV212HD15N4" name="2 %" />
+   <OPTION value="ATV212HD18N4" name="2 %" />
+   <OPTION value="ATV212HD22N4S" name="2 %" />
+   <OPTION value="ATV212HD22N4" name="2 %" />
+   <OPTION value="ATV212HD30N4" name="2 %" />
+   <OPTION value="ATV212HD37N4" name="2 %" />
+   <OPTION value="ATV212HD45N4" name="2 %" />
+   <OPTION value="ATV212HD55N4" name="2 %" />
+   <OPTION value="ATV212HD75N4" name="2 %" />
+  </OPTIONS>
+  <OPTIONS id="model-F300" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="12 кГц" />
+   <OPTION value="ATV212HU15M3X" name="12 кГц" />
+   <OPTION value="ATV212HU22M3X" name="12 кГц" />
+   <OPTION value="ATV212HU30M3X" name="12 кГц" />
+   <OPTION value="ATV212HU40M3X" name="12 кГц" />
+   <OPTION value="ATV212HU55M3X" name="12 кГц" />
+   <OPTION value="ATV212HU75M3X" name="12 кГц" />
+   <OPTION value="ATV212HD11M3X" name="12 кГц" />
+   <OPTION value="ATV212HD15M3X" name="12 кГц" />
+   <OPTION value="ATV212HD18M3X" name="8 кГц" />
+   <OPTION value="ATV212HD22M3X" name="8 кГц" />
+   <OPTION value="ATV212HD30M3X" name="8 кГц" />
+   <OPTION value="ATV212H075N4" name="12 кГц" />
+   <OPTION value="ATV212HU15N4" name="12 кГц" />
+   <OPTION value="ATV212HU22N4" name="12 кГц" />
+   <OPTION value="ATV212HU30N4" name="12 кГц" />
+   <OPTION value="ATV212HU40N4" name="12 кГц" />
+   <OPTION value="ATV212HU55N4" name="12 кГц" />
+   <OPTION value="ATV212HU75N4" name="12 кГц" />
+   <OPTION value="ATV212HD11N4" name="12 кГц" />
+   <OPTION value="ATV212HD15N4" name="12 кГц" />
+   <OPTION value="ATV212HD18N4" name="8 кГц" />
+   <OPTION value="ATV212HD22N4S" name="6 кГц" />
+   <OPTION value="ATV212HD22N4" name="8 кГц" />
+   <OPTION value="ATV212HD30N4" name="8 кГц" />
+   <OPTION value="ATV212HD37N4" name="8 кГц" />
+   <OPTION value="ATV212HD45N4" name="8 кГц" />
+   <OPTION value="ATV212HD55N4" name="8 кГц" />
+   <OPTION value="ATV212HD75N4" name="8 кГц" />
+  </OPTIONS>
+  <OPTIONS id="model-F402" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="5,8 %" />
+   <OPTION value="ATV212HU15M3X" name="4,3 %" />
+   <OPTION value="ATV212HU22M3X" name="4,1 %" />
+   <OPTION value="ATV212HU30M3X" name="3,7 %" />
+   <OPTION value="ATV212HU40M3X" name="3,4 %" />
+   <OPTION value="ATV212HU55M3X" name="3,0 %" />
+   <OPTION value="ATV212HU75M3X" name="2,5 %" />
+   <OPTION value="ATV212HD11M3X" name="2,3 %" />
+   <OPTION value="ATV212HD15M3X" name="2,0 %" />
+   <OPTION value="ATV212HD18M3X" name="2,0 %" />
+   <OPTION value="ATV212HD22M3X" name="1,8 %" />
+   <OPTION value="ATV212HD30M3X" name="1,8 %" />
+   <OPTION value="ATV212H075N4" name="5,8 %" />
+   <OPTION value="ATV212HU15N4" name="4,3 %" />
+   <OPTION value="ATV212HU22N4" name="4,1 %" />
+   <OPTION value="ATV212HU30N4" name="3,7 %" />
+   <OPTION value="ATV212HU40N4" name="3,4 %" />
+   <OPTION value="ATV212HU55N4" name="2,6 %" />
+   <OPTION value="ATV212HU75N4" name="2,3 %" />
+   <OPTION value="ATV212HD11N4" name="2,2 %" />
+   <OPTION value="ATV212HD15N4" name="1,9 %" />
+   <OPTION value="ATV212HD18N4" name="1,9 %" />
+   <OPTION value="ATV212HD22N4S" name="1,8 %" />
+   <OPTION value="ATV212HD22N4" name="1,8 %" />
+   <OPTION value="ATV212HD30N4" name="1,8 %" />
+   <OPTION value="ATV212HD37N4" name="1,8 %" />
+   <OPTION value="ATV212HD45N4" name="1,7 %" />
+   <OPTION value="ATV212HD55N4" name="1,6 %" />
+   <OPTION value="ATV212HD75N4" name="1,5 %" />
+  </OPTIONS>
+  <OPTIONS id="model-F494" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="80" />
+   <OPTION value="ATV212HU15M3X" name="70" />
+   <OPTION value="ATV212HU22M3X" name="70" />
+   <OPTION value="ATV212HU30M3X" name="70" />
+   <OPTION value="ATV212HU40M3X" name="70" />
+   <OPTION value="ATV212HU55M3X" name="70" />
+   <OPTION value="ATV212HU75M3X" name="70" />
+   <OPTION value="ATV212HD11M3X" name="60" />
+   <OPTION value="ATV212HD15M3X" name="50" />
+   <OPTION value="ATV212HD18M3X" name="50" />
+   <OPTION value="ATV212HD22M3X" name="50" />
+   <OPTION value="ATV212HD30M3X" name="50" />
+   <OPTION value="ATV212H075N4" name="80" />
+   <OPTION value="ATV212HU15N4" name="70" />
+   <OPTION value="ATV212HU22N4" name="70" />
+   <OPTION value="ATV212HU30N4" name="70" />
+   <OPTION value="ATV212HU40N4" name="70" />
+   <OPTION value="ATV212HU55N4" name="70" />
+   <OPTION value="ATV212HU75N4" name="70" />
+   <OPTION value="ATV212HD11N4" name="60" />
+   <OPTION value="ATV212HD15N4" name="50" />
+   <OPTION value="ATV212HD18N4" name="50" />
+   <OPTION value="ATV212HD22N4S" name="50" />
+   <OPTION value="ATV212HD22N4" name="50" />
+   <OPTION value="ATV212HD30N4" name="50" />
+   <OPTION value="ATV212HD37N4" name="50" />
+   <OPTION value="ATV212HD45N4" name="50" />
+   <OPTION value="ATV212HD55N4" name="40" />
+   <OPTION value="ATV212HD75N4" name="40" />
+  </OPTIONS>
+  <OPTIONS id="model-F626" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="140 %" />
+   <OPTION value="ATV212HU15M3X" name="140 %" />
+   <OPTION value="ATV212HU22M3X" name="140 %" />
+   <OPTION value="ATV212HU30M3X" name="140 %" />
+   <OPTION value="ATV212HU40M3X" name="140 %" />
+   <OPTION value="ATV212HU55M3X" name="140 %" />
+   <OPTION value="ATV212HU75M3X" name="140 %" />
+   <OPTION value="ATV212HD11M3X" name="140 %" />
+   <OPTION value="ATV212HD15M3X" name="140 %" />
+   <OPTION value="ATV212HD18M3X" name="140 %" />
+   <OPTION value="ATV212HD22M3X" name="140 %" />
+   <OPTION value="ATV212HD30M3X" name="140 %" />
+   <OPTION value="ATV212H075N4" name="140 %" />
+   <OPTION value="ATV212HU15N4" name="140 %" />
+   <OPTION value="ATV212HU22N4" name="140 %" />
+   <OPTION value="ATV212HU30N4" name="140 %" />
+   <OPTION value="ATV212HU40N4" name="140 %" />
+   <OPTION value="ATV212HU55N4" name="140 %" />
+   <OPTION value="ATV212HU75N4" name="140 %" />
+   <OPTION value="ATV212HD11N4" name="140 %" />
+   <OPTION value="ATV212HD15N4" name="140 %" />
+   <OPTION value="ATV212HD18N4" name="140 %" />
+   <OPTION value="ATV212HD22N4S" name="140 %" />
+   <OPTION value="ATV212HD22N4" name="140 %" />
+   <OPTION value="ATV212HD30N4" name="140 %" />
+   <OPTION value="ATV212HD37N4" name="140 %" />
+   <OPTION value="ATV212HD45N4" name="140 %" />
+   <OPTION value="ATV212HD55N4" name="140 %" />
+   <OPTION value="ATV212HD75N4" name="140 %" />
+  </OPTIONS>
+  <OPTIONS id="model-F749" name="Значения после сброса по моделям ATV212H" page="199">
+   <OPTION value="ATV212H075M3X" name="0" />
+   <OPTION value="ATV212HU15M3X" name="0" />
+   <OPTION value="ATV212HU22M3X" name="0" />
+   <OPTION value="ATV212HU30M3X" name="0" />
+   <OPTION value="ATV212HU40M3X" name="1" />
+   <OPTION value="ATV212HU55M3X" name="1" />
+   <OPTION value="ATV212HU75M3X" name="1" />
+   <OPTION value="ATV212HD11M3X" name="1" />
+   <OPTION value="ATV212HD15M3X" name="1" />
+   <OPTION value="ATV212HD18M3X" name="1" />
+   <OPTION value="ATV212HD22M3X" name="1" />
+   <OPTION value="ATV212HD30M3X" name="1" />
+   <OPTION value="ATV212H075N4" name="0" />
+   <OPTION value="ATV212HU15N4" name="0" />
+   <OPTION value="ATV212HU22N4" name="0" />
+   <OPTION value="ATV212HU30N4" name="0" />
+   <OPTION value="ATV212HU40N4" name="1" />
+   <OPTION value="ATV212HU55N4" name="1" />
+   <OPTION value="ATV212HU75N4" name="1" />
+   <OPTION value="ATV212HD11N4" name="1" />
+   <OPTION value="ATV212HD15N4" name="1" />
+   <OPTION value="ATV212HD18N4" name="1" />
+   <OPTION value="ATV212HD22N4S" name="1" />
+   <OPTION value="ATV212HD22N4" name="1" />
+   <OPTION value="ATV212HD30N4" name="1" />
+   <OPTION value="ATV212HD37N4" name="2" />
+   <OPTION value="ATV212HD45N4" name="2" />
+   <OPTION value="ATV212HD55N4" name="2" />
+   <OPTION value="ATV212HD75N4" name="2" />
+  </OPTIONS>
+  <OPTIONS id="model-F415" name="Значения после сброса по моделям ATV212H" page="200">
+   <OPTION value="ATV212H075M3X" name="50 Гц — 3,5 А, 60 Гц — 3,0 А" />
+   <OPTION value="ATV212HU15M3X" name="50 Гц — 6,1 А, 60 Гц — 5,8 А" />
+   <OPTION value="ATV212HU22M3X" name="50 Гц — 8,8 А, 60 Гц — 8,0 А" />
+   <OPTION value="ATV212HU30M3X" name="50 Гц — 12,5 А, 60 Гц — 12,4 А" />
+   <OPTION value="ATV212HU40M3X" name="50 Гц — 15,8 А, 60 Гц — 15,2 А" />
+   <OPTION value="ATV212HU55M3X" name="50 Гц — 20,6 А, 60 Гц — 22,0 А" />
+   <OPTION value="ATV212HU75M3X" name="50 Гц — 26,3 А, 60 Гц — 28,0 А" />
+   <OPTION value="ATV212HD11M3X" name="50 Гц — 36,9 А, 60 Гц — 36,0 А" />
+   <OPTION value="ATV212HD15M3X" name="50 Гц — 49,5 А, 60 Гц — 48,0 А" />
+   <OPTION value="ATV212HD18M3X" name="50 Гц — 61,0 А, 60 Гц — 61,0 А" />
+   <OPTION value="ATV212HD22M3X" name="50 Гц — 68,0 А, 60 Гц — 68,0 А" />
+   <OPTION value="ATV212HD30M3X" name="50 Гц — 93,0 А, 60 Гц — 93,0 А" />
+   <OPTION value="ATV212H075N4" name="50 Гц — 2,0 А, 60 Гц — 1,5 А" />
+   <OPTION value="ATV212HU15N4" name="50 Гц — 3,5 А, 60 Гц — 2,9 А" />
+   <OPTION value="ATV212HU22N4" name="50 Гц — 5,1 А, 60 Гц — 4,0 А" />
+   <OPTION value="ATV212HU30N4" name="50 Гц — 7,2 А, 60 Гц — 6,2 А" />
+   <OPTION value="ATV212HU40N4" name="50 Гц — 9,1 А, 60 Гц — 7,6 А" />
+   <OPTION value="ATV212HU55N4" name="50 Гц — 11,9 А, 60 Гц — 11,0 А" />
+   <OPTION value="ATV212HU75N4" name="50 Гц — 15,2 А, 60 Гц — 14,0 А" />
+   <OPTION value="ATV212HD11N4" name="50 Гц — 21,3 А, 60 Гц — 21,0 А" />
+   <OPTION value="ATV212HD15N4" name="50 Гц — 28,6 А, 60 Гц — 27,0 А" />
+   <OPTION value="ATV212HD18N4" name="50 Гц — 35,1 А, 60 Гц — 35,1 А" />
+   <OPTION value="ATV212HD22N4S" name="50 Гц — 41,7 А, 60 Гц — 41,7 А" />
+   <OPTION value="ATV212HD22N4" name="50 Гц — 41,7 А, 60 Гц — 41,7 А" />
+   <OPTION value="ATV212HD30N4" name="50 Гц — 55,0 А, 60 Гц — 55,0 А" />
+   <OPTION value="ATV212HD37N4" name="50 Гц — 67 А, 60 Гц — 67 А" />
+   <OPTION value="ATV212HD45N4" name="50 Гц — 81 А, 60 Гц — 71 А" />
+   <OPTION value="ATV212HD55N4" name="50 Гц — 99 А, 60 Гц — 86 А" />
+   <OPTION value="ATV212HD75N4" name="50 Гц — 135 А, 60 Гц — 114 А" />
+  </OPTIONS>
+  <OPTIONS id="model-F416" name="Значения после сброса по моделям ATV212H" page="200">
+   <OPTION value="ATV212H075M3X" name="50 Гц — 64 %, 60 Гц — 60 %" />
+   <OPTION value="ATV212HU15M3X" name="50 Гц — 61 %, 60 Гц — 59 %" />
+   <OPTION value="ATV212HU22M3X" name="50 Гц — 59 %, 60 Гц — 61 %" />
+   <OPTION value="ATV212HU30M3X" name="50 Гц — 63 %, 60 Гц — 48 %" />
+   <OPTION value="ATV212HU40M3X" name="50 Гц — 61 %, 60 Гц — 51 %" />
+   <OPTION value="ATV212HU55M3X" name="50 Гц — 57 %, 60 Гц — 53 %" />
+   <OPTION value="ATV212HU75M3X" name="50 Гц — 54 %, 60 Гц — 42 %" />
+   <OPTION value="ATV212HD11M3X" name="50 Гц — 53 %, 60 Гц — 39 %" />
+   <OPTION value="ATV212HD15M3X" name="50 Гц — 53 %, 60 Гц — 36 %" />
+   <OPTION value="ATV212HD18M3X" name="50 Гц — 53 %, 60 Гц — 39 %" />
+   <OPTION value="ATV212HD22M3X" name="50 Гц — 53 %, 60 Гц — 36 %" />
+   <OPTION value="ATV212HD30M3X" name="50 Гц — 50 %, 60 Гц — 33 %" />
+   <OPTION value="ATV212H075N4" name="50 Гц — 64 %, 60 Гц — 60 %" />
+   <OPTION value="ATV212HU15N4" name="50 Гц — 61 %, 60 Гц — 59 %" />
+   <OPTION value="ATV212HU22N4" name="50 Гц — 59 %, 60 Гц — 61 %" />
+   <OPTION value="ATV212HU30N4" name="50 Гц — 63 %, 60 Гц — 48 %" />
+   <OPTION value="ATV212HU40N4" name="50 Гц — 61 %, 60 Гц — 51 %" />
+   <OPTION value="ATV212HU55N4" name="50 Гц — 57 %, 60 Гц — 53 %" />
+   <OPTION value="ATV212HU75N4" name="50 Гц — 54 %, 60 Гц — 42 %" />
+   <OPTION value="ATV212HD11N4" name="50 Гц — 53 %, 60 Гц — 39 %" />
+   <OPTION value="ATV212HD15N4" name="50 Гц — 53 %, 60 Гц — 36 %" />
+   <OPTION value="ATV212HD18N4" name="50 Гц — 53 %, 60 Гц — 39 %" />
+   <OPTION value="ATV212HD22N4S" name="50 Гц — 53 %, 60 Гц — 36 %" />
+   <OPTION value="ATV212HD22N4" name="50 Гц — 53 %, 60 Гц — 36 %" />
+   <OPTION value="ATV212HD30N4" name="50 Гц — 50 %, 60 Гц — 33 %" />
+   <OPTION value="ATV212HD37N4" name="50 Гц — 51 %, 60 Гц — 31 %" />
+   <OPTION value="ATV212HD45N4" name="50 Гц — 51 %, 60 Гц — 34 %" />
+   <OPTION value="ATV212HD55N4" name="50 Гц — 53 %, 60 Гц — 31 %" />
+   <OPTION value="ATV212HD75N4" name="50 Гц — 53 %, 60 Гц — 31 %" />
+  </OPTIONS>
+  <OPTIONS id="model-F417" name="Значения после сброса по моделям ATV212H" page="200">
+   <OPTION value="ATV212H075M3X" name="50 Гц — 1400 об/мин, 60 Гц — 1700 об/мин" />
+   <OPTION value="ATV212HU15M3X" name="50 Гц — 1420 об/мин, 60 Гц — 1715 об/мин" />
+   <OPTION value="ATV212HU22M3X" name="50 Гц — 1430 об/мин, 60 Гц — 1715 об/мин" />
+   <OPTION value="ATV212HU30M3X" name="50 Гц — 1420 об/мин, 60 Гц — 1760 об/мин" />
+   <OPTION value="ATV212HU40M3X" name="50 Гц — 1425 об/мин, 60 Гц — 1769 об/мин" />
+   <OPTION value="ATV212HU55M3X" name="50 Гц — 1430 об/мин, 60 Гц — 1780 об/мин" />
+   <OPTION value="ATV212HU75M3X" name="50 Гц — 1450 об/мин, 60 Гц — 1780 об/мин" />
+   <OPTION value="ATV212HD11M3X" name="50 Гц — 1450 об/мин, 60 Гц — 1766 об/мин" />
+   <OPTION value="ATV212HD15M3X" name="50 Гц — 1455 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD18M3X" name="50 Гц — 1455 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD22M3X" name="50 Гц — 1460 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD30M3X" name="50 Гц — 1460 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212H075N4" name="50 Гц — 1400 об/мин, 60 Гц — 1720 об/мин" />
+   <OPTION value="ATV212HU15N4" name="50 Гц — 1420 об/мин, 60 Гц — 1700 об/мин" />
+   <OPTION value="ATV212HU22N4" name="50 Гц — 1430 об/мин, 60 Гц — 1715 об/мин" />
+   <OPTION value="ATV212HU30N4" name="50 Гц — 1420 об/мин, 60 Гц — 1715 об/мин" />
+   <OPTION value="ATV212HU40N4" name="50 Гц — 1425 об/мин, 60 Гц — 1760 об/мин" />
+   <OPTION value="ATV212HU55N4" name="50 Гц — 1430 об/мин, 60 Гц — 1769 об/мин" />
+   <OPTION value="ATV212HU75N4" name="50 Гц — 1450 об/мин, 60 Гц — 1780 об/мин" />
+   <OPTION value="ATV212HD11N4" name="50 Гц — 1450 об/мин, 60 Гц — 1780 об/мин" />
+   <OPTION value="ATV212HD15N4" name="50 Гц — 1455 об/мин, 60 Гц — 1766 об/мин" />
+   <OPTION value="ATV212HD18N4" name="50 Гц — 1455 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD22N4S" name="50 Гц — 1460 об/мин, 60 Гц — 1780 об/мин" />
+   <OPTION value="ATV212HD22N4" name="50 Гц — 1460 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD30N4" name="50 Гц — 1460 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD37N4" name="50 Гц — 1475 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD45N4" name="50 Гц — 1475 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD55N4" name="50 Гц — 1480 об/мин, 60 Гц — 1771 об/мин" />
+   <OPTION value="ATV212HD75N4" name="50 Гц — 1480 об/мин, 60 Гц — 1771 об/мин" />
+  </OPTIONS>
+  <GROUP id="BASE" name="Управление и двигатель" description="Базовая конфигурация для 50 Гц. Номиналы зависят от исполнения. UL задаёт верхний предел, uL — паспортную частоту двигателя. Условия изменения приведены на стр. 41 и в описаниях параметров.">
+   <PARAM code="FC" name="Местное задание скорости" range="LL…UL Гц" default="0,0 Гц" access="run" page="87">Частота панели между LL и UL. Для дистанционного задания с панели используется FMOd = 3. Изменение по клавишам зависит от F707 и F730.</PARAM>
+   <PARAM code="AU1" name="Автоматическая адаптация времени разгона и торможения" range="0…2" default="1" access="stop" page="95" address="0000" map-page="1">0 — заданные времена, 1 — адаптация ACC и dEC, 2 — адаптация только ACC. При адаптации длительность перехода зависит от нагрузки.</PARAM>
+   <PARAM code="AU4" name="Макрос конфигурации" range="0…4" default="0" access="stop" page="67" address="0040" map-page="1">0 — базовая конфигурация, 1 — разрешение работы, 2 — трёхпроводное управление, 3 — изменение задания двумя входами, 4 — сигнал 4…20 мА. Макрос меняет сразу несколько назначений, включая входы. Сверьте таблицу на стр. 67.</PARAM>
+   <PARAM code="CMOd" name="Источник команд пуска и останова" range="0…2" default="0" access="stop" page="87" address="0003" map-page="1">Дистанционный режим. 0 — дискретные входы, 1 — панель, 2 — последовательная связь. Источник частоты выбирает FMOd. Контроль фактического канала — FE45.</PARAM>
+   <PARAM code="FMOd" name="Основной источник частоты" range="1…5" default="1" access="stop" page="87" options="source" address="0004" map-page="1">Для задания по Modbus предусмотрено значение 4. F200 и функция входа 38 могут переключить на F207. Активный источник читается в FE46.</PARAM>
+   <PARAM code="FMSL" name="Сигнал аналогового выхода FM" range="0…19" default="0" access="run" page="118" options="ao" address="0005" map-page="2">Выберите контролируемую величину. Для частоты полной шкале соответствует FH, для тока — 150 % номинала. При коде 18 сигнал задаётся словом FA51.</PARAM>
+   <PARAM code="FM" name="Калибровка аналогового выхода" range="Калибровка" default="—" access="run" page="118" address="0006" map-page="2">Согласует показания внешнего индикатора с выходом FM. Для проверки полной шкалы предусмотрены фиксированные сигналы FMSL = 15 или 17. Числовой диапазон в таблице не указан.</PARAM>
+   <PARAM code="tYP" name="Сброс и сохранение конфигурации" range="0…9" default="0" access="stop" page="66" address="0007" map-page="2">0 — без действия, 1 и 2 — наборы 50 и 60 Гц, 3 — заводские настройки, 4 — очистка журнала, 5 — обнуление наработки, 6 — сброс EtYP, 7 и 8 — сохранение и восстановление набора, 9 — сброс времени под питанием. Операции меняют сохранённые данные.</PARAM>
+   <PARAM code="Fr" name="Направление в местном режиме" range="0…3" default="0" access="run" page="87" address="0008" map-page="2">0 — вперёд, 1 — назад, 2 — вперёд с возможностью реверса, 3 — назад с возможностью смены направления. Ограничение F311 действует независимо.</PARAM>
+   <PARAM code="ACC" name="Время разгона 1" range="0,0…3200 с" default="По модели" access="run" page="93" address="0009" map-page="2" check="true" options="model-ACC">Время изменения от 0 до FH при линейном разгоне. Проверьте AU1 и F504. В FA279758 шаг 0,1 с, пример на стр. 44 S1A53844 противоречив. Масштаб записи требует сверки.</PARAM>
+   <PARAM code="dEC" name="Время торможения 1" range="0,0…3200 с" default="По модели" access="run" page="93" address="0010" map-page="2" check="true" options="model-dEC">Базовое время от FH до 0. На длительность влияют AU1 и защита от перенапряжения F305. Сверьте масштаб сети по версии ПО, в FA279758 указан шаг 0,1 с.</PARAM>
+   <PARAM code="FH" name="Максимальная частота" range="30,0…400,0 Гц" default="50,0 Гц" access="stop" page="92" address="0011" map-page="2">Определяет базу времени разгона, аналоговых шкал и допустимый максимум UL. Изменение FH влияет на несколько зависимых настроек. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="UL" name="Верхний предел задания частоты" range="0,5…FH Гц" default="50,0 Гц" access="stop" page="92" address="0012" map-page="2" check="true">Ограничивает команду скорости сверху в пределах FH. В перечне на стр. 41 изменение разрешено при останове, текст на стр. 92 допускает изменение в работе. Принято ограничение со стр. 41. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="LL" name="Нижний предел задания частоты" range="0,0…UL Гц" default="0,0 Гц" access="run" page="92" address="0013" map-page="2">Нижняя граница рабочего задания. Если включена выдержка F256, длительная работа у этой границы может привести к автоматическому останову. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="uL" name="Номинальная частота двигателя" range="25,0…400,0 Гц" default="50,0 Гц" access="run" page="74" address="0014" map-page="2" check="true">В таблице адресов код vL. Паспортная частота вместе с номинальным напряжением uLu определяет базовую точку U/f. В подробной таблице предел 400 Гц, в сводной на стр. 204 — 200 Гц. Сверьте с версией привода. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="uLu" name="Номинальное напряжение двигателя" range="50…330 / 50…660 В" default="230 / 400 В" access="stop" page="74" address="0409" map-page="2" options="model-uLu" check="true">В таблице адресов код vLv. Паспортное напряжение двигателя. Первый диапазон относится к приводам 200–240 В, второй — 380–480 В. Влияет на закон управления и ограничение F307. Шаг по сети — 0,1 В. Для M3X в таблице сброса на стр. 199 указано 200 В, в сводной — 230 В.</PARAM>
+   <PARAM code="Pt" name="Способ управления двигателем" range="0…6" default="1" access="stop" page="71" address="0015" map-page="3">0 — постоянное U/f, 1 — переменный момент для вентиляторов и насосов, 2 — U/f с подъёмом момента, 3 — бессенсорное векторное управление, 4 — экономичный режим, 5 — не используется, 6 — двигатель с постоянными магнитами. Совместимость настроек см. на стр. 72.</PARAM>
+   <PARAM code="ub" name="Подъём напряжения на малой частоте" range="0,0…30,0 %" default="По модели" access="run" page="73" address="0016" map-page="3" options="model-ub">В таблице адресов код vb. Компенсирует падение напряжения в обмотках на малых оборотах. Избыточная компенсация увеличивает ток и нагрев. Сопоставьте с Pt и F402. Шаг по сети — 0,1 %.</PARAM>
+   <PARAM code="tHr" name="Ток тепловой защиты двигателя" range="10…100 %" default="100 %" access="run" page="74" address="0600" map-page="3">Значение рассчитывается относительно номинального тока ПЧ. Например, 8 А при номинале привода 10 А соответствуют 80 %. Отображение зависит от F701. Характеристику выбирает OLM.</PARAM>
+   <PARAM code="OLM" name="Тепловая характеристика двигателя" range="0…7" default="0" access="run" page="146" options="therm" address="0017" map-page="3">Учитывает способ охлаждения и поведение при перегрузке. При 2, 3, 6 и 7 привод не обеспечивает тепловую защиту двигателя. Учитывайте проектную защиту и F607.</PARAM>
+   <PARAM code="Sr1" name="Предустановленная скорость 1" range="LL…UL Гц" default="15 Гц" access="run" page="123" address="0018" map-page="3">При CMOd = 0 комбинация PS3, PS2, PS1 равна 001. Это функции входов 8, 7, 6 соответственно. Выбранная ступень имеет приоритет над обычным заданием. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="Sr2" name="Предустановленная скорость 2" range="LL…UL Гц" default="20 Гц" access="run" page="123" address="0019" map-page="3">При CMOd = 0 комбинация PS3, PS2, PS1 равна 010. Это функции входов 8, 7, 6 соответственно. Выбранная ступень имеет приоритет над обычным заданием. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="Sr3" name="Предустановленная скорость 3" range="LL…UL Гц" default="25 Гц" access="run" page="123" address="0020" map-page="3">При CMOd = 0 комбинация PS3, PS2, PS1 равна 011. Это функции входов 8, 7, 6 соответственно. Выбранная ступень имеет приоритет над обычным заданием. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="Sr4" name="Предустановленная скорость 4" range="LL…UL Гц" default="30 Гц" access="run" page="123" address="0021" map-page="3">При CMOd = 0 комбинация PS3, PS2, PS1 равна 100. Это функции входов 8, 7, 6 соответственно. Выбранная ступень имеет приоритет над обычным заданием. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="Sr5" name="Предустановленная скорость 5" range="LL…UL Гц" default="35 Гц" access="run" page="123" address="0022" map-page="3">При CMOd = 0 комбинация PS3, PS2, PS1 равна 101. Это функции входов 8, 7, 6 соответственно. Выбранная ступень имеет приоритет над обычным заданием. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="Sr6" name="Предустановленная скорость 6" range="LL…UL Гц" default="40 Гц" access="run" page="123" address="0023" map-page="3">При CMOd = 0 комбинация PS3, PS2, PS1 равна 110. Это функции входов 8, 7, 6 соответственно. Выбранная ступень имеет приоритет над обычным заданием. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="Sr7" name="Предустановленная скорость 7" range="LL…UL Гц" default="45 Гц" access="run" page="123" address="0024" map-page="3">При CMOd = 0 комбинация PS3, PS2, PS1 равна 111. Это функции входов 8, 7, 6 соответственно. Выбранная ступень имеет приоритет над обычным заданием. Шаг по сети — 0,01 Гц.</PARAM>
+  </GROUP>
+  <GROUP id="F1" name="Входы, реле и второй двигатель" description="Функции клемм и постоянно действующие функции используют общую таблицу. Коды без назначения пропущены. Список для реле зависит от канала и версии ПО.">
+   <PARAM code="F100" name="Порог частоты 1" range="0,0…FH Гц" default="0,0 Гц" access="run" page="125" address="0100" map-page="4">При достижении этого уровня переключается выход с функцией 4 или 5. Штатное назначение RY — функция 4. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F101" name="Порог частоты 2" range="0,0…FH Гц" default="0,0 Гц" access="run" page="125" address="0101" map-page="4">Частоту сравнивают с этим значением с учётом зоны F102. Результат доступен через функции 8 и 9, а также FD49. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F102" name="Допуск достижения частоты" range="0,0…FH Гц" default="2,5 Гц" access="run" page="125" address="0102" map-page="4">Задаёт зону вокруг задания или порога F101. Расширение зоны делает индикацию менее чувствительной к колебаниям. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F108" name="Постоянно активная функция 1" range="0…73" default="0" access="stop" page="122" options="di" address="0108" map-page="4">Действует без внешнего сигнала на входе. Ноль оставляет функцию неназначенной. Учитывайте одновременно действующий код F110.</PARAM>
+   <PARAM code="F109" name="Режим входа VIA" range="0…2" default="0" access="stop" page="100" address="0109" map-page="4">0 — аналоговый сигнал, 1 — дискретный вход с отрицательной логикой Sink, 2 — с положительной логикой Source. Назначение дискретной функции задаёт F118.</PARAM>
+   <PARAM code="F110" name="Постоянно активная функция 2" range="0…73" default="1" access="stop" page="122" options="di" address="0110" map-page="4">Действует независимо от клемм. Заводской код 1 постоянно задаёт разрешение работы. Саму команду пуска определяет CMOd.</PARAM>
+   <PARAM code="F111" name="Функция входа F" range="0…73" default="2" access="stop" page="100" options="di" address="0111" map-page="4" check="true">Назначение при активном сигнале F. Состояние читается в бите 0 слова FD06. Код 73 для заслонки указан на стр. 100 и 106, сводная таблица ограничена кодом 72.</PARAM>
+   <PARAM code="F112" name="Функция входа R" range="0…73" default="6" access="stop" page="100" options="di" address="0112" map-page="4" check="true">Назначение при активном сигнале R. Состояние читается в бите 1 слова FD06. Код 73 для заслонки указан на стр. 100 и 106, сводная таблица ограничена кодом 72.</PARAM>
+   <PARAM code="F113" name="Функция входа RES" range="0…73" default="10" access="stop" page="100" options="di" address="0113" map-page="4" check="true">Назначение при активном сигнале RES. Состояние читается в бите 2 слова FD06. Код 73 для заслонки указан на стр. 100 и 106, сводная таблица ограничена кодом 72.</PARAM>
+   <PARAM code="F118" name="Дискретная функция VIA" range="0…73" default="7" access="stop" page="100" options="di" address="0118" map-page="4">Действует при F109 = 1 или 2. За состоянием входа можно наблюдать по биту 7 FD06. При аналоговом режиме используются F201–F204.</PARAM>
+   <PARAM code="F130" name="Основное условие реле RY" range="0…69, 254, 255" default="4" access="stop" page="119" options="relay" address="0130" map-page="4" check="true">Управляет контактом RYA–RYC. Вместе с F137 и F139 формирует итоговую логику. Для заслонки предусмотрены 68/69. Сводная таблица ограничена кодом 61, проверьте доступность расширенных функций.</PARAM>
+   <PARAM code="F132" name="Функция реле FL" range="0…69, 254, 255" default="11" access="stop" page="120" options="relay" address="0132" map-page="4" check="true">Определяет состояние переключающего контакта FLA/FLB/FLC. Заводской код 11 инвертирует сигнал аварии. Коды 62–69 из подробного описания требуют проверки версии ПО.</PARAM>
+   <PARAM code="F137" name="Дополнительное условие реле RY" range="0…61, 254, 255" default="255" access="stop" page="124" options="secondary" address="0137" map-page="4">Второй сигнал для логики F139. Постоянная единица 255 при логике И оставляет управление первому условию F130.</PARAM>
+   <PARAM code="F139" name="Объединение условий RY" range="0, 1" default="0" access="stop" page="124" address="0139" map-page="4">0 — логическое И сигналов F130 и F137, 1 — ИЛИ. При значении 255 во втором условии логика ИЛИ постоянно активна.</PARAM>
+   <PARAM code="F146" name="Задержка реле RY" range="0,0…60,0 с" default="0,0 с" access="run" page="119">Время реакции контакта RYA–RYC на изменение условия. Помогает исключить переключение от кратковременного события.</PARAM>
+   <PARAM code="F147" name="Задержка реле FL" range="0,0…60,0 с" default="0,0 с" access="run" page="120">Выдержка для сигнала, назначенного в F132. Учитывайте её при анализе времени появления внешней сигнализации.</PARAM>
+   <PARAM code="F160" name="Порог сигнала VIA для реле" range="0…100 %" default="0 %" access="run" page="116">Порог в процентах шкалы VIA. Связан с гистерезисом F161 и функциями реле 62/63.</PARAM>
+   <PARAM code="F161" name="Гистерезис порога VIA" range="0…20 %" default="3 %" access="run" page="116">Разнос уровней переключения относительно порога F160. Увеличение уменьшает частоту переключений при шуме.</PARAM>
+   <PARAM code="F162" name="Порог сигнала VIB для реле" range="0…100 %" default="0 %" access="run" page="116">Порог в процентах шкалы VIB для функций 64 и 65. Гистерезис задаёт F163.</PARAM>
+   <PARAM code="F163" name="Гистерезис порога VIB" range="0…20 %" default="3 %" access="run" page="116">Зона возврата сигнала относительно F162. Увеличьте учитываемую зону для нестабильного измерения в пределах допустимого отклонения.</PARAM>
+   <PARAM code="F167" name="Полоса обнаружения заданной частоты" range="0,0…FH Гц" default="2,5 Гц" access="run" page="126" address="0167" map-page="4">Гистерезис сигнала достижения уставки для функций реле 66 и 67. Определяет чувствительность к уходу от заданной частоты. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F170" name="Номинальная частота двигателя 2" range="25,0…400,0 Гц" default="50,0 Гц" access="stop" page="79" address="0170" map-page="4" check="true">База второй характеристики U/f совместно с F171. Стр. 79 указывает 400 Гц, сводная таблица — 200 Гц. Уточните верхний предел исполнения. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F171" name="Напряжение двигателя 2" range="50…330 / 50…660 В" default="230 / 400 В" access="stop" page="79" address="0171" map-page="4" options="model-F171" check="true">Паспортное напряжение второго двигателя. Первые значения для M3X, вторые для N4. Частота базовой точки задаётся F170. Шаг по сети — 0,1 В. Для M3X в таблице сброса на стр. 199 указано 200 В, в сводной — 230 В.</PARAM>
+   <PARAM code="F172" name="Подъём напряжения двигателя 2" range="0…30 %" default="По модели" access="run" page="79" address="0172" map-page="4" options="model-F172">Компенсация падения напряжения на низких частотах для второго набора параметров. Влияет на момент и ток при пуске. Шаг по сети — 0,1 %.</PARAM>
+   <PARAM code="F173" name="Тепловая защита двигателя 2" range="10…100 %" default="100 %" access="run" page="79" address="0173" map-page="4">Ток второй тепловой модели в процентах номинала привода. Проверяйте по данным второго двигателя.</PARAM>
+   <PARAM code="F185" name="Ограничение тока двигателя 2" range="10…110 %" default="110 %" access="run" page="79" address="0185" map-page="4">Второй порог токоограничения. Выбор уровня возможен функцией входа 61 или битом 12 FA20. Первый предел задаёт F601.</PARAM>
+  </GROUP>
+  <GROUP id="F2" name="Задание, пуск и останов" description="Для входов VIA и VIB шкала определяется двумя парами координат. Настройки пределов LL, UL и FH влияют на рабочий диапазон.">
+   <PARAM code="F200" name="Выбор между двумя источниками задания" range="0, 1" default="0" access="run" page="118" address="0200" map-page="5">0 — переключение функцией входа 38, при выключенном входе действует FMOd, при включённом F207. 1 — автоматический выбор по уровню 1 Гц, выше действует FMOd, ниже F207.</PARAM>
+   <PARAM code="F201" name="VIA, входной сигнал в точке 1" range="0…100 %" default="0 %" access="run" page="116" address="0201" map-page="5">Входу F201 соответствует частота F202, входу F203 — F204. Между точками действует линейная зависимость. Для шкалы 0…20 мА сигнал 4 мА соответствует 20 %.</PARAM>
+   <PARAM code="F202" name="VIA, частота в точке 1" range="0,0…200,0 Гц" default="0,0 Гц" access="run" page="116" address="0202" map-page="5">Входу F201 соответствует частота F202, входу F203 — F204. Между точками действует линейная зависимость. Для шкалы 0…20 мА сигнал 4 мА соответствует 20 %. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F203" name="VIA, входной сигнал в точке 2" range="0…100 %" default="100 %" access="run" page="116" address="0203" map-page="5">Входу F201 соответствует частота F202, входу F203 — F204. Между точками действует линейная зависимость. Для шкалы 0…20 мА сигнал 4 мА соответствует 20 %.</PARAM>
+   <PARAM code="F204" name="VIA, частота в точке 2" range="0,0…200,0 Гц" default="50,0 Гц" access="run" page="116" address="0204" map-page="5">Входу F201 соответствует частота F202, входу F203 — F204. Между точками действует линейная зависимость. Для шкалы 0…20 мА сигнал 4 мА соответствует 20 %. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F207" name="Второй источник задания частоты" range="1…5" default="2" access="run" page="88" options="source" address="0207" map-page="5">Активируется в зависимости от F200. Для контроля выбранного источника используйте FE46.</PARAM>
+   <PARAM code="F210" name="VIB, входной сигнал в точке 1" range="0…100 %" default="0 %" access="run" page="116" address="0210" map-page="5">Входу F210 соответствует частота F211, входу F212 — F213. Между точками действует линейная зависимость. На шкале 0…10 В сигнал 5 В соответствует 50 %.</PARAM>
+   <PARAM code="F211" name="VIB, частота в точке 1" range="0,0…200,0 Гц" default="0,0 Гц" access="run" page="116" address="0211" map-page="5">Входу F210 соответствует частота F211, входу F212 — F213. Между точками действует линейная зависимость. На шкале 0…10 В сигнал 5 В соответствует 50 %. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F212" name="VIB, входной сигнал в точке 2" range="0…100 %" default="100 %" access="run" page="116" address="0212" map-page="5">Входу F210 соответствует частота F211, входу F212 — F213. Между точками действует линейная зависимость. На шкале 0…10 В сигнал 5 В соответствует 50 %.</PARAM>
+   <PARAM code="F213" name="VIB, частота в точке 2" range="0,0…200,0 Гц" default="50,0 Гц" access="run" page="116" address="0213" map-page="5">Входу F210 соответствует частота F211, входу F212 — F213. Между точками действует линейная зависимость. На шкале 0…10 В сигнал 5 В соответствует 50 %. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F240" name="Стартовая частота" range="0,5…10,0 Гц" default="0,5 Гц" access="run" page="92" address="0240" map-page="5">Начальная выходная частота при пуске. Нижнее ограничение рабочего задания задаётся отдельно в LL. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F241" name="Порог пуска по заданию" range="0,0…FH Гц" default="0,0 Гц" access="run" page="154" address="0241" map-page="5">Частота задания, при которой разрешается работа по уровню скорости. Условия возврата определяет F242. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F242" name="Гистерезис пуска по заданию" range="0,0…FH Гц" default="0,0 Гц" access="run" page="154" address="0242" map-page="5">Разделяет пороги пуска и останова вокруг F241. Подавляет повторные переходы при колебаниях задания. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F250" name="Частота начала торможения постоянным током" range="0,0…FH Гц" default="0,0 Гц" access="run" page="98" address="0250" map-page="5">При замедлении до этого уровня начинается этап торможения, заданный F251 и F252. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F251" name="Ток торможения постоянным током" range="0…100 %" default="50 %" access="run" page="98" address="0251" map-page="5">Величина тока определяет тормозной эффект и нагрев. Учитывайте время F252 и масштаб F701.</PARAM>
+   <PARAM code="F252" name="Продолжительность торможения постоянным током" range="0,0…20,0 с" default="1,0 с" access="run" page="98" address="0252" map-page="5">Время действия тока F251 на завершающем участке останова. Внешней аварии соответствует отдельное время F604. Шаг по сети — 0,1 с.</PARAM>
+   <PARAM code="F256" name="Останов при длительной работе на нижнем пределе" range="0 или 0,01…600 с" default="0,0 с" access="run" page="88" address="0256" map-page="5" check="true">Ноль отключает выдержку. При длительном задании на уровне LL привод останавливается и показывает LStP. Повторный запуск связан с F391–F393. Сводная таблица показывает лишь признак включения. Шаг по сети — 0,1 с.</PARAM>
+   <PARAM code="F264" name="Интервал увеличения задания" range="0,0…10,0 с" default="0,1 с" access="run" page="124" address="0264" map-page="5">Время между прибавлениями F265 при активной команде «быстрее». Чем меньше интервал, тем быстрее изменение. Шаг по сети — 0,1 с.</PARAM>
+   <PARAM code="F265" name="Шаг увеличения частоты" range="0,0…FH Гц" default="0,1 Гц" access="run" page="124" address="0265" map-page="5">Приращение задания по входу с функцией 41. При удержании ступень повторяется с интервалом F264. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F266" name="Интервал уменьшения задания" range="0,0…10,0 с" default="0,1 с" access="run" page="124" address="0266" map-page="6">Время между вычитаниями F267 по команде «медленнее». Сопоставьте с темпом увеличения F264. Шаг по сети — 0,1 с.</PARAM>
+   <PARAM code="F267" name="Шаг уменьшения частоты" range="0,0…FH Гц" default="0,1 Гц" access="run" page="124" address="0267" map-page="6">Величина ступени снижения задания по входу 42. Период ступеней задаётся F266. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F268" name="Начальное задание «быстрее / медленнее»" range="0,0…FH Гц" default="0,0 Гц" access="run" page="124" address="0268" map-page="6">Начальная частота после подачи питания при выбранном цифровом изменении скорости. На значение влияет F269. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F269" name="Запоминание изменённого задания" range="0, 1" default="1" access="run" page="124" address="0269" map-page="6">0 — сохраняется исходная установка F268, 1 — запоминается последнее задание до снятия питания.</PARAM>
+   <PARAM code="F270" name="Пропускаемая частота 1" range="0,0…FH Гц" default="0,0 Гц" access="run" page="97" address="0270" map-page="6">Центр зоны резонанса. Ширину задаёт F271. Во время разгона и торможения привод проходит эту область. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F271" name="Полоса пропуска 1" range="0,0…30,0 Гц" default="0,0 Гц" access="run" page="97" address="0271" map-page="6">Определяет исключённую область вокруг F270 при установившейся скорости. При нулевой ширине зона не действует. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F272" name="Пропускаемая частота 2" range="0,0…FH Гц" default="0,0 Гц" access="run" page="97" address="0272" map-page="6">Центр зоны резонанса. Ширину задаёт F273. Во время разгона и торможения привод проходит эту область. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F273" name="Полоса пропуска 2" range="0,0…30,0 Гц" default="0,0 Гц" access="run" page="97" address="0273" map-page="6">Определяет исключённую область вокруг F272 при установившейся скорости. При нулевой ширине зона не действует. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F274" name="Пропускаемая частота 3" range="0,0…FH Гц" default="0,0 Гц" access="run" page="97" address="0274" map-page="6">Центр зоны резонанса. Ширину задаёт F275. Во время разгона и торможения привод проходит эту область. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F275" name="Полоса пропуска 3" range="0,0…30,0 Гц" default="0,0 Гц" access="run" page="97" address="0275" map-page="6">Определяет исключённую область вокруг F274 при установившейся скорости. При нулевой ширине зона не действует. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F294" name="Частота принудительного режима" range="LL…UL Гц" default="50,0 Гц" access="run" page="89" address="0294" map-page="6">Специальное задание между LL и UL. Условия его применения задают F650 и F659. Проверяйте по проекту автоматики. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F295" name="Перенос задания при переходе в местный режим" range="0, 1" default="1" access="run" page="88" address="0295" map-page="6">0 — независимые местные команды, 1 — перенос текущей частоты, направления и команды работы при переходе с дистанционного управления.</PARAM>
+  </GROUP>
+  <GROUP id="F3" name="Привод, компрессор Scroll и ПИД" description="Режим Scroll меняет ряд базовых значений. Сверяйте параметры действующего профиля по стр. 158–176. Для ПИД важны источник обратной связи, направление действия и пороги пробуждения.">
+   <PARAM code="F300" name="Частота коммутации ШИМ" range="6,0…16,0 кГц" default="По модели" access="stop" page="95" address="0300" map-page="6" options="model-F300">Номинал зависит от артикула. Повышение частоты коммутации влияет на шум и нагрев, возможное снижение допустимого тока указано в разделе электрических характеристик S1A53832. Шаг по сети — 0,1 кГц.</PARAM>
+   <PARAM code="F301" name="Подхват вращающегося двигателя" range="0…4" default="3" access="stop" page="137" address="0301" map-page="6">0 — отключён, 1 — после краткого перерыва питания, 2 — при возврате разрешения работы, 3 — в обоих случаях, 4 — при каждом пуске. Учитывайте возможность автоматического возобновления движения.</PARAM>
+   <PARAM code="F302" name="Реакция на кратковременную потерю питания" range="0…2" default="0" access="stop" page="138" address="0302" map-page="6">0 — стандартное поведение при просадке, 1 — не используется, 2 — выбег. Условия последующего подхвата определяет F301.</PARAM>
+   <PARAM code="F303" name="Количество попыток автосброса" range="0…10" default="0" access="stop" page="135" address="0303" map-page="6">0 — отключён. Значения 1…10 ограничивают число попыток после допускающих автосброс аварий. Сохранившаяся команда может вызвать повторный пуск.</PARAM>
+   <PARAM code="F305" name="Защита от перенапряжения при торможении" range="0…3" default="2" access="stop" page="139" address="0305" map-page="6">0 — активна, 1 — отключена, 2 — быстрое замедление, 3 — динамическое быстрое замедление. При действии функции фактическое время торможения может отличаться от dEC.</PARAM>
+   <PARAM code="F307" name="Коррекция напряжения сети и ограничение на двигателе" range="0…3" default="3" access="stop" page="78" address="0307" map-page="7">0 — только ограничение, 1 — коррекция и ограничение, 2 — обе функции отключены, 3 — только коррекция. Ограничение зависит от номинального напряжения двигателя.</PARAM>
+   <PARAM code="F311" name="Допустимое направление вращения" range="0…2" default="1" access="stop" page="96" address="0311" map-page="7">0 — оба направления, 1 — только прямое, 2 — только обратное. Проверьте согласованность с Fr, назначением входов и командами связи.</PARAM>
+   <PARAM code="F312" name="Снижение акустического шума" range="0, 1" default="0" access="run" page="96" address="0312" map-page="7">0 — обычная коммутация, 1 — режим снижения шума за счёт изменения модуляции. Результат зависит от частоты F300.</PARAM>
+   <PARAM code="F316" name="Автокоррекция частоты ШИМ" range="0…3" default="1" access="stop" page="96" address="0316" map-page="7">0 — фиксированная, 1 — автоматическое снижение при нагреве, 2 и 3 — соответствующие режимы для класса 460 В. Учитывайте исполнение N4.</PARAM>
+   <PARAM code="F320" name="Снижение скорости под нагрузкой" range="0…100 %" default="0 %" access="run" page="156" address="0320" map-page="7">При токе выше F323 коэффициент задаёт наклон снижения частоты для распределения нагрузки между приводами. Ноль отключает коррекцию.</PARAM>
+   <PARAM code="F323" name="Порог тока для снижения скорости" range="0…100 %" default="10 %" access="run" page="156" address="0323" map-page="7">Доля номинального тока ПЧ, выше которой действует F320. При увеличении порога коррекция начинается при большей нагрузке.</PARAM>
+   <PARAM code="F324" name="Профиль спирального компрессора Scroll" range="0, 1" default="0" access="stop" page="160">0 — обычная конфигурация, 1 — профиль компрессора. Выбор изменяет пределы, времена, параметры двигателя и реле. Для запрета впрыска масла на стр. 113 приведены коды реле 70 и 71 (прямая и обратная логика). Они выходят за пределы таблицы F130/F132, применимость требует сверки. Перечень изменений приведён на стр. 159–169.</PARAM>
+   <PARAM code="F325" name="Предварительный цикл Scroll" range="0, 1" default="0" access="stop" page="170">0 — отключён, 1 — разрешён. Начальный участок использует время и частоту F326–F327. Условия для задержки и выхода на LL приведены в F328–F329.</PARAM>
+   <PARAM code="F326" name="Время предварительного цикла" range="0…6000 с" default="10 с" access="run" page="170">Продолжительность работы на подготовительной скорости F327, когда F325 разрешает предварительный цикл.</PARAM>
+   <PARAM code="F327" name="Частота предварительного цикла" range="0,0…UL Гц" default="50 Гц" access="run" page="171">Задание на время F326 до перехода к рабочему режиму. Ограничено верхней частотой UL.</PARAM>
+   <PARAM code="F328" name="Время выхода на LL при подготовке" range="0…10 с" default="2 с" access="run" page="171">Определяет время достижения нижней границы скорости при предварительном пуске Scroll.</PARAM>
+   <PARAM code="F329" name="Задержка предварительного цикла" range="0…120 с" default="3 с" access="run" page="171">Выдержка предварительного пуска, учитываемая при включённой функции F325.</PARAM>
+   <PARAM code="F330" name="Периодическая смазка Scroll" range="0, 1" default="0" access="stop" page="172">0 — отключена, 1 — включена. Компрессор должен достигать F331 на время F332 в пределах периода F333.</PARAM>
+   <PARAM code="F331" name="Частота цикла смазки" range="0,0…UL Гц" default="70 Гц" access="run" page="172">Целевая скорость для стандартной смазки и для смазки после длительной работы на низких оборотах. Ограничена UL.</PARAM>
+   <PARAM code="F332" name="Время стандартной смазки" range="0…6000 с" default="30 с" access="run" page="172">Время работы компрессора на частоте F331 в каждом требуемом цикле. Период задаёт F333.</PARAM>
+   <PARAM code="F333" name="Интервал между циклами смазки" range="0…24 ч" default="24 ч" access="run" page="172">Продолжительность контрольного периода в часах. Не путайте с длительностью самой смазки F332 в секундах.</PARAM>
+   <PARAM code="F334" name="Смазка после работы на малой скорости" range="0, 1" default="0" access="stop" page="173">0 — отключена, 1 — активна. Длительная работа ниже F335 вызывает переход к F331 на время F337.</PARAM>
+   <PARAM code="F335" name="Порог низкой скорости для смазки" range="0,0…UL Гц" default="50 Гц" access="run" page="173">Если частота ниже этого порога, учитывается время работы на малой скорости. Предел времени задаёт F336.</PARAM>
+   <PARAM code="F336" name="Допустимое время на малой скорости" range="0,0…360 мин" default="60 мин" access="run" page="173">Интервал в минутах ниже F335 до включения дополнительного цикла смазки.</PARAM>
+   <PARAM code="F337" name="Длительность дополнительной смазки" range="0,0…6000 с" default="30 с" access="run" page="173">Время в секундах на частоте F331 после достижения выдержки F336.</PARAM>
+   <PARAM code="F338" name="Защита Scroll от перегрузки и кавитации" range="0, 1" default="0" access="stop" page="174">0 — отключена, 1 — включена. Учитываются превышение тока и снижение скорости ниже частоты F339.</PARAM>
+   <PARAM code="F339" name="Граница частоты при кавитации" range="LL…UL Гц" default="30 Гц" access="run" page="174">Нижний частотный критерий защиты F338. Применяется совместно с контролем ограничения тока, в пределах LL…UL.</PARAM>
+   <PARAM code="F349" name="Контроль температуры или давления нагнетания" range="0…2" default="0" access="stop" page="175">0 — отключён, 1 — датчик VIA, 2 — VIB. Первая ступень F350 снижает скорость, вторая F353 инициирует останов.</PARAM>
+   <PARAM code="F350" name="Первая граница нагнетания" range="0…100 %" default="65 %" access="run" page="175">Порог в процентах шкалы датчика F349. При его достижении используется частота охлаждения F351.</PARAM>
+   <PARAM code="F351" name="Частота охлаждения компрессора" range="LL…UL Гц" default="50 Гц" access="run" page="175">Задание на период F352 при достижении первого порога. Допустимая область определяется LL и UL.</PARAM>
+   <PARAM code="F352" name="Время охлаждения" range="0…30 мин" default="3 мин" access="run" page="175">Длительность работы в режиме снижения температуры на частоте F351, в минутах.</PARAM>
+   <PARAM code="F353" name="Верхняя аварийная граница нагнетания" range="0…100 %" default="70 %" access="run" page="175">Порог останова по сигналу датчика F349. Согласуйте с первой ступенью F350 и диапазоном датчика.</PARAM>
+   <PARAM code="F354" name="Пауза перед повторным пуском Scroll" range="0…30 мин" default="5 мин" access="run" page="175">Время после возврата измерения ниже верхнего порога F353. Возможность повторных попыток зависит от F303.</PARAM>
+   <PARAM code="F355" name="Подогрев картера" range="0, 1" default="0" access="stop" page="176">0 — отключён, 1 — разрешён подогрев после останова. Режим предназначен для спиральных компрессоров.</PARAM>
+   <PARAM code="F359" name="Задержка включения ПИД" range="0…2400 с" default="0 с" access="run" page="121" address="0359" map-page="7">Время от пуска до начала регулирования по измерению. Помогает отделить пусковой режим от поддержания уставки.</PARAM>
+   <PARAM code="F360" name="Включение ПИД и выбор обратной связи" range="0…2" default="0" access="run" page="120" address="0360" map-page="7">0 — без регулятора, 1 — измерение с VIA, 2 — с VIB. Уставку выбирают отдельно через FMOd или F207. Контроль измерения — FE22.</PARAM>
+   <PARAM code="F362" name="Пропорциональное усиление ПИД" range="0,01…100,0 %" default="0,30 %" access="run" page="120" address="0362" map-page="7">Определяет немедленную реакцию на ошибку. Увеличение ускоряет отклик, при избыточном усилении возможны колебания. Шаг по сети — 0,01 %.</PARAM>
+   <PARAM code="F363" name="Интегральное усиление ПИД" range="0,01…100,0" default="0,20" access="run" page="120" address="0363" map-page="7">Задаёт скорость накопления поправки для устранения постоянного отклонения. Это коэффициент усиления, увеличение усиливает интегральное действие. Шаг по сети — 0,01.</PARAM>
+   <PARAM code="F366" name="Дифференциальное усиление ПИД" range="0,00…2,55" default="0,00" access="run" page="121" address="0366" map-page="7">Усиливает реакцию на быстрое изменение отклонения и чувствительность к шуму датчика. Нулевое значение исключает дифференциальную составляющую. Шаг по сети — 0,01.</PARAM>
+   <PARAM code="F380" name="Знак ошибки ПИД" range="0, 1" default="0" access="run" page="121">0 — уставка минус измерение, 1 — измерение минус уставка. Выбор зависит от того, как изменение оборотов влияет на измеряемую величину.</PARAM>
+   <PARAM code="F390" name="Минимальная частота при ограничении тока" range="0,0…UL Гц" default="0,0 Гц" access="check" page="77" check="true">Нижняя граница снижения частоты при действии F601 или F185. Удержание частоты может вызвать перегрузку. Код описан на стр. 77, в сводной таблице отсутствует. Проверьте доступность и режим изменения.</PARAM>
+   <PARAM code="F391" name="Гистерезис останова на LL" range="0,0…FH Гц" default="0,2 Гц" access="run" page="122">Ширина зоны возврата около нижнего предела LL при ненулевой выдержке F256. Предотвращает частые переходы между остановом и работой.</PARAM>
+   <PARAM code="F392" name="Пробуждение по ошибке регулятора" range="0,0…FH Гц" default="0,0 Гц" access="run" page="122">Порог рассогласования в частотном масштабе для возобновления работы после останова по F256. Учитывайте выбранный знак F380.</PARAM>
+   <PARAM code="F393" name="Пробуждение по обратной связи" range="0,0…FH Гц" default="0,0 Гц" access="run" page="122">Порог, связанный с сигналом обратной связи. Действует при активной выдержке F256. Сопоставьте с масштабом датчика и F392.</PARAM>
+  </GROUP>
+  <GROUP id="F4" name="Модель двигателя и измерительные цепи" description="До идентификации проверьте паспортные данные двигателя. Применимость коэффициентов к выбранному Pt приведена на стр. 72. Настройки фильтров питающей сети отделены от калибровки VIA и VIB.">
+   <PARAM code="F400" name="Автоматическая идентификация двигателя" range="0…5" default="0" access="stop" page="76" address="0400" map-page="8" check="true">0 — нет действия, 1 — инициализация, 2 и 3 — динамическая и полная динамическая настройка с последующим пуском, 4 и 5 — статическая и полная статическая без последующего пуска. После выполнения код возвращается к нулю. Здесь использована стр. 76, расшифровка на стр. 207 отличается.</PARAM>
+   <PARAM code="F401" name="Компенсация скольжения" range="0…150 %" default="50 %" access="run" page="79" address="0401" map-page="8">Компенсирует снижение скорости асинхронного двигателя при росте нагрузки. Ноль исключает коррекцию. Проверяйте номинальные обороты F417.</PARAM>
+   <PARAM code="F402" name="Автоматический подъём момента" range="0,0…30,0 %" default="По модели" access="run" page="79" address="0402" map-page="8" options="model-F402">Корректирует напряжение на малых оборотах в соответствующем режиме Pt. Значение может измениться после F400. Шаг по сети — 0,1 %.</PARAM>
+   <PARAM code="F405" name="Номинальная мощность двигателя" range="0,01…75 кВт" default="По модели" access="stop" page="82" check="true">Паспортная мощность в кВт. В сводной строке заголовок ошибочно указывает частоту. Назначение подтверждено на стр. 82.</PARAM>
+   <PARAM code="F415" name="Номинальный ток двигателя" range="0,1…200,0 А" default="По модели" access="stop" page="74" address="0415" map-page="8" options="model-F415">Паспортный ток в амперах для внутренней модели двигателя. Тепловой порог тHr задаётся отдельно и зависит от тока ПЧ. Шаг по сети — 0,1 А.</PARAM>
+   <PARAM code="F416" name="Ток холостого хода" range="10,0…100,0 %" default="По модели" access="stop" page="74" address="0416" map-page="8" options="model-F416">Доля номинального тока двигателя, необходимая без механической нагрузки. Влияет на модель намагничивания.</PARAM>
+   <PARAM code="F417" name="Номинальная скорость двигателя" range="100…15000 об/мин" default="По модели" access="stop" page="74" address="0417" map-page="8" options="model-F417">Скорость в об/мин с паспортной таблички, включая скольжение асинхронного двигателя. Используется в расчёте скорости и при идентификации.</PARAM>
+   <PARAM code="F418" name="Усиление контура частоты" range="1…150" default="40" access="stop" page="80" address="0418" map-page="8">Определяет скорость реакции на отклонение частоты. Контролируйте колебания вместе с параметром устойчивости F419.</PARAM>
+   <PARAM code="F419" name="Устойчивость контура частоты" range="1…100" default="20" access="stop" page="80" address="0419" map-page="8">Корректирует переходный процесс при изменении нагрузки. Рассматривается совместно с F418.</PARAM>
+   <PARAM code="F420" name="Коэффициент подъёма момента" range="0…200 %" default="90 %" access="run" page="85" check="true">Влияет на толчок момента при пуске, останове и малой скорости. На стр. 85 указано 90 %, в сводной таблице значение зависит от модели.</PARAM>
+   <PARAM code="F458" name="Усиление контура тока" range="0…100 Гц" default="0 Гц" access="stop" page="83">Частотный параметр регулятора тока. Применимость зависит от режима Pt. Для Scroll возможна отдельная заводская установка.</PARAM>
+   <PARAM code="F470" name="Смещение нуля VIA" range="0…255" default="128" access="run" page="117" address="0470" map-page="8">Коррекция начального показания входа. За наклон шкалы отвечает F471, рабочую характеристику задания формируют F201–F204.</PARAM>
+   <PARAM code="F471" name="Усиление VIA" range="0…255" default="148" access="run" page="117" address="0471" map-page="8">Корректирует размах измерения входа VIA. Сопоставьте нижнюю точку с F470, верхнюю — с фактическим сигналом датчика.</PARAM>
+   <PARAM code="F472" name="Смещение нуля VIB" range="0…255" default="128" access="run" page="117" address="0472" map-page="8">Корректирует начальную точку измерения напряжения. Согласуйте с F473 и характеристикой F210–F213.</PARAM>
+   <PARAM code="F473" name="Усиление VIB" range="0…255" default="148" access="run" page="117" address="0473" map-page="8">Задаёт масштаб входа VIB после коррекции нуля F472. Контроль исходного сигнала доступен в FE36.</PARAM>
+   <PARAM code="F480" name="Коэффициент тока без нагрузки" range="100…130 %" default="100 %" access="stop" page="77" address="0480" map-page="8" check="true">Поправка модели тока намагничивания. Базовое значение тока холостого хода задаётся F416. На стр. 198 для сброса 50 Гц указано 0, что выходит за диапазон на стр. 77.</PARAM>
+   <PARAM code="F481" name="Фильтр компенсации сетевых помех" range="0…9999 мкс" default="0 мкс" access="stop" page="144" address="0481" map-page="8" check="true">Время компенсации кратких искажений напряжения сети. Оценивается вместе с F482 и F483 при анализе ложных сигналов потери фазы. После сброса 50 Гц на стр. 198 указано 100 мкс.</PARAM>
+   <PARAM code="F482" name="Время подавления сетевых помех" range="0…9999 мкс" default="442 мкс" access="stop" page="144" address="0482" map-page="8">Определяет длительность фильтрации помех питающей сети. Усиление фильтра задаёт F483.</PARAM>
+   <PARAM code="F483" name="Коэффициент подавления сетевых помех" range="0,0…300,0 %" default="100,0 %" access="stop" page="144" address="0483" map-page="8">Влияет на интенсивность фильтрации, заданной F482. Применяется при диагностике ложных срабатываний по напряжению сети. Шаг по сети — 0,1 %.</PARAM>
+   <PARAM code="F484" name="Усиление коррекции питания" range="0,0…2,0 с" default="0,0 с" access="stop" page="144">Коэффициент дополнительной коррекции, связанной с сетевым напряжением. Учитывайте влияние фильтров F481–F483.</PARAM>
+   <PARAM code="F485" name="Компенсация резкого скачка нагрузки" range="10…250" default="100" access="stop" page="77" address="0485" map-page="8">Корректирует реакцию токоограничения при резкой смене нагрузки. Пределы тока задают F601 и F185.</PARAM>
+   <PARAM code="F492" name="Компенсация просадки напряжения" range="50…150" default="100" access="stop" page="77" address="0492" map-page="8">Влияет на реакцию привода при снижении напряжения сети в режиме ограничения тока.</PARAM>
+   <PARAM code="F494" name="Заводская коррекция двигателя" range="Не изменять" default="По модели" access="check" page="77" address="0494" map-page="8" check="true" options="model-F494">Служебное значение. В руководстве прямо указано не изменять его.</PARAM>
+   <PARAM code="F495" name="Коэффициент максимального напряжения" range="90…120 %" default="104 %" access="stop" page="77" address="0495" map-page="8">Ограничивает выходное напряжение. Увеличение может повысить доступный момент и ток. Проверьте паспортный номинал uLu.</PARAM>
+   <PARAM code="F496" name="Частота переключения формы ШИМ" range="0,1…14,0 кГц" default="14,0 кГц" access="stop" page="77" address="0496" map-page="8">Порог изменения формы выходной модуляции. Несущую частоту задаёт отдельный параметр F300. Шаг по сети — 0,1 кГц.</PARAM>
+  </GROUP>
+  <GROUP id="F5" name="Профили движения и воздушная заслонка" description="Второй профиль имеет собственные времена и закон изменения скорости. Для вентиляции предусмотрены отдельные сигналы команды и подтверждения положения заслонки.">
+   <PARAM code="F500" name="Время разгона 2" range="0,0…3200 с" default="20,0 с" access="run" page="93" address="0500" map-page="9">Время от нуля до FH при втором профиле. Действует при соответствующем выборе F504, функции входа 5 или команде связи.</PARAM>
+   <PARAM code="F501" name="Время торможения 2" range="0,0…3200 с" default="20,0 с" access="run" page="93" address="0501" map-page="9">Время от FH до нуля для второго профиля. Форму замедления выбирает F503.</PARAM>
+   <PARAM code="F502" name="Форма разгона и торможения 1" range="0…2" default="0" access="run" page="94" address="0502" map-page="9">0 — линейная, 1 — S-кривая 1, 2 — S-кривая 2. Для первого профиля времена задают ACC и dEC.</PARAM>
+   <PARAM code="F503" name="Форма разгона и торможения 2" range="0…2" default="0" access="run" page="94" address="0503" map-page="9">0 — линейная, 1 и 2 — варианты S-кривых. Длительность для этого профиля задают F500 и F501.</PARAM>
+   <PARAM code="F504" name="Выбор профиля движения" range="1, 2" default="1" access="run" page="95" address="0504" map-page="9">1 — первая пара времён и F502, 2 — вторая пара и F503. Проверьте дополнительные условия переключения F505 и дискретных входов.</PARAM>
+   <PARAM code="F505" name="Частота смены профиля" range="0,0…UL Гц" default="0,0 Гц" access="run" page="95" address="0505" map-page="9" check="true">Ненулевое значение задаёт переход между профилями по частоте. На стр. 95 для обоих профилей напечатано одно направление сравнения. Проверьте логику выбранной версии. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F506" name="Начальный участок S-кривой" range="0…50 %" default="10 %" access="run" page="94" address="0506" map-page="9">Доля начального сглаживания. Увеличение делает изменение ускорения в начале перехода более плавным.</PARAM>
+   <PARAM code="F507" name="Конечный участок S-кривой" range="0…50 %" default="10 %" access="run" page="94" address="0507" map-page="9">Доля завершающего сглаживания. Совместно с F506 определяет форму перехода к установившейся скорости.</PARAM>
+   <PARAM code="F580" name="Обратная связь воздушной заслонки" range="0…4" default="0" access="run" page="128" check="true">0 — без контроля. 1/2 — дискретный вход с функцией 73, активный уровень 0/1. 3/4 — бит FA49 по сети, активный уровень 0/1. Принята расшифровка стр. 128 и S1A53844, стр. 57. В сводной таблице уровни переставлены.</PARAM>
+   <PARAM code="F581" name="Ожидание открытия заслонки" range="0,05…300,00 с" default="60,00 с" access="run" page="128">Время от команды пуска до подтверждения открытия. При превышении возможна ошибка Fd1. Релейная команда — функция 68 или 69.</PARAM>
+   <PARAM code="F582" name="Ожидание закрытия заслонки" range="0,05…300,00 с" default="60,00 с" access="run" page="128">Время контроля возврата при останове. При отсутствии ожидаемого сигнала в пределах выдержки возможна ошибка Fd2.</PARAM>
+   <PARAM code="F583" name="Реакция на отказ открытия заслонки Fd1" range="0…2" default="1" access="run" page="128">0 — без аварийного отключения, 1 — выбег, 2 — останов по заданной кривой. Контроль зависит от F580–F582.</PARAM>
+  </GROUP>
+  <GROUP id="F6" name="Защита, аварийные режимы и выход FM" description="Проверяйте действие, порог, задержку и условия возврата совместно. Параметры принудительной работы относятся к проекту противопожарной автоматики. Для штатного управления служат CMOd и FMOd.">
+   <PARAM code="F601" name="Предел тока двигателя" range="10…110 %" default="110 %" access="stop" page="73" address="0601" map-page="9">Порог ограничения тока относительно номинала преобразователя. При срабатывании возможно снижение частоты. Второй предел — F185. Состояние ограничения проверяйте по FD42.</PARAM>
+   <PARAM code="F602" name="Память аварии после снятия питания" range="0, 1" default="0" access="run" page="138" address="0602" map-page="9">0 — при следующем включении устранённая авария переходит в журнал, 1 — состояние аварии сохраняется до сброса. История доступна по FE10–FE13.</PARAM>
+   <PARAM code="F603" name="Останов при внешней аварии" range="0…2" default="0" access="stop" page="126" address="0603" map-page="9">0 — выбег, 1 — управляемое замедление, 2 — торможение постоянным током. Относится к входу внешней неисправности.</PARAM>
+   <PARAM code="F604" name="Торможение при внешней аварии" range="0,0…20,0 с" default="1,0 с" access="run" page="126" address="0604" map-page="9">Длительность подачи постоянного тока, если F603 = 2. Для обычного останова действует F252. Шаг по сети — 0,1 с.</PARAM>
+   <PARAM code="F605" name="Обнаружение обрыва выходной фазы" range="0…5" default="3" access="stop" page="140" address="0605" map-page="9">0 — без контроля, 1 — при первом пуске, 2 — при каждом пуске, 3 — в работе, 4 — при пуске и в работе, 5 — режим подхвата. При Pt = 6 действуют специальные ограничения.</PARAM>
+   <PARAM code="F607" name="Время тепловой перегрузки" range="10…2400 с" default="300 с" access="run" page="74" address="0607" map-page="9">Время, принятое для перегрузки двигателя на уровне 150 %. Согласуйте с тепловой моделью OLM и током tHr.</PARAM>
+   <PARAM code="F608" name="Контроль входных фаз" range="0, 1" default="1" access="stop" page="138" address="0608" map-page="9">0 — потеря фазы не контролируется, 1 — потеря входной фазы вызывает аварию. Для диагностики см. FC90.</PARAM>
+   <PARAM code="F609" name="Гистерезис недогрузки" range="1…20 %" default="10 %" access="run" page="141" address="0609" map-page="10">Зона возврата относительно F611. Снижает число повторных сигналов при колебаниях нагрузки около порога.</PARAM>
+   <PARAM code="F610" name="Реакция на недогрузку" range="0, 1" default="0" access="run" page="141" address="0610" map-page="10">0 — предупредительная сигнализация через функции реле 24/25, 1 — авария UC. Условия задают F611 и F612.</PARAM>
+   <PARAM code="F611" name="Порог недогрузки" range="0…100 %" default="0 %" access="run" page="141" address="0611" map-page="10">При длительном снижении тока ниже этой границы действует F610. Уровень определяется относительно номинала привода.</PARAM>
+   <PARAM code="F612" name="Выдержка недогрузки" range="0…255 с" default="0 с" access="run" page="141" address="0612" map-page="10">Время, в течение которого ток должен оставаться ниже F611 до формирования события. Увеличение задерживает реакцию.</PARAM>
+   <PARAM code="F613" name="Контроль короткого замыкания на выходе" range="0…3" default="0" access="stop" page="142" address="0613" map-page="10">Коды 0 и 1 — стандартный импульс, 2 и 3 — укороченный. 0 и 2 проверяют при каждом пуске, 1 и 3 однократно после включения.</PARAM>
+   <PARAM code="F615" name="Реакция на превышение момента" range="0, 1" default="0" access="run" page="143" address="0615" map-page="10">0 — предупреждение, 1 — авария Ot. Порог задаёт F616, время — F618, гистерезис — F619.</PARAM>
+   <PARAM code="F616" name="Порог момента" range="0…250 %" default="130 %" access="run" page="143" address="0616" map-page="10">Уровень момента в процентах, выше которого начинается отсчёт выдержки F618. Контролируемое значение доступно через FE18.</PARAM>
+   <PARAM code="F618" name="Задержка защиты по моменту" range="0,0…10,0 с" default="0,5 с" access="run" page="143" address="0618" map-page="10">При превышении порога F616 отсчёт продолжается до срабатывания F615. Краткие пики отфильтровываются. Шаг по сети — 0,1 с.</PARAM>
+   <PARAM code="F619" name="Гистерезис момента" range="0…100 %" default="10 %" access="run" page="143" address="0619" map-page="10">Разница между уровнями срабатывания и возврата при контроле момента. Согласуйте с уставкой F616.</PARAM>
+   <PARAM code="F621" name="Сигнал достигнутой наработки" range="0,0…999,9 (×10 ч)" default="610,0 (6100 ч)" access="run" page="130" address="0621" map-page="10">Отображённая единица соответствует 10 ч, десятая доля — одному часу. Например, 610,0 означает 6100 ч. Для сигнализации предусмотрены релейные функции 42/43.</PARAM>
+   <PARAM code="F626" name="Уровень перенапряжения DC" range="100…150 %" default="140 %" access="stop" page="139" address="0626" map-page="10" options="model-F626">Процент от номинального напряжения звена постоянного тока. Влияет на реакцию, выбранную в F305.</PARAM>
+   <PARAM code="F627" name="Контроль пониженного напряжения" range="0…2" default="0" access="stop" page="138" address="0627" map-page="10">0 — предупреждение при 60 %, 1 — авария при 60 %, 2 — предупреждение при 50 % номинального напряжения. Предупреждение тоже может сопровождаться остановом.</PARAM>
+   <PARAM code="F632" name="Сохранение тепловой модели" range="0, 1" default="0" access="run" page="137" address="0632" map-page="10">0 — тепловая память двигателя очищается при отключении питания, 1 — сохраняется. Влияет на расчёт оставшегося времени до перегрузки.</PARAM>
+   <PARAM code="F633" name="Порог потери сигнала VIA" range="0 или 1…100 %" default="0" access="run" page="141" address="0633" map-page="10">0 — без контроля. Ненулевая граница задаётся в процентах шкалы. Падение ниже неё на 300 мс и дольше вызывает E-18. Отдельная реакция на потерю 4…20 мА задаётся F644.</PARAM>
+   <PARAM code="F634" name="Температурный диапазон для обслуживания" range="1…6" default="3" access="run" page="144" address="0634" map-page="10">Коды 1…6 соответствуют диапазонам −10…10, 11…20, 21…30, 31…40, 41…50, 51…60 °C. Используется в оценке срока службы, не определяет допустимую температуру установки.</PARAM>
+   <PARAM code="F644" name="Реакция на потерю сигнала 4…20 мА" range="0…4" default="0" access="run" page="142">0 — специальная реакция отключена, 1 — выбег и предупреждение, 2 — резервная скорость F649, 3 — удержание последней скорости, 4 — торможение по заданной кривой.</PARAM>
+   <PARAM code="F645" name="Термодатчик PTC на VIB" range="0…2" default="0" access="run" page="122" address="0645" map-page="10">0 — контроль отключён, 1 — авария, 2 — предупреждение. Использует VIB в режиме PTC. Проверьте согласованность с источником задания и обратной связью ПИД.</PARAM>
+   <PARAM code="F646" name="Порог сопротивления PTC" range="100…9999 Ом" default="3000 Ом" access="run" page="122" address="0646" map-page="10">Сопротивление цепи датчиков, при котором действует F645. В стандартной конфигурации 3000 Ом.</PARAM>
+   <PARAM code="F649" name="Резервная частота при обрыве 4…20 мА" range="0…FH Гц" default="0 Гц" access="run" page="142">Используется при F644 = 2, если команда работы остаётся активной. Предел определяется FH.</PARAM>
+   <PARAM code="F650" name="Направление принудительной работы" range="0…2" default="0" access="run" page="89" address="0650" map-page="10">0 — отключено, 1 — прямое, 2 — обратное. Связано с F294 и F659. Принудительный режим может иметь приоритет над штатными командами.</PARAM>
+   <PARAM code="F659" name="Условие включения противопожарного режима" range="0…2" default="0" access="run" page="89">0 — переход 0→1, 1 — активная единица, 2 — активный ноль. Возможен запуск при потере сигнала. Условие должно соответствовать проектной логике.</PARAM>
+   <PARAM code="F691" name="Наклон характеристики FM" range="0, 1" default="1" access="run" page="119" address="0691" map-page="11">0 — убывающий, 1 — возрастающий сигнал. Для задания начальной точки применяется F692.</PARAM>
+   <PARAM code="F692" name="Начальный уровень выхода FM" range="0…100 %" default="0 %" access="run" page="119" address="0692" map-page="11">Смещение в процентах полного сигнала. Сопоставьте с наклоном F691 и шкалой устройства, получающего сигнал.</PARAM>
+   <PARAM code="F694" name="Частота для нулевого сигнала FM" range="0…FH Гц" default="0 Гц" access="run" page="119">Частота, которой соответствует 0 В. Вместе с F695 задаёт преобразование частоты в выходное напряжение.</PARAM>
+   <PARAM code="F695" name="Частота для максимального сигнала FM" range="0…FH Гц" default="0 Гц" access="run" page="119">Частота, которой соответствует 10 В. Вторая точка шкалы выходного напряжения, первая задаётся в F694.</PARAM>
+  </GROUP>
+  <GROUP id="F7" name="Панель, блокировки и индикация" description="Изменение масштаба индикации влияет на показания панели. Для обмена используйте размерность из карты Modbus. Проверьте доступность кнопок для рабочего режима.">
+   <PARAM code="F700" name="Блокировка изменения параметров" range="0, 1" default="0" access="run" page="68" address="0700" map-page="11">0 — редактирование разрешено, 1 — параметры защищены от изменения. Дополнительное разрешение может быть связано с функцией входа 15.</PARAM>
+   <PARAM code="F701" name="Индикация тока и напряжения" range="0, 1" default="1" access="run" page="130" address="0701" map-page="11">0 — в процентах, 1 — в амперах или вольтах. При сверке с сетевыми значениями учитывайте относительный масштаб отдельных регистров.</PARAM>
+   <PARAM code="F702" name="Коэффициент пользовательской шкалы" range="0 или 0,01…200,0" default="0" access="run" page="131" address="0702" map-page="11">Ноль оставляет герцы. При ненулевом значении показание преобразуется с коэффициентом F702. Согласуйте единицы, наклон F705 и смещение F706. Шаг по сети — 0,01.</PARAM>
+   <PARAM code="F703" name="Область применения пользовательской шкалы" range="0, 1" default="0" access="run" page="131">0 — все показания частоты, 1 — только значения, связанные с ПИД. Коэффициент задаётся F702.</PARAM>
+   <PARAM code="F705" name="Направление пользовательской шкалы" range="0, 1" default="1" access="run" page="131" address="0705" map-page="11">0 — убывающая зависимость, 1 — возрастающая. Для смещённого начала шкалы предусмотрен F706.</PARAM>
+   <PARAM code="F706" name="Смещение пользовательской шкалы" range="0,00…FH Гц" default="0,00 Гц" access="run" page="131" address="0706" map-page="11">Сдвигает начальную точку преобразования частоты для индикации в технологических единицах. Проверьте совместно с F702 и F705. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F707" name="Шаг изменения местного задания" range="0 или 0,01…FH Гц" default="0,00 Гц" access="run" page="87" address="0707" map-page="11" check="true">0 — стандартный шаг 0,1 Гц. Ненулевое значение задаёт шаг клавиш вверх и вниз в герцах при F702 = 0. Сводное обозначение 0/1 указывает состояние функции. Шаг по сети — 0,01 Гц.</PARAM>
+   <PARAM code="F708" name="Дискретность показаний задания" range="0…255" default="0" access="run" page="130" address="0708" map-page="11">0 — стандартный шаг 0,1 Гц. Для ненулевого F707 расчёт показания — внутреннее задание после ПИД × F708 / F707. При F707 = F708 = 1 шаг составляет 1 Гц.</PARAM>
+   <PARAM code="F710" name="Основное показание дисплея" range="0…10" default="0" access="run" page="130" options="view" address="0710" map-page="11">Выбор величины, отображаемой после включения. При чтении тока и частоты учитывайте F701 и F702.</PARAM>
+   <PARAM code="F721" name="Останов с местной панели" range="0, 1" default="0" access="run" page="88" address="0721" map-page="11">0 — по заданной кривой, 1 — выбег. Учитывается при локальном останове кнопкой STOP, если разрешены клавиши F733.</PARAM>
+   <PARAM code="F730" name="Изменение задания кнопками" range="0, 1" default="0" access="run" page="90" address="0730" map-page="11">0 — клавиши вверх и вниз меняют местное задание, 1 — изменение заблокировано. Величина одного шага задаётся F707.</PARAM>
+   <PARAM code="F732" name="Клавиша LOC/REM" range="0…2" default="0" access="stop" page="90" address="0732" map-page="11">0 — переключение разрешено с сохранением режима, 1 — запрещено, 2 — разрешено без запоминания при снятии питания. Перенос задания определяет F295.</PARAM>
+   <PARAM code="F733" name="Клавиши RUN и STOP" range="0, 1" default="0" access="run" page="90" address="0733" map-page="11">0 — разрешены, 1 — заблокированы. Проверьте действующий канал команд и приоритет останова F734.</PARAM>
+   <PARAM code="F734" name="Приоритет кнопки STOP" range="0, 1" default="0" access="run" page="90" address="0734" map-page="11">0 — останов с панели разрешён, 1 — запрещён. Учитывайте доступные на объекте независимые средства останова.</PARAM>
+   <PARAM code="F735" name="Сброс аварии кнопкой STOP" range="0, 1" default="1" access="run" page="90" address="0735" map-page="12" check="true">По стр. 90 код 0 разрешает сброс с панели, 1 запрещает. В сводной таблице на стр. 210 порядок обратный. Проверьте отображение функции на конкретном приводе.</PARAM>
+   <PARAM code="F738" name="Отображение быстрого меню AUF" range="0, 1" default="0" access="run" page="68" address="0738" map-page="12">0 — показывать меню, 1 — скрывать. Влияет на навигацию по панели.</PARAM>
+   <PARAM code="F748" name="Сохранение счётчика энергии" range="0, 1" default="1" access="run" page="130" address="0748" map-page="12" check="true">0 — очищать при снятии питания, 1 — сохранять накопленное значение. В описании и таблице сброса указано 1, сводная таблица допускает зависимость от модели.</PARAM>
+   <PARAM code="F749" name="Разрешение индикации энергии" range="0…3" default="По модели" access="run" page="131" address="0749" map-page="12" options="model-F749">Коды 0, 1, 2, 3 задают шаг показания 1, 0,1, 0,01 и 0,001 кВт·ч соответственно. Масштаб индикации определяется исполнением.</PARAM>
+  </GROUP>
+  <GROUP id="F8" name="Последовательная связь и сетевые карты" description="Сначала определите активный порт по F807. Для Modbus настраиваются F802 и F803. Настройки F890–F896 применяются в зависимости от сетевого протокола по таблице на стр. 152.">
+   <PARAM code="F800" name="Скорость Modbus на RJ45" range="0, 1" default="1" access="run" page="148" options="baud" address="0800" map-page="12">Согласуйте скорость с ведущим. Код 1 соответствует 19 200 бит/с. Вступает в силу после нового включения. Для клеммника применяется F820.</PARAM>
+   <PARAM code="F801" name="Чётность Modbus на RJ45" range="0…2" default="1" access="run" page="148" options="parity" address="0801" map-page="12">Настройка относится к порту RJ45. Заводской код 1 — чётная проверка. Вступает в силу после нового включения.</PARAM>
+   <PARAM code="F802" name="Адрес узла Modbus" range="0…247" default="1" access="run" page="148" address="0802" map-page="12">Адрес общий для RJ45 и клеммника. Для индивидуального опроса используйте уникальный номер 1…247. Адрес 0 в кадре зарезервирован для широковещательного запроса без ответа.</PARAM>
+   <PARAM code="F803" name="Тайм-аут Modbus" range="0 или 1…100 с" default="3 с" access="run" page="149" address="0803" map-page="12">0 — потеря связи не контролируется. 1…100 — допустимая пауза в секундах. Сопоставьте с максимальным интервалом опроса и реакцией F851.</PARAM>
+   <PARAM code="F807" name="Порт сетевых команд" range="0, 1" default="1" access="stop" page="149" address="0807">0 — RJ45, 1 — клеммник Open Style. Мониторинг возможен по обоим портам. На выбранном порту принимаются команды и задание. На клеммнике протокол определяет F829.</PARAM>
+   <PARAM code="F820" name="Скорость Modbus на клеммнике" range="0, 1" default="1" access="run" page="149" options="baud" address="0820">Скорость порта Open Style. Код 1 — 19 200 бит/с. Новая скорость действует после включения. Для RJ45 применяется F800.</PARAM>
+   <PARAM code="F821" name="Чётность Modbus на клеммнике" range="0…2" default="1 с" access="run" page="149" options="parity" address="0821">Применяется на Open Style после нового включения. Согласуйте с ведущим. Для RJ45 применяется F801.</PARAM>
+   <PARAM code="F829" name="Протокол сетевого порта" range="1…5" default="1" access="run" page="149" address="0829" map-page="12">1 — Modbus RTU, 2 — Metasys N2, 3 — Apogee P1, 4 — BACnet, 5 — LonWorks. Доступность зависит от платы. Требуется F807 = 1. Выбор применяется после нового включения.</PARAM>
+   <PARAM code="F851" name="Реакция при потере связи" range="0…4" default="4" access="run" page="149" address="0851" map-page="13" check="true">0 — возврат канала для LonWorks, 1 — сохранение последней команды, 2 — замедление, 3 — выбег, 4 — авария Err5 или Err8. Для Modbus на стр. 149 указано исключение — только код 1 сохраняет работу, остальные вызывают аварию. Проверьте F803.</PARAM>
+   <PARAM code="F856" name="Число полюсов для задания оборотов" range="1…8" default="2" access="run" page="150" address="0856" map-page="13">Код равен числу пар полюсов. Значения 1…8 соответствуют 2…16 полюсам. Для четырёхполюсного двигателя код 2. Используется при переводе задания FA13 в частоту.</PARAM>
+   <PARAM code="F870" name="Состав блока записи, слово 1" range="0…6" default="0" access="run" page="150" options="blockw" address="0870" map-page="13">Определяет назначение слова 1 в запросе 10H с адреса 1870H. Код 0 исключает назначение. Новый состав действует после включения.</PARAM>
+   <PARAM code="F871" name="Состав блока записи, слово 2" range="0…6" default="0" access="run" page="150" options="blockw" address="0871" map-page="13">Определяет назначение слова 2 в запросе 10H с адреса 1870H. Код 0 исключает назначение. Новый состав действует после включения.</PARAM>
+   <PARAM code="F875" name="Состав блока чтения, слово 1" range="0…11" default="0" access="run" page="150" options="blockr" address="0875" map-page="13">Определяет, какое значение попадёт в позицию 1 ответа 03H с начальным адресом 1875H. Состав применяется после включения.</PARAM>
+   <PARAM code="F876" name="Состав блока чтения, слово 2" range="0…11" default="0" access="run" page="150" options="blockr" address="0876" map-page="13" check="true">Определяет, какое значение попадёт в позицию 2 ответа 03H с начальным адресом 1875H. Состав применяется после включения. Для кода 1 принята расшифровка S1A53844, стр. 27. В сводной таблице на стр. 212 указано командное слово.</PARAM>
+   <PARAM code="F877" name="Состав блока чтения, слово 3" range="0…11" default="0" access="run" page="151" options="blockr" address="0877" map-page="13">Определяет, какое значение попадёт в позицию 3 ответа 03H с начальным адресом 1875H. Состав применяется после включения.</PARAM>
+   <PARAM code="F878" name="Состав блока чтения, слово 4" range="0…11" default="0" access="run" page="151" options="blockr" address="0878" map-page="13">Определяет, какое значение попадёт в позицию 4 ответа 03H с начальным адресом 1875H. Состав применяется после включения.</PARAM>
+   <PARAM code="F879" name="Состав блока чтения, слово 5" range="0…11" default="0" access="run" page="151" options="blockr" address="0879" map-page="13">Определяет, какое значение попадёт в позицию 5 ответа 03H с начальным адресом 1875H. Состав применяется после включения.</PARAM>
+   <PARAM code="F880" name="Пользовательский идентификатор" range="0…65535" default="0" access="run" page="151" address="0880" map-page="13">Произвольное число для опознавания привода в системе. Не изменяет адрес узла Modbus F802.</PARAM>
+   <PARAM code="F890" name="Адрес альтернативной сети" range="P1 1…99, N2 1…255, BACnet 0…127" default="99 / 1 / 0" access="run" page="152" address="0890" map-page="13">Адрес для Apogee P1, Metasys N2 или BACnet. Указанные диапазоны и начальные значения перечислены в этом порядке. Modbus использует F802.</PARAM>
+   <PARAM code="F891" name="Код скорости альтернативной сети" range="P1 0…6, BACnet 1…5" default="0 / 5" access="run" page="152" address="0891" map-page="13" check="true">Выбор для Apogee P1 и BACnet. В строке N2 присутствует диапазон, но матрица применимости на той же странице не отмечает N2. Сверьте с руководством сетевой карты.</PARAM>
+   <PARAM code="F892" name="Ожидание ответа в альтернативной сети" range="20…600" default="100" access="run" page="152" address="0892" map-page="13">Параметр P1, N2 и BACnet. Для Modbus время ожидания задаёт F803. Единицу и допустимый период опроса уточните по протоколу установленной платы.</PARAM>
+   <PARAM code="F893" name="Старшая часть номера экземпляра BACnet" range="0…4194" default="0" access="run" page="152" address="0893" map-page="13">Тысячи в идентификаторе устройства. Полное число получается по формуле F893 × 1000 + F894. Учитывайте допустимый предел идентификатора BACnet.</PARAM>
+   <PARAM code="F894" name="Младшая часть номера экземпляра BACnet" range="0…999" default="0" access="run" page="152" address="0894" map-page="13">Последние три десятичные цифры идентификатора. Например, для номера 12034 старшая часть 12, младшая 34.</PARAM>
+   <PARAM code="F895" name="Максимальный адрес ведущего BACnet" range="0…127" default="127" access="run" page="152" address="0895" map-page="13">Верхняя граница поиска ведущих устройств в сегменте MS/TP. Должна охватывать адреса всех используемых ведущих.</PARAM>
+   <PARAM code="F896" name="Лимит информационных кадров BACnet" range="1…100" default="1" access="run" page="152" address="0896" map-page="13">Максимум кадров за владение маркером. Больший лимит повышает возможную долю обмена узла и время ожидания других устройств.</PARAM>
+  </GROUP>
+  <GROUP id="F9" name="Синхронный двигатель с постоянными магнитами" description="Параметры режима Pt = 6. Учитывайте тип ротора IPM или SPM, паспортные данные и результаты идентификации. Условия для компрессорного профиля могут отличаться.">
+   <PARAM code="F912" name="Индуктивность по оси q" range="0,01…650 мГн" default="10 мГн" access="run" page="85" check="true">Параметр модели синхронного двигателя. Используется совместно с F913. Нижний предел взят со стр. 85, в сводной таблице округлён до нуля.</PARAM>
+   <PARAM code="F913" name="Индуктивность по оси d" range="0,01…650 мГн" default="10 мГн" access="run" page="85" check="true">Продольная индуктивность для расчёта модели ротора. Проверьте единицы данных двигателя. Нижний предел в подробном описании равен 0,01 мГн.</PARAM>
+   <PARAM code="F914" name="Определение полюсов ротора" range="0, 1" default="0" access="run" page="86">При F915 = 1 или 2 код 0 задаёт определение направления N–S по постоянному смещению, 1 — по переменному.</PARAM>
+   <PARAM code="F915" name="Алгоритм управления PM" range="0…4" default="3" access="stop" page="84">0 — базовый алгоритм, 1 и 2 — варианты для внутренних магнитов IPM, 3 и 4 — варианты для IPM или поверхностных магнитов SPM. Выбор зависит от пускового момента и нагрузки, см. диаграмму на стр. 84.</PARAM>
+   <PARAM code="F916" name="Ток стабилизации при пуске" range="0…100 %" default="25 %" access="stop" page="85">Уровень тока для выравнивания ротора на старте и малой скорости. Согласуйте с методом определения начального положения.</PARAM>
+   <PARAM code="F917" name="Управление максимальным моментом IPM" range="0, 1" default="1" access="run" page="86">0 — отключено, 1 — включено. Оптимизирует угол тока для получения момента с меньшими потерями. Поправка задаётся F918.</PARAM>
+   <PARAM code="F918" name="Поправка фазы тока" range="−45,0…45,0" default="0" access="run" page="86">Коррекция угла тока при управлении синхронным двигателем. Нулевое значение оставляет расчётную фазу без поправки.</PARAM>
+   <PARAM code="F920" name="Коррекция положения ротора" range="0…150 %" default="0 (авто)" access="stop" page="86">Ноль — автоматическое определение. Ненулевая величина задаёт относительную поправку к оценке положения.</PARAM>
+   <PARAM code="F921" name="Ток определения начального положения" range="10…150 %" default="100 %" access="stop" page="85" check="true">Уровень тока при поиске положения и оценке индуктивностей F912 и F913. В описании на стр. 85 указано 100 %, в сводной таблице напечатано 0 %, вне приведённых границ. Уточните по версии ПО.</PARAM>
+   <PARAM code="F936" name="Коэффициент явнополюсности" range="0…2,55" default="0" access="run" page="84">Характеризует различие магнитных свойств по осям ротора. В схеме выбора режима F915 граница между низкой и высокой явнополюсностью — 0,2.</PARAM>
+  </GROUP>
+ </PARAMETERS>
+ <PIN>PLC</PIN>
+ <PIN>P24</PIN>
+ <PIN>CC</PIN>
+ <PIN>F</PIN>
+ <PIN>R</PIN>
+ <PIN>RES</PIN>
+ <PIN>PP</PIN>
+ <PIN>VIA</PIN>
+ <PIN>VIB</PIN>
+ <PIN>FM</PIN>
+ <PIN>B</PIN>
+ <PIN>A</PIN>
+ <PIN>GND</PIN>
+ <PIN>SCR</PIN>
+ <PIN>RJ45</PIN>
+ <PIN>R/L1</PIN>
+ <PIN>S/L2</PIN>
+ <PIN>T/L3</PIN>
+ <PIN>U/T1</PIN>
+ <PIN>V/T2</PIN>
+ <PIN>W/T3</PIN>
+ <PIN>PE</PIN>
+ <PIN>FLA</PIN>
+ <PIN>FLB</PIN>
+ <PIN>FLC</PIN>
+ <PIN>RYA</PIN>
+ <PIN>RYC</PIN>
+ <svg tip="SA" viewBox="-7 -7 14 14" xmlns="http://www.w3.org/2000/svg">
+  <Bl Name="PriborSA">
+   <Pr bid="1" visibility="visible" />
+   <Pr bid="2">SY</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg tip="SP" viewBox="-1 -7 86 115" xmlns="http://www.w3.org/2000/svg">
+  <text x="42" y="-2" font-size="5.11" class="text" text-anchor="middle">{POS}</text>
+  <rect x="0" y="0" width="84" height="107" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="42" y="5.5" font-size="4.6" class="text" text-anchor="middle">{art}</text>
+  <text x="42" y="10.5" font-size="3.65" class="text" text-anchor="middle">3ф {voltage}  ·  {power} кВт  ·  {current} А  ·  {ip}</text>
+  <path d="M0 13H84 M0 100H84" fill="none" stroke="#000000" stroke-width="0.2" />
+  <text x="42" y="105" font-size="3.65" class="text" text-anchor="middle">Schneider Electric  ·  Altivar 212</text>
+  <rect x="0" y="15" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="18.75" font-size="3.65" class="text" text-anchor="middle">PLC</text>
+  <text x="15" y="18.65" font-size="3.35" class="text" text-anchor="start">Внеш. 24 В</text>
+  <circle cx="0" cy="17.5" r="0" PIN="PLC" />
+  <rect x="0" y="20" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="23.75" font-size="3.65" class="text" text-anchor="middle">P24</text>
+  <text x="15" y="23.65" font-size="3.35" class="text" text-anchor="start">Выход 24 В</text>
+  <circle cx="0" cy="22.5" r="0" PIN="P24" />
+  <rect x="0" y="25" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="28.75" font-size="3.65" class="text" text-anchor="middle">CC</text>
+  <text x="15" y="28.65" font-size="3.35" class="text" text-anchor="start">Общий 0 В</text>
+  <circle cx="0" cy="27.5" r="0" PIN="CC" />
+  <rect x="0" y="32" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="35.75" font-size="3.65" class="text" text-anchor="middle">F</text>
+  <text x="15" y="35.65" font-size="3.35" class="text" text-anchor="start">Вход F</text>
+  <circle cx="0" cy="34.5" r="0" PIN="F" />
+  <rect x="0" y="37" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="40.75" font-size="3.65" class="text" text-anchor="middle">R</text>
+  <text x="15" y="40.65" font-size="3.35" class="text" text-anchor="start">Вход R</text>
+  <circle cx="0" cy="39.5" r="0" PIN="R" />
+  <rect x="0" y="42" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="45.75" font-size="3.65" class="text" text-anchor="middle">RES</text>
+  <text x="15" y="45.65" font-size="3.35" class="text" text-anchor="start">Вход RES</text>
+  <circle cx="0" cy="44.5" r="0" PIN="RES" />
+  <rect x="0" y="49" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="52.75" font-size="3.65" class="text" text-anchor="middle">PP</text>
+  <text x="15" y="52.65" font-size="3.35" class="text" text-anchor="start">Опорное</text>
+  <circle cx="0" cy="51.5" r="0" PIN="PP" />
+  <rect x="0" y="54" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="57.75" font-size="3.65" class="text" text-anchor="middle">VIA</text>
+  <text x="15" y="57.65" font-size="3.35" class="text" text-anchor="start">U / I / DI</text>
+  <circle cx="0" cy="56.5" r="0" PIN="VIA" />
+  <rect x="0" y="59" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="62.75" font-size="3.65" class="text" text-anchor="middle">VIB</text>
+  <text x="15" y="62.65" font-size="3.35" class="text" text-anchor="start">U / PTC</text>
+  <circle cx="0" cy="61.5" r="0" PIN="VIB" />
+  <rect x="0" y="64" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="67.75" font-size="3.65" class="text" text-anchor="middle">FM</text>
+  <text x="15" y="67.65" font-size="3.35" class="text" text-anchor="start">Выход U / I</text>
+  <circle cx="0" cy="66.5" r="0" PIN="FM" />
+  <rect x="0" y="71" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="74.75" font-size="3.65" class="text" text-anchor="middle">B</text>
+  <text x="15" y="74.65" font-size="3.35" class="text" text-anchor="start">D1 (+)</text>
+  <circle cx="0" cy="73.5" r="0" PIN="B" />
+  <rect x="0" y="76" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="79.75" font-size="3.65" class="text" text-anchor="middle">A</text>
+  <text x="15" y="79.65" font-size="3.35" class="text" text-anchor="start">D0 (−)</text>
+  <circle cx="0" cy="78.5" r="0" PIN="A" />
+  <rect x="0" y="81" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="84.75" font-size="3.65" class="text" text-anchor="middle">GND</text>
+  <text x="15" y="84.65" font-size="3.35" class="text" text-anchor="start">Общий RS-485</text>
+  <circle cx="0" cy="83.5" r="0" PIN="GND" />
+  <rect x="0" y="86" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="89.75" font-size="3.65" class="text" text-anchor="middle">SCR</text>
+  <text x="15" y="89.65" font-size="3.35" class="text" text-anchor="start">Экран</text>
+  <circle cx="0" cy="88.5" r="0" PIN="SCR" />
+  <rect x="0" y="93" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="6.5" y="96.75" font-size="3.65" class="text" text-anchor="middle">RJ45</text>
+  <text x="15" y="96.65" font-size="3.35" class="text" text-anchor="start">Modbus / ЛПО</text>
+  <circle cx="0" cy="95.5" r="0" PIN="RJ45" />
+  <rect x="71" y="15" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="18.75" font-size="3.65" class="text" text-anchor="middle">R/L1</text>
+  <text x="69" y="18.65" font-size="3.35" class="text" text-anchor="end">Сеть</text>
+  <circle cx="84" cy="17.5" r="0" PIN="R/L1" />
+  <rect x="71" y="20" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="23.75" font-size="3.65" class="text" text-anchor="middle">S/L2</text>
+  <text x="69" y="23.65" font-size="3.35" class="text" text-anchor="end">Сеть</text>
+  <circle cx="84" cy="22.5" r="0" PIN="S/L2" />
+  <rect x="71" y="25" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="28.75" font-size="3.65" class="text" text-anchor="middle">T/L3</text>
+  <text x="69" y="28.65" font-size="3.35" class="text" text-anchor="end">Сеть</text>
+  <circle cx="84" cy="27.5" r="0" PIN="T/L3" />
+  <rect x="71" y="32" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="35.75" font-size="3.65" class="text" text-anchor="middle">U/T1</text>
+  <text x="69" y="35.65" font-size="3.35" class="text" text-anchor="end">Двигатель</text>
+  <circle cx="84" cy="34.5" r="0" PIN="U/T1" />
+  <rect x="71" y="37" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="40.75" font-size="3.65" class="text" text-anchor="middle">V/T2</text>
+  <text x="69" y="40.65" font-size="3.35" class="text" text-anchor="end">Двигатель</text>
+  <circle cx="84" cy="39.5" r="0" PIN="V/T2" />
+  <rect x="71" y="42" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="45.75" font-size="3.65" class="text" text-anchor="middle">W/T3</text>
+  <text x="69" y="45.65" font-size="3.35" class="text" text-anchor="end">Двигатель</text>
+  <circle cx="84" cy="44.5" r="0" PIN="W/T3" />
+  <rect x="71" y="49" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="52.75" font-size="3.65" class="text" text-anchor="middle">PE</text>
+  <text x="69" y="52.65" font-size="3.35" class="text" text-anchor="end">Защита</text>
+  <circle cx="84" cy="51.5" r="0" PIN="PE" />
+  <rect x="71" y="59" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="62.75" font-size="3.65" class="text" text-anchor="middle">FLA</text>
+  <text x="69" y="62.65" font-size="3.35" class="text" text-anchor="end">Реле FL</text>
+  <circle cx="84" cy="61.5" r="0" PIN="FLA" />
+  <rect x="71" y="64" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="67.75" font-size="3.65" class="text" text-anchor="middle">FLB</text>
+  <text x="69" y="67.65" font-size="3.35" class="text" text-anchor="end">Реле FL</text>
+  <circle cx="84" cy="66.5" r="0" PIN="FLB" />
+  <rect x="71" y="69" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="72.75" font-size="3.65" class="text" text-anchor="middle">FLC</text>
+  <text x="69" y="72.65" font-size="3.35" class="text" text-anchor="end">Общий FL</text>
+  <circle cx="84" cy="71.5" r="0" PIN="FLC" />
+  <rect x="71" y="76" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="79.75" font-size="3.65" class="text" text-anchor="middle">RYA</text>
+  <text x="69" y="79.65" font-size="3.35" class="text" text-anchor="end">Реле RY</text>
+  <circle cx="84" cy="78.5" r="0" PIN="RYA" />
+  <rect x="71" y="81" width="13" height="5" fill="#FFFFFF" stroke="#000000" stroke-width="0.2" />
+  <text x="77.5" y="84.75" font-size="3.65" class="text" text-anchor="middle">RYC</text>
+  <text x="69" y="84.65" font-size="3.35" class="text" text-anchor="end">Общий RY</text>
+  <circle cx="84" cy="83.5" r="0" PIN="RYC" />
+ </svg>
+</El>

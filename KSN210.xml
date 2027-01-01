@@ -1,0 +1,51 @@
+<El Name="Коммутатор сетевой неуправляемый ОВЕН КСН210">
+ <TYPE>прибор</TYPE>
+ <MARK>КСН210</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>КСН210</ALIAS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*" />
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По исходной схеме" />
+  <opt value="standard" name="Обычная" />
+  <opt value="compact" name="Компактная" />
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -8 136 27">
+  <!-- Пять Ethernet-портов. -->
+  <Bl0 Name="Font" />
+  <Device pos="{POS}" mark="КСН210" pins="{pins}" layout="{device_layout}" source-box="-1 -8 136 27">
+   <Bl Name="Dev">
+    <Pr bid="1" width="133.9" height="12.9" />
+    <Pr bid="2" x="6.5" y="-2">{POS}</Pr>
+    <Pr bid="3" x="30.6" y="3.8">КСН210</Pr>
+   </Bl>
+   <Group block="Eth" side="L" title="Ethernet">
+    <Pin n="Ethernet5" label="Ethernet5" source-block="EthP" transform="translate(8.6 12.9) rotate(90)">
+     <Pr bid="3" visibility="hidden" />
+     <Pr bid="4" />
+     <text x="8.6" y="11.45" class="text" text-anchor="middle" font-size="3.65">Ethernet5</text>
+    </Pin>
+    <Pin n="Ethernet1" label="Ethernet1" source-block="EthP" transform="translate(35.7 12.9) rotate(90)">
+     <Pr bid="3" visibility="hidden" />
+     <Pr bid="4" />
+     <text x="35.7" y="11.45" class="text" text-anchor="middle" font-size="3.65">Ethernet1</text>
+    </Pin>
+    <Pin n="Ethernet2" label="Ethernet2" source-block="EthP" transform="translate(62.8 12.9) rotate(90)">
+     <Pr bid="3" visibility="hidden" />
+     <Pr bid="4" />
+     <text x="62.8" y="11.45" class="text" text-anchor="middle" font-size="3.65">Ethernet2</text>
+    </Pin>
+    <Pin n="Ethernet3" label="Ethernet3" source-block="EthP" transform="translate(89.9 12.9) rotate(90)">
+     <Pr bid="3" visibility="hidden" />
+     <Pr bid="4" />
+     <text x="89.9" y="11.45" class="text" text-anchor="middle" font-size="3.65">Ethernet3</text>
+    </Pin>
+    <Pin n="Ethernet4" label="Ethernet4" source-block="EthP" transform="translate(117 12.9) rotate(90)">
+     <Pr bid="3" visibility="hidden" />
+     <Pr bid="4" />
+     <text x="117" y="11.45" class="text" text-anchor="middle" font-size="3.65">Ethernet4</text>
+    </Pin>
+   </Group>
+  </Device>
+ </svg>
+</El>

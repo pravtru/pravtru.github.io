@@ -1,0 +1,182 @@
+<El Name="Прибор приёмно-контрольный охранно-пожарный «Гранит-5»">
+ <TYPE>прибор</TYPE>
+ <MARK>Гранит-5</MARK>
+ <UNIT>шт</UNIT>
+ <ALIAS>Гранит-5</ALIAS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*" />
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По исходной схеме" />
+  <opt value="standard" name="Обычная" />
+  <opt value="compact" name="Компактная" />
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-9 -8 43.5 165">
+  <!--ППКОП «Гранит-5». Клеммы Х2:1,2, Х3:1–22. Положение и назначения по исходному чертежу; масштаб клемм Trm 5 мм.-->
+  <Bl0 Name="Font" />
+  <Device pos="{POS}" mark="Гранит-5" pins="{pins}" layout="{device_layout}" source-box="-9 -8 43.5 165">
+   <Bl Name="Dev">
+    <Pr bid="1" width="25.5" height="155" />
+    <Pr bid="2" x="12.75" y="-2">ППКОП «Гранит-5»</Pr>
+   </Bl>
+   <Group block="P230" side="L" title="Х2">
+    <line x1="0" y1="4.5" x2="18.75" y2="4.5" stroke="#000000" stroke-width="0.2" />
+    <line x1="0" y1="9.5" x2="18.75" y2="9.5" stroke="#000000" stroke-width="0.2" />
+    <text class="text" x="9.375" y="8.25" font-size="3.65" text-anchor="middle">Х2</text>
+    <Pin n="X2:1" text="1" label="220В" source-block="Trm" transform="translate(0 12)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="3">220В</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="14.5" x2="18.75" y2="14.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X2:2" text="2" label="N" source-block="Trm" transform="translate(0 17)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="3">N</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="19.5" x2="18.75" y2="19.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <line x1="18.75" y1="4.5" x2="18.75" y2="19.5" stroke="#000000" stroke-width="0.2" />
+   </Group>
+   <Group block="DI" side="L" title="Х3">
+    <line x1="0" y1="24.5" x2="18.75" y2="24.5" stroke="#000000" stroke-width="0.2" />
+    <line x1="0" y1="29.5" x2="18.75" y2="29.5" stroke="#000000" stroke-width="0.2" />
+    <text class="text" x="9.375" y="28.25" font-size="3.65" text-anchor="middle">Х3</text>
+    <line x1="18.75" y1="24.5" x2="18.75" y2="149.5" stroke="#000000" stroke-width="0.2" />
+    <Pin n="X3:22" text="22" label="ЛАМП" source-block="Trm" transform="translate(0 32)">
+     <Pr bid="2">22</Pr>
+     <Pr bid="3">ЛАМП</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="34.5" x2="18.75" y2="34.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:21" text="21" label="+12В" source-block="Trm" transform="translate(0 37)">
+     <Pr bid="2">21</Pr>
+     <Pr bid="3">+12В</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="39.5" x2="18.75" y2="39.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:20" text="20" label="СИР" source-block="Trm" transform="translate(0 42)">
+     <Pr bid="2">20</Pr>
+     <Pr bid="3">СИР</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="44.5" x2="18.75" y2="44.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:19" text="19" label="ОПВ3" source-block="Trm" transform="translate(0 47)">
+     <Pr bid="2">19</Pr>
+     <Pr bid="3">ОПВ3</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="49.5" x2="18.75" y2="49.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:18" text="18" label="ОПВ2" source-block="Trm" transform="translate(0 52)">
+     <Pr bid="2">18</Pr>
+     <Pr bid="3">ОПВ2</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="54.5" x2="18.75" y2="54.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:17" text="17" label="ОПВ1" source-block="Trm" transform="translate(0 57)">
+     <Pr bid="2">17</Pr>
+     <Pr bid="3">ОПВ1</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="59.5" x2="18.75" y2="59.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:16" text="16" label="ОК" source-block="Trm" transform="translate(0 62)">
+     <Pr bid="2">16</Pr>
+     <Pr bid="3">ОК</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="64.5" x2="18.75" y2="64.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:15" text="15" label="ТМ" source-block="Trm" transform="translate(0 67)">
+     <Pr bid="2">15</Pr>
+     <Pr bid="3">ТМ</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="69.5" x2="18.75" y2="69.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:14" text="14" source-block="Trm" transform="translate(0 72)">
+     <Pr bid="2">14</Pr>
+     <Pr bid="3" />
+     <Pr bid="4" />
+     <line x1="5" y1="74.5" x2="18.75" y2="74.5" stroke="#000000" stroke-width="0.2" />
+     <line x1="12.25" y1="70.4" x2="12.25" y2="73.6" stroke="#000000" stroke-width="0.2" />
+     <line x1="10.5" y1="73.6" x2="14" y2="73.6" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:13" text="13" label="+12В" source-block="Trm" transform="translate(0 77)">
+     <Pr bid="2">13</Pr>
+     <Pr bid="3">+12В</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="79.5" x2="18.75" y2="79.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:12" text="12" label="СЗ" source-block="Trm" transform="translate(0 82)">
+     <Pr bid="2">12</Pr>
+     <Pr bid="3">СЗ</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="84.5" x2="18.75" y2="84.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:11" text="11" label="ПЦН2" source-block="Trm" transform="translate(0 87)">
+     <Pr bid="2">11</Pr>
+     <Pr bid="3">ПЦН2</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="89.5" x2="18.75" y2="89.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:10" text="10" label="ПЦН2" source-block="Trm" transform="translate(0 92)">
+     <Pr bid="2">10</Pr>
+     <Pr bid="3">ПЦН2</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="94.5" x2="18.75" y2="94.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:9" text="9" label="ПЦН1" source-block="Trm" transform="translate(0 97)">
+     <Pr bid="2">9</Pr>
+     <Pr bid="3">ПЦН1</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="99.5" x2="18.75" y2="99.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:8" text="8" label="ПЦН1" source-block="Trm" transform="translate(0 102)">
+     <Pr bid="2">8</Pr>
+     <Pr bid="3">ПЦН1</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="104.5" x2="18.75" y2="104.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:7" text="7" label="ШС5" source-block="Trm" transform="translate(0 117)">
+     <Pr bid="2">7</Pr>
+     <Pr bid="3">ШС5</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="119.5" x2="18.75" y2="119.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:6" text="6" label="Общ." source-block="Trm" transform="translate(0 122)">
+     <Pr bid="2">6</Pr>
+     <Pr bid="3">Общ.</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="124.5" x2="18.75" y2="124.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:5" text="5" label="Общ." source-block="Trm" transform="translate(0 127)">
+     <Pr bid="2">5</Pr>
+     <Pr bid="3">Общ.</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="129.5" x2="18.75" y2="129.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:4" text="4" label="ШС4" source-block="Trm" transform="translate(0 132)">
+     <Pr bid="2">4</Pr>
+     <Pr bid="3">ШС4</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="134.5" x2="18.75" y2="134.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:3" text="3" label="ШС3" source-block="Trm" transform="translate(0 137)">
+     <Pr bid="2">3</Pr>
+     <Pr bid="3">ШС3</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="139.5" x2="18.75" y2="139.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:2" text="2" label="ШС2" source-block="Trm" transform="translate(0 142)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="3">ШС2</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="144.5" x2="18.75" y2="144.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <Pin n="X3:1" text="1" label="ШС1" source-block="Trm" transform="translate(0 147)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="3">ШС1</Pr>
+     <Pr bid="4" />
+     <line x1="5" y1="149.5" x2="18.75" y2="149.5" stroke="#000000" stroke-width="0.2" />
+    </Pin>
+    <line x1="5" y1="104.5" x2="5" y2="114.5" stroke="#000000" stroke-width="0.2" />
+    <line x1="0" y1="114.5" x2="18.75" y2="114.5" stroke="#000000" stroke-width="0.2" />
+   </Group>
+  </Device>
+ </svg>
+</El>

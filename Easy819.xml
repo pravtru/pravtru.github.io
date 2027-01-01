@@ -1,0 +1,150 @@
+<El Name="Управляющее реле Moeller EASY 819-AC-RC">
+ <TYPE>электроаппарат</TYPE>
+ <MARK>EASY 819-AC-RC</MARK>
+ <MAKER>Moeller</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>EASY 819-AC-RC</ALIAS>
+ <PRM>12 DI, 6 DO</PRM>
+ <PIN>L</PIN>
+ <PIN>N</PIN>
+ <PIN>I1</PIN>
+ <PIN>I2</PIN>
+ <PIN>I3</PIN>
+ <PIN>I4</PIN>
+ <PIN>I5</PIN>
+ <PIN>I6</PIN>
+ <PIN>I7</PIN>
+ <PIN>I8</PIN>
+ <PIN>I9</PIN>
+ <PIN>I10</PIN>
+ <PIN>Q4:1</PIN>
+ <PIN>Q4:2</PIN>
+ <PIN>Q1:1</PIN>
+ <PIN>Q1:2</PIN>
+ <PIN>Q2:1</PIN>
+ <PIN>Q2:2</PIN>
+ <PIN>Q5:1</PIN>
+ <PIN>Q5:2</PIN>
+ <PIN>Q6:1</PIN>
+ <PIN>Q6:2</PIN>
+ <PIN>Q3:1</PIN>
+ <PIN>Q3:2</PIN>
+
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-2 -8 40.1 198.6">
+  <!--Изображены L/N, I1–I10 и шесть выходных групп. Идентификаторы Qn:1 и Qn:2 составлены из обозначения группы и номера её клеммы.-->
+  <Bl0 Name="Font" />
+  <Bl Name="Dev">
+   <Pr bid="1" width="36.1" height="188.6" />
+   <Pr bid="2" x="18.05" y="-3.8" font-size="5.11">{POS}</Pr>
+   <Pr bid="3" visibility="hidden" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 10.3)">
+   <Pr bid="2">L</Pr>
+   <Pr bid="4" visibility="hidden" PIN="L" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 15.3)">
+   <Pr bid="2">N</Pr>
+   <Pr bid="4" visibility="hidden" PIN="N" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 25.8)">
+   <Pr bid="2">I1</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I1" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 38.1)">
+   <Pr bid="2">I2</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I2" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 48.1)">
+   <Pr bid="2">I3</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I3" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 62.0)">
+   <Pr bid="2">I4</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I4" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 74.9)">
+   <Pr bid="2">I5</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I5" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 87.8)">
+   <Pr bid="2">I6</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I6" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 100.7)">
+   <Pr bid="2">I7</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I7" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 150.1)">
+   <Pr bid="2">I8</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I8" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 175.1)">
+   <Pr bid="2">I9</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I9" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 180.1)">
+   <Pr bid="2">I10</Pr>
+   <Pr bid="4" visibility="hidden" PIN="I10" cx="0" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(31.1 9.7)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q4:1" cx="5" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(31.1 14.7)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q4:2" cx="5" />
+  </Bl>
+  <text x="17.2" y="6.999999999999999" font-size="3.65" text-anchor="middle" class="text" font-family="gost">Q4</text>
+  <path d="M 12.9 9.7 H 19.6 L 25.2 6.6 M 25.4 9.7 H 31.1 M 12.9 9.7 V 14.7 H 31.1" fill="none" stroke="#000000" stroke-width="0.2" />
+  <Bl Name="Trm" transform="translate(31.1 28.1)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q1:1" cx="5" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(31.1 33.1)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q1:2" cx="5" />
+  </Bl>
+  <text x="17.2" y="25.400000000000002" font-size="3.65" text-anchor="middle" class="text" font-family="gost">Q1</text>
+  <path d="M 12.9 28.1 H 19.6 L 25.2 25.0 M 25.4 28.1 H 31.1 M 12.9 28.1 V 33.1 H 31.1" fill="none" stroke="#000000" stroke-width="0.2" />
+  <Bl Name="Trm" transform="translate(31.1 43.1)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q2:1" cx="5" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(31.1 48.1)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q2:2" cx="5" />
+  </Bl>
+  <text x="17.2" y="40.4" font-size="3.65" text-anchor="middle" class="text" font-family="gost">Q2</text>
+  <path d="M 12.9 43.1 H 19.6 L 25.2 40.0 M 25.4 43.1 H 31.1 M 12.9 43.1 V 48.1 H 31.1" fill="none" stroke="#000000" stroke-width="0.2" />
+  <Bl Name="Trm" transform="translate(31.1 115.1)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q5:1" cx="5" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(31.1 120.1)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q5:2" cx="5" />
+  </Bl>
+  <text x="17.2" y="112.39999999999999" font-size="3.65" text-anchor="middle" class="text" font-family="gost">Q5</text>
+  <path d="M 12.9 115.1 H 19.6 L 25.2 112.0 M 25.4 115.1 H 31.1 M 12.9 115.1 V 120.1 H 31.1" fill="none" stroke="#000000" stroke-width="0.2" />
+  <Bl Name="Trm" transform="translate(31.1 130.1)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q6:1" cx="5" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(31.1 135.1)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q6:2" cx="5" />
+  </Bl>
+  <text x="17.2" y="127.39999999999999" font-size="3.65" text-anchor="middle" class="text" font-family="gost">Q6</text>
+  <path d="M 12.9 130.1 H 19.6 L 25.2 127.0 M 25.4 130.1 H 31.1 M 12.9 130.1 V 135.1 H 31.1" fill="none" stroke="#000000" stroke-width="0.2" />
+  <Bl Name="Trm" transform="translate(31.1 157.6)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q3:1" cx="5" />
+  </Bl>
+  <Bl Name="Trm" transform="translate(31.1 162.6)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" visibility="hidden" PIN="Q3:2" cx="5" />
+  </Bl>
+  <text x="17.2" y="154.9" font-size="3.65" text-anchor="middle" class="text" font-family="gost">Q3</text>
+  <path d="M 12.9 157.6 H 19.6 L 25.2 154.5 M 25.4 157.6 H 31.1 M 12.9 157.6 V 162.6 H 31.1" fill="none" stroke="#000000" stroke-width="0.2" />
+ </svg>
+</El>
