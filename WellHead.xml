@@ -1,0 +1,12 @@
+<El Name="Оголовок скважины герметичный">
+ <TYPE>арматура</TYPE>
+ <MED>вода холодная</MED>
+ <UNIT>шт</UNIT>
+ <PIN>IN</PIN><PIN>OUT</PIN>
+ <svg tip="SA" viewBox="-11 -3 22 6" xmlns="http://www.w3.org/2000/svg">
+  <path d="M-10 -0.3H10V0.3H-10Z" fill="#000000"/>
+  <path d="M0 2V-2" stroke="#005B9E" stroke-width="0.3"/>
+  <circle PIN="IN" cx="0" cy="2" r="0" fill="none"/>
+  <circle PIN="OUT" cx="0" cy="-2" r="0" fill="none"/>
+ </svg>
+</El>

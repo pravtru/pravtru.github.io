@@ -11,9 +11,12 @@
  <ALIAS>Взлёт ТЭР</ALIAS>
  <PIN>+</PIN> <PIN>-</PIN>
 
+ <PIN>IN</PIN> <PIN>OUT</PIN>
 <svg tip="SA" viewBox="-7 -7 14 14" xmlns="http://www.w3.org/2000/svg">
  <Bl0 Name="Font"></Bl0>
  <Bl Name="PriborSA"><Pr bid="2">FT</Pr><Pr bid="3">{POS}</Pr></Bl>
+ <circle PIN="IN" cx="-5" cy="0" r="0" fill="none"/>
+ <circle PIN="OUT" cx="5" cy="0" r="0" fill="none"/>
 </svg>
 
 <svg tip="SP" viewBox="-9 -7 38 30" xmlns="http://www.w3.org/2000/svg">
