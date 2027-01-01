@@ -1,0 +1,48 @@
+<El Name="Регулирующий клапан с трёхпозиционным приводом 220 В">
+ <TYPE>арматура</TYPE>
+ <SNAME>Регулирующий клапан с электроприводом</SNAME>
+ <UNIT>шт</UNIT>
+ <PIN>N</PIN><PIN>Y1</PIN><PIN>Y2</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="М1"/>
+ <var id="LNK_N" name="Общий провод" default="N"/>
+ <var id="LNK_Y1" name="Открыть" default="310"/>
+ <var id="LNK_Y2" name="Закрыть" default="312"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 17 23">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="15" height="15"/>
+   <Pr bid="2" x="7.5" y="-2">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(10 2.5)">
+   <Pr bid="2">N</Pr><Pr bid="4" cx="5" PIN="N"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(10 7.5)">
+   <Pr bid="2">Y1</Pr><Pr bid="4" cx="5" PIN="Y1"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(10 12.5)">
+   <Pr bid="2">Y2</Pr><Pr bid="4" cx="5" PIN="Y2"/>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -7 17 38">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="15" height="18"/>
+   <Pr bid="2" x="7.5" y="-2">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 15.5)">
+   <Pr bid="2">N</Pr><Pr bid="4" cx="2.5" cy="14.5" PIN="N"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(5 15.5)">
+   <Pr bid="2">Y1</Pr><Pr bid="4" cx="2.5" cy="14.5" PIN="Y1"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(10 15.5)">
+   <Pr bid="2">Y2</Pr><Pr bid="4" cx="2.5" cy="14.5" PIN="Y2"/>
+  </Bl>
+  <path d="M 2.5 18 V 30 M 7.5 18 V 30 M 12.5 18 V 30" stroke="#000000" stroke-width="0.2" fill="none"/>
+  <g class="text" font-size="3.65" text-anchor="middle">
+   <text transform="translate(1.7 24) rotate(-90)">{LNK_N}</text>
+   <text transform="translate(6.7 24) rotate(-90)">{LNK_Y1}</text>
+   <text transform="translate(11.7 24) rotate(-90)">{LNK_Y2}</text>
+  </g>
+ </svg>
+</El>

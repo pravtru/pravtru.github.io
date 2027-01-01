@@ -1,0 +1,39 @@
+<El Name="Блок питания Delta DRC-24V10W1AZ">
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Блок питания 24 В, 10 Вт</SNAME>
+ <MARK>DRC-24V10W1AZ</MARK>
+ <MAKER>Delta</MAKER>
+ <UNIT>шт</UNIT>
+ <NOTE>Снятие с производства</NOTE>
+ <SOURCE>https://deltapsu.com/uploads_delta/68ca7dfabb7c5PCN-25-009_EN_Delta_STD_IndustrialPowerSuppliesEnd-of-Life%28EOL%29Notice.pdf</SOURCE>
+ <var id="POS" name="Позиционное обозначение" type="s" default="БП1"/>
+ <PIN>L</PIN><PIN>N</PIN><PIN>+</PIN><PIN>-</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 27 33">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="25" height="25"/>
+   <Pr bid="2" x="12.5" y="-2">{POS}</Pr>
+   <Pr bid="3" x="12.5" y="23">DRC-24V10W1AZ</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 10)">
+   <Pr bid="1" width="10"/>
+   <Pr bid="2" x="5">L</Pr>
+   <Pr bid="4" cx="0" PIN="L"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 15)">
+   <Pr bid="1" width="10"/>
+   <Pr bid="2" x="5">N</Pr>
+   <Pr bid="4" cx="0" PIN="N"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(15 10)">
+   <Pr bid="1" width="10"/>
+   <Pr bid="2" x="5">−</Pr>
+   <Pr bid="4" cx="10" PIN="-"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(15 15)">
+   <Pr bid="1" width="10"/>
+   <Pr bid="2" x="5">+</Pr>
+   <Pr bid="4" cx="10" PIN="+"/>
+  </Bl>
+ </svg>
+</El>

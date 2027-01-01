@@ -1,0 +1,176 @@
+<El Name="Модуль аналогового ввода ОВЕН МВ210-101">
+ <TYPE>прибор</TYPE>
+ <MARK>МВ210-101</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>МВ210-101</ALIAS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*" />
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По исходной схеме" />
+  <opt value="standard" name="Обычная" />
+  <opt value="compact" name="Компактная" />
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -8 26.6 189.6">
+  <!-- AI-R каждого входа получил уникальный идентификатор PIN с номером входа после двоеточия; надпись сохранена. -->
+  <Bl0 Name="Font" />
+  <Device pos="{POS}" mark="МВ210-101" pins="{pins}" layout="{device_layout}" source-box="-1 -8 26.6 189.6">
+   <Bl Name="Dev">
+    <Pr bid="1" width="24.6" height="180.6" />
+    <Pr bid="2" x="10" y="-2">{POS}</Pr>
+    <Pr bid="3" visibility="hidden" />
+   </Bl>
+   <Group block="AI" side="L" title="Вход 1">
+    <Pin n="AI-R:1" text="AI-R" source-block="Trm" transform="translate(0 7.0)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI1-2" source-block="Trm" transform="translate(0 12.0)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI1-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI1-1" source-block="Trm" transform="translate(0 17.0)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI1-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="4.5" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 12.0) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 1</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 2">
+    <Pin n="AI-R:2" text="AI-R" source-block="Trm" transform="translate(0 29.3)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI2-2" source-block="Trm" transform="translate(0 34.3)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI2-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI2-1" source-block="Trm" transform="translate(0 39.3)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI2-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="26.8" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 34.3) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 2</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 3">
+    <Pin n="AI-R:3" text="AI-R" source-block="Trm" transform="translate(0 51.6)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI3-2" source-block="Trm" transform="translate(0 56.6)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI3-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI3-1" source-block="Trm" transform="translate(0 61.6)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI3-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="49.1" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 56.6) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 3</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 4">
+    <Pin n="AI-R:4" text="AI-R" source-block="Trm" transform="translate(0 73.9)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI4-2" source-block="Trm" transform="translate(0 78.9)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI4-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI4-1" source-block="Trm" transform="translate(0 83.9)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI4-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="71.4" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 78.9) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 4</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 5">
+    <Pin n="AI-R:5" text="AI-R" source-block="Trm" transform="translate(0 96.2)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI5-2" source-block="Trm" transform="translate(0 101.2)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI5-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI5-1" source-block="Trm" transform="translate(0 106.2)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI5-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="93.7" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 101.2) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 5</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 6">
+    <Pin n="AI-R:6" text="AI-R" source-block="Trm" transform="translate(0 118.5)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI6-2" source-block="Trm" transform="translate(0 123.5)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI6-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI6-1" source-block="Trm" transform="translate(0 128.5)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI6-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="116.0" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 123.5) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 6</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 7">
+    <Pin n="AI-R:7" text="AI-R" source-block="Trm" transform="translate(0 140.8)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI7-2" source-block="Trm" transform="translate(0 145.8)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI7-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI7-1" source-block="Trm" transform="translate(0 150.8)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI7-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="138.3" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 145.8) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 7</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 8">
+    <Pin n="AI-R:8" text="AI-R" source-block="Trm" transform="translate(0 163.2)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI-R</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI8-2" source-block="Trm" transform="translate(0 168.2)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI8-2</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <Pin n="AI8-1" source-block="Trm" transform="translate(0 173.2)">
+     <Pr bid="1" width="7.5" />
+     <Pr bid="2" x="3.75">AI8-1</Pr>
+     <Pr bid="4" />
+    </Pin>
+    <rect x="7.5" y="160.7" width="5" height="15" fill="none" stroke="#000000" stroke-width="0.2" />
+    <text class="text" transform="translate(10 168.2) rotate(-90)" x="0" y="1.2" font-size="3.65" text-anchor="middle">Вход 8</text>
+   </Group>
+  </Device>
+ </svg>
+</El>

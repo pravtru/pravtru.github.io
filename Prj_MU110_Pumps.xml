@@ -1,0 +1,229 @@
+<Prj Name="ОВЕН. Управление насосами с МУ110-224.8Р">
+ <var id="pumps" name="Количество насосов К9" type="i" min="1" max="2" default="2"/>
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит автоматизации</SNAME><POS>ЩА</POS><TPL>Shchit_ShA</TPL>
+   <OBJS>
+    <OBJ id="module">
+     <SNAME>Модуль дискретного вывода, 8 реле, RS-485</SNAME><POS>A3</POS><TPL>MU110_8R</TPL><QTY>1</QTY>
+     <PINS IF="pumps=1">1 2 3 4 5 13 14</PINS>
+     <PINS IF="pumps=2">1 2 3 4 5 6 7 13 14</PINS>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <REPEAT COUNT="{pumps}" INDEX="n">
+     <OBJ id="sa{n}">
+      <SNAME>Переключатель на три положения с фиксацией</SNAME>
+      <POS>9.{n}-SA</POS><TPL>SA_MTB2_BDZ133</TPL><QTY>1</QTY>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+     </OBJ>
+     <OBJ id="hl{n}">
+      <SNAME>Лампа сигнальная зелёная, 220 В</SNAME>
+      <POS>9.{n}-HL</POS><TPL>HL_MTB2_BV633</TPL><QTY>1</QTY>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+     </OBJ>
+    </REPEAT>
+   </OBJS>
+  </OBJ>
+  <OBJ id="switchboard">
+   <SNAME>Вводно-распределительное устройство</SNAME><POS>ВРУ</POS><TPL>Shchit_ShA</TPL>
+   <OBJS>
+    <REPEAT COUNT="{pumps}" INDEX="n">
+     <OBJ id="qf{n}">
+      <SNAME>Выключатель автоматический</SNAME>
+      <POS>9.{n}-QF</POS><TPL>QF_VA47_29_C4_3</TPL><QTY>1</QTY><NOTE>См. ЭМ.ЭО</NOTE>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+     </OBJ>
+     <OBJ id="km{n}">
+      <SNAME>Контактор</SNAME>
+      <POS>9.{n}-КМ</POS><TPL>KM_KMI10910</TPL><QTY>1</QTY><NOTE>См. ЭМ.ЭО</NOTE>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+     </OBJ>
+    </REPEAT>
+   </OBJS>
+  </OBJ>
+  <REPEAT COUNT="{pumps}" INDEX="n">
+   <OBJ id="motor{n}">
+    <SNAME>Электродвигатель насоса</SNAME>
+    <POS>К9.{n}</POS><TPL>Motor_AD</TPL><QTY>1</QTY><NOTE>В составе насоса</NOTE>
+    <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+   </OBJ>
+  </REPEAT>
+ </OBJS>
+
+ <CHAINS>
+  <CHAIN id="modulePower" number="802">
+   <PIN id="p" object="A3" name="1"/>
+   <ROUTE d="M {p.x} {p.y} H 23"/>
+  </CHAIN>
+  <CHAIN id="neutral" number="N">
+   <PIN id="p" object="A3" name="2"/>
+   <ROUTE d="M {p.x} {p.y} H 23"/>
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="coil{n}" object="9.{n}-КМ" name="A2"/>
+    <PIN id="lamp{n}" object="9.{n}-HL" name="X2"/>
+    <ROUTE d="M 125 {n*90-69.6} V {lamp{n}.y} H {lamp{n}.x} M 125 {coil{n}.y} H {coil{n}.x}"/>
+   </REPEAT>
+  </CHAIN>
+  <CHAIN id="pe" number="PE">
+   <REPEAT COUNT="{pumps}" INDEX="n">
+    <PIN id="m{n}" object="К9.{n}" name="PE"/>
+    <ROUTE d="M 132 {n*90-69.6} V {m{n}.y} H {m{n}.x}"/>
+   </REPEAT>
+  </CHAIN>
+  <REPEAT COUNT="3" INDEX="i">
+   <CHAIN id="phase{i}" number="L{i}">
+    <REPEAT COUNT="{pumps}" INDEX="n">
+     <PIN id="q{n}" object="9.{n}-QF" name="{i*2-1}"/>
+     <ROUTE d="M {q{n}.x} {n*90-69.6} V {q{n}.y}"/>
+    </REPEAT>
+   </CHAIN>
+  </REPEAT>
+  <REPEAT COUNT="{pumps}" INDEX="n">
+   <CHAIN id="branch{n}" number="9.{n}-1">
+    <PIN id="q" object="9.{n}-QF" name="2"/><PIN id="k" object="9.{n}-КМ" name="1"/>
+    <PIN id="on" object="9.{n}-SA" name="13"/><PIN id="auto" object="9.{n}-SA" name="23"/>
+    <ROUTE d="M {q.x} {q.y} V {k.y} M {q.x} {n*90-39.6} H 68 V {auto.y} H {auto.x} M 68 {on.y} H {on.x}"/>
+   </CHAIN>
+   <CHAIN id="auto{n}" number="9.{n}-2">
+    <PIN id="s" object="9.{n}-SA" name="24"/><PIN id="r" object="A3" name="{n*2+2}"/>
+    <ROUTE d="M {s.x} {s.y} H 100 V {r.y} H {r.x}"/>
+   </CHAIN>
+   <CHAIN id="run{n}" number="9.{n}-3">
+    <PIN id="s" object="9.{n}-SA" name="14"/><PIN id="r" object="A3" name="{n*4-1}"/>
+    <PIN id="k" object="9.{n}-КМ" name="A1"/><PIN id="h" object="9.{n}-HL" name="X1"/>
+    <ROUTE d="M {s.x} {s.y} H {k.x} M {r.x} {r.y} H {h.x} M 102.5 {s.y} V {r.y}"/>
+   </CHAIN>
+   <REPEAT COUNT="2" INDEX="i">
+    <CHAIN id="pole{n}_{i}" number="9.{n}-L{i+1}">
+     <PIN id="q" object="9.{n}-QF" name="{i*2+2}"/><PIN id="k" object="9.{n}-КМ" name="{i*2+1}"/>
+     <ROUTE d="M {q.x} {q.y} V {k.y}"/>
+    </CHAIN>
+   </REPEAT>
+   <CHAIN id="motor{n}U" number="9.{n}-U">
+    <PIN id="k" object="9.{n}-КМ" name="2"/><PIN id="m" object="К9.{n}" name="U"/>
+    <ROUTE d="M {k.x} {k.y} V {m.y}"/>
+   </CHAIN>
+   <CHAIN id="motor{n}V" number="9.{n}-V">
+    <PIN id="k" object="9.{n}-КМ" name="4"/><PIN id="m" object="К9.{n}" name="V"/>
+    <ROUTE d="M {k.x} {k.y} V {m.y}"/>
+   </CHAIN>
+   <CHAIN id="motor{n}W" number="9.{n}-W">
+    <PIN id="k" object="9.{n}-КМ" name="6"/><PIN id="m" object="К9.{n}" name="W"/>
+    <ROUTE d="M {k.x} {k.y} V {m.y}"/>
+   </CHAIN>
+  </REPEAT>
+  <CHAIN id="busA" number="A2">
+   <PIN id="a" object="A3" name="14"/>
+   <ROUTE d="M {a.x} {a.y} H 32 V {pumps*90+55} M 23 {pumps*90+55} H 82"/>
+  </CHAIN>
+  <CHAIN id="busB" number="B2">
+   <PIN id="b" object="A3" name="13"/>
+   <ROUTE d="M {b.x} {b.y} H 27 V {pumps*90+60} M 23 {pumps*90+60} H 82"/>
+  </CHAIN>
+ </CHAINS>
+
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT id="sp">
+     <SNAME>Управление насосами. Схема электрическая принципиальная</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <ObjView Name="module" transform="translate(36 16)">
+       <Pr bid="body" height="{pumps*90+30}"/>
+       <Pr bid="model" y="{pumps*90+28.8}"/>
+       <Pr bid="bus" transform="translate(0 {pumps*90-180})"/>
+       <Pr bid="pin13" transform="translate(0 {pumps*90+17.4})"/>
+       <Pr bid="pin14" transform="translate(0 {pumps*90+22.4})"/>
+      </ObjView>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <ObjView Name="qf{n}" transform="translate(146 {n*90-44.6})"/>
+       <ObjView Name="km{n}" transform="translate(146 {n*90-17.6})"/>
+       <ObjView Name="motor{n}" transform="translate(156 {n*90-10.6})"/>
+       <ObjView Name="sa{n}" transform="translate(73 {n*90-21.6})"/>
+       <ObjView Name="hl{n}" transform="translate(106.5 {n*90+3.4})"/>
+      </REPEAT>
+      <ChainPath ref="modulePower" index="1"/>
+      <ChainPath ref="neutral" index="1"/>
+      <ChainPath ref="busA" index="1"/>
+      <ChainPath ref="busB" index="1"/>
+      <circle cx="32" cy="{pumps*90+55}" r="0.5"/>
+      <circle cx="27" cy="{pumps*90+60}" r="0.5"/>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="29.5" y="26">{chain_modulePower}</text>
+       <text x="29.5" y="31">{chain_neutral}</text>
+       <text x="52.5" y="{pumps*90+53.6}">{chain_busA}</text>
+       <text x="52.5" y="{pumps*90+58.6}">{chain_busB}</text>
+      </g>
+      <REPEAT COUNT="{pumps}" INDEX="n">
+       <ChainPath ref="neutral" index="{n+1}"/>
+       <ChainPath ref="pe" index="{n}"/>
+       <REPEAT COUNT="3" INDEX="i">
+        <ChainPath ref="phase{i}" index="{n}"/>
+       </REPEAT>
+       <ChainPath ref="branch{n}" index="1"/>
+       <ChainPath ref="auto{n}" index="1"/>
+       <ChainPath ref="run{n}" index="1"/>
+       <ChainPath ref="pole{n}_1" index="1"/>
+       <ChainPath ref="pole{n}_2" index="1"/>
+       <ChainPath ref="motor{n}U" index="1"/>
+       <ChainPath ref="motor{n}V" index="1"/>
+       <ChainPath ref="motor{n}W" index="1"/>
+       <g transform="translate(0 {n*90-90})">
+        <circle cx="146" cy="50.4" r="0.5"/><circle cx="68" cy="68.4" r="0.5"/>
+        <circle cx="102.5" cy="68.4" r="0.5"/><circle cx="102.5" cy="93.4" r="0.5"/>
+        <circle cx="125" cy="68.4" r="0.5"/>
+        <g class="text" font-size="3.65" text-anchor="middle">
+         <text x="125" y="18.9">N</text><text x="132" y="18.9">PE</text>
+         <text x="146" y="18.9">L1</text><text x="156" y="18.9">L2</text><text x="166" y="18.9">L3</text>
+         <text x="76" y="49">{chain_branch{n}}</text>
+         <text x="67.5" y="87">{chain_auto{n}}</text>
+         <text x="67.5" y="92">{chain_run{n}}</text>
+        </g>
+       </g>
+      </REPEAT>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <path d="M 178 10 H 228 V {pumps*90+65} H 178 Z M 178 35 H 228 M 188 35 V {pumps*90+20} M 178 {pumps*90+20} H 228" stroke="#000000" stroke-width="0.2" fill="none"/>
+       <text x="203" y="23">Питание А3</text><text x="203" y="29">~220 В</text>
+       <REPEAT COUNT="{pumps}" INDEX="n">
+        <g transform="translate(0 {n*90-90})">
+         <path d="M 188 55 H 228 M 188 84 H 228" stroke="#000000" stroke-width="0.2" fill="none"/>
+         <text transform="translate(184.6 {80-n*7.5}) rotate(-90)">Насос К9.{n}</text>
+         <text x="208" y="{51-n*7.5}">Питание</text><text x="208" y="{57-n*7.5}">~380/220 В</text>
+         <text x="208" y="65">Ручное</text><text x="208" y="71">и автоматическое</text><text x="208" y="77">управление</text>
+         <text x="208" y="98.5">Электродвигатель</text>
+        </g>
+       </REPEAT>
+       <g IF="pumps=2">
+        <path d="M 178 110 H 228" stroke="#000000" stroke-width="0.2" fill="none"/>
+       </g>
+       <text x="203" y="{pumps*90+44}">Линия связи</text>
+       <text x="203" y="{pumps*90+50}">RS-485</text>
+      </g>
+      <g class="text" font-size="3.65">
+       <text x="235" y="119">1. Аппараты ВРУ предусмотрены в разделе ЭМ.ЭО. Двигатели поставляются в составе насосов.</text>
+       <text x="235" y="127">2. Номиналы защиты и контакторов сверить с данными двигателей и проектом электроснабжения.</text>
+       <text x="235" y="135">3. В положении «Вкл.» контактор включается вручную, в положении «Автом.» — от выхода А3.</text>
+       <text x="235" y="143">4. Лампа HL показывает подачу напряжения на катушку контактора.</text>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME><TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Аппаратура щита ЩА</SNAME>
+     <OBJS>
+      <OBJ><REF>module</REF></OBJ>
+      <REPEAT COUNT="{pumps}" INDEX="n"><OBJ><REF>sa{n}</REF></OBJ></REPEAT>
+      <REPEAT COUNT="{pumps}" INDEX="n"><OBJ><REF>hl{n}</REF></OBJ></REPEAT>
+     </OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>

@@ -1,0 +1,27 @@
+<El Name="Термометр сопротивления Pt1000, три провода">
+ <TYPE>прибор</TYPE>
+ <SNAME>Термометр сопротивления</SNAME>
+ <MARK>Pt1000</MARK>
+ <FUNC>TE</FUNC>
+ <var id="POS" name="Позиционное обозначение" type="s" default="TE1"/>
+ <UNIT>шт</UNIT>
+ <PIN>1</PIN><PIN>2</PIN><PIN>3</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA"><Pr bid="2">TE</Pr><Pr bid="3">{POS}</Pr></Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -14 28 20">
+  <Bl0 Name="Font"/>
+  <!-- Выводы 1 и 2 на одном конце ЧЭ, 3 на противоположном.
+       Номера служат для привязки проводников в проекте, заводской нумерации у ТСП в образце нет. -->
+  <Bl Name="TSP" transform="translate(7 -7)">
+   <Pr bid="terminals" display="none"/>
+   <Pr bid="position" x="7" y="-2" font-size="5.11">{POS}</Pr>
+  </Bl>
+  <path d="M 7 -5 H 0 V 5 H 26 M 17 -5 H 26 M 19 -5 V 0 H 26" stroke="#000000" stroke-width="0.2" fill="none"/>
+  <circle cx="19" cy="-5" r="0.5" fill="#000000"/>
+  <circle cx="26" cy="-5" r="0" PIN="1"/>
+  <circle cx="26" cy="0" r="0" PIN="2"/>
+  <circle cx="26" cy="5" r="0" PIN="3"/>
+ </svg>
+</El>

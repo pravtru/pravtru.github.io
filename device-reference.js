@@ -1,6 +1,6 @@
 'use strict';
 
-// Справочник строится по прямым потомкам исходного XML, до подстановки переменных чертежа.
+// Условия IF уже применены для выбранного исполнения и версии прибора.
 function renderDeviceReference(root,content,nav) {
  const protocol=children(root,'PROTOCOL')[0], params=children(root,'PARAMETERS')[0];
  if(!protocol&&!params)return;
@@ -11,6 +11,7 @@ function renderDeviceReference(root,content,nav) {
  const groups=params?children(params,'GROUP'):[];
  const lists=new Map((params?children(params,'OPTIONS'):[]).map(n=>[attr(n,'id'),n]));
  const settings=groups.flatMap(group=>children(group,'PARAM').map(node=>({node,group})));
+ const codes=new Set(settings.map(({node})=>attr(node,'code')));
  const normalize=s=>s.toLowerCase().replaceAll('ё','е').replace(/([a-z]\w)[-](\d\d)\b/g,'$1.$2').replace(/\b(?:0x)?([a-f\d]{4})h?\b/g,'$1');
  function section(id){
   const a=el('a',headings[id],nav);a.href='#'+id;a.dataset.reference=id;
@@ -19,7 +20,7 @@ function renderDeviceReference(root,content,nav) {
   return s;
  }
  function source(parent,doc,node){
-  const url=attr(doc,'source'),page=attr(node,'page');
+  const url=attr(node,'source')||attr(doc,'source'),page=attr(node,'page');
   if(!page)return;
   const link=el(/^https?:\/\//i.test(url)?'a':'span','стр. '+page,parent,'ref-source');
   if(link.tagName==='A'){link.href=url.split('#')[0]+'#page='+encodeURIComponent(page);link.target='_blank';link.rel='noopener';}
@@ -46,11 +47,12 @@ function renderDeviceReference(root,content,nav) {
   el('p',n.textContent.trim(),box);
  }
  // Основной адрес и адрес временной записи берутся из той же строки PARAM.
- let showParameter;
+ let showParameter,showRegisters;
+ const mappedCodes=new Set();
  function directory(s,isParams,rows){
   const bar=el('div',null,s,'ref-filters');
   const input=el('input',null,el('label','Поиск',bar),'form-control');
-  input.type='search';input.placeholder=isParams?'FD.05, управление, ПИД…':'3000H, U0.07, ток…';
+  input.type='search';input.placeholder=isParams?'Код, название или функция…':'Адрес HEX или DEC, название…';
   const categories=isParams?groups.map(g=>[attr(g,'id'),attr(g,'id')+' · '+attr(g,'name')]):
    [['R','Чтение'],['W','Запись'],['setting','Адреса параметров'],['check','Требуют сверки']];
   const filter=select(bar,isParams?'Группа':'Назначение',[['',isParams?'Все группы':'Все регистры'],...categories]);
@@ -72,26 +74,34 @@ function renderDeviceReference(root,content,nav) {
   let page=0;
   for(const row of rows){
    const {node,group}=row;
+   row.decimal=!isParams&&/^[a-f\d]{4}$/i.test(attr(node,'address'))?String(parseInt(attr(node,'address'),16)):'';
+   row.links=!isParams&&!group?attr(node,'code').split(/,\s*/).filter(c=>c&&codes.has(c)):[];
+   for(const code of row.links)mappedCodes.add(code);
    row.search=normalize([attr(node,'code'),attr(node,'name'),attr(node,'address'),attr(node,'ram'),node.textContent,
     group?attr(group,'name'):'',...[...(lists.get(attr(node,'options'))?.children||[])].map(o=>attr(o,'name'))].join(' '));
   }
   function update(){
    const terms=normalize(input.value.trim()).split(/\s+/);
    const id=filter.value;
-   let found=rows.filter(({node,group,search})=>{
+   const number=!isParams&&input.value.trim().match(/^(\d+)(d)?$/);
+   let found=rows.filter(({node,group,search,decimal,links})=>{
     const v=attr(node,'model'),access=attr(node,'access');
     if(model&&model.value!=='*'&&(model.value?v!==model.value:v&&v!=='check'))return false;
     if(id){
      if(isParams){if(attr(group,'id')!==id)return false;}
-     else if(id==='setting'){if(!group)return false;}
+     else if(id==='setting'){if(!group&&!links.length)return false;}
      else if(id==='check'){if(!node.hasAttribute('check')&&access!=='check'&&v!=='check')return false;}
      else if(group?(id==='W'&&!['run','stop'].includes(access)):!access.includes(id))return false;
     }
-    return terms.every(q=>search.includes(q));
+    if(number&&number[2])return decimal===number[1];
+    return (number&&decimal===number[1])||terms.every(q=>search.includes(q));
    });
    if(terms.length===1&&terms[0]){
-    const exact=found.filter(({node})=>['code','address','ram'].some(k=>normalize(attr(node,k))===terms[0]));
-    if(exact.length)found=exact;
+    let exact=found.filter(({node,links})=>['code','address','ram'].some(k=>normalize(attr(node,k))===terms[0])||links.some(c=>normalize(c)===terms[0]));
+    if(number&&!exact.length)exact=found.filter(r=>r.decimal===number[1]);
+    // У некоторых приводов регистр букв различает настройки, например UL и uL.
+    const sameCase=exact.filter(({node})=>attr(node,'code')===input.value.trim());
+    if(exact.length)found=sameCase.length?sameCase:exact;
    }
    const first=page*perPage;
    count.textContent=found.length?(first+1)+'–'+Math.min(first+perPage,found.length)+' из '+found.length:
@@ -101,7 +111,7 @@ function renderDeviceReference(root,content,nav) {
    hint.hidden=!hint.textContent;
    body.replaceChildren();wrap.hidden=!found.length;
    let last=null;
-   for(const {node,group} of found.slice(first,first+perPage)){
+   for(const {node,group,decimal,links} of found.slice(first,first+perPage)){
     const get=key=>attr(node,key),code=get('code'),access=get('access');
     if(isParams&&group!==last){
      const th=el('th',attr(group,'id')+' · '+attr(group,'name'),el('tr',null,body,'ref-group'));
@@ -113,12 +123,19 @@ function renderDeviceReference(root,content,nav) {
     function cell(value){const td=el('td',value,row);td.dataset.label=labels[row.cells.length-1];return td;}
     const key=cell();
     el('b',isParams?code:get('address')||'—',key);
+    if(decimal)el('small',decimal+' DEC',key);
     if(isParams&&get('address'))el('small',get('address')+'H',key);
+    if(isParams&&mappedCodes.has(code)){
+     const a=el('a','Регистры',key);a.href='#protocol';
+     a.onclick=()=>showRegisters(code);
+    }
     if(get('ram'))el('small','RAM '+get('ram')+'H',key);
     if(!isParams&&code){
-     if(group){
-      const a=el('a',code,key);a.href='#parameters';
-      a.onclick=()=>showParameter(code);
+     if(group||links.length){
+      for(const target of group?[code]:links){
+       const a=el('a',target,key);a.href='#parameters';
+       a.onclick=()=>showParameter(target);
+      }
      }else el('small',code,key);
     }
     const desc=cell();
@@ -135,6 +152,7 @@ function renderDeviceReference(root,content,nav) {
   function refresh(){page=0;update();wrap.scrollTop=0;}
   function clear(value=''){input.value=value;filter.value='';if(model)model.value='';refresh();}
   if(isParams)showParameter=code=>{clear(code);input.focus({preventScroll:true});};
+  else showRegisters=code=>{clear(code);input.focus({preventScroll:true});};
   reset.onclick=()=>clear();
   for(const pick of [filter,model])if(pick)pick.onchange=refresh;
   input.oninput=refresh;
@@ -152,12 +170,13 @@ function renderDeviceReference(root,content,nav) {
   }
   const faults=children(protocol,'FAULT');
   if(faults.length){
-   const d=el('details',null,s);el('summary','Коды аварий (HEX)',d);
+   const d=el('details',null,s);el('summary','Коды ошибок и аварий (HEX)',d);
    const dl=el('dl',null,d,'ref-codes');
    for(const f of faults){el('dt',attr(f,'value'),dl);el('dd',attr(f,'name'),dl);}
   }
   el('h3','Карта регистров',s);
-  el('p','Адреса указаны в HEX. Для параметров в последней колонке приведён диапазон. RAM — временная запись. Прочерк означает, что адрес не указан.',s,'ref-help');
+  el('p','Под адресом HEX указано десятичное значение. В поиске при совпадении приоритет у HEX. Для точного поиска добавьте H для HEX или d для DEC.'+
+   (settings.some(r=>r.node.hasAttribute('ram'))?' RAM — временная запись.':''),s,'ref-help');
   directory(s,false,[...children(protocol,'REGISTER').map(node=>({node})),...settings.filter(r=>r.node.hasAttribute('address'))]);
  }
  if(params){

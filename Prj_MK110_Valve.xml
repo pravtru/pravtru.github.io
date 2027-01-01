@@ -1,0 +1,588 @@
+<Prj Name="ОВЕН. Задвижки с МК110 и электроприводами Auma">
+ <!-- Схема с индексом n и перечень на все приводы.
+      Лист 11 — фрагмент сети СПК110. Вне узла остаются другие приборы и линии щита. -->
+ <var id="valves" name="Количество одинаковых задвижек" type="i" min="1" max="4" default="4"/>
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит автоматизации</SNAME><POS>ЩСА-2</POS><TPL>Shchit_ShA</TPL>
+   <OBJS>
+    <OBJ id="qf1">
+     <SNAME>Автоматический выключатель</SNAME><POS>n-QF1</POS><TPL>QF_PKZM0</TPL>
+     <QTY>{valves}</QTY><NOTE>См. проект ЭО</NOTE>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+    </OBJ>
+    <REPEAT COUNT="2" INDEX="i">
+     <OBJ id="km{i}">
+      <SNAME>Магнитный пускатель реверсивный</SNAME><POS>n-KM{i}</POS><TPL>KM_DILM7</TPL>
+      <MARK>DIULM7/21</MARK><QTY>{valves}</QTY><NOTE>См. проект ЭО</NOTE>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+     </OBJ>
+    </REPEAT>
+    <OBJ id="qf2">
+     <SNAME>Автоматический выключатель</SNAME><POS>n-QF2</POS><TPL>QF_FAZ_C2</TPL><QTY>{valves}</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+    </OBJ>
+    <REPEAT COUNT="3" INDEX="i">
+     <OBJ id="k{i}">
+      <SNAME>Реле сигнализации</SNAME><POS>n-K{i}</POS><TPL>Rele_Finder4652</TPL><QTY>{valves}</QTY>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+     </OBJ>
+    </REPEAT>
+    <OBJ id="mk">
+     <SNAME>Модуль дискретного ввода/вывода</SNAME><POS>n-A1</POS><TPL>Modul_MK110</TPL><QTY>{valves}</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>network</REF></VIEW>
+    </OBJ>
+    <OBJ id="sa">
+     <SNAME>Головка переключателя</SNAME><POS>n-SA1</POS><TPL>M22_WRK3</TPL>
+     <MARK>M22-WRK3-G</MARK><QTY>{valves}</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+     <OBJS>
+      <OBJ id="adapter"><SNAME>Крепёжный адаптер</SNAME><MARK>M22-A</MARK><UNIT>шт</UNIT><QTY>{valves}</QTY></OBJ>
+      <OBJ id="contact"><SNAME>Контактный элемент</SNAME><MARK>M22-K10</MARK><UNIT>шт</UNIT><QTY>{valves*2}</QTY></OBJ>
+     </OBJS>
+    </OBJ>
+    <REPEAT COUNT="3" INDEX="i">
+     <OBJ id="hl{i}">
+      <SNAME>Арматура сигнальная</SNAME><POS>n-HL{i}</POS><TPL>HL_M22_LC</TPL><QTY>{valves}</QTY>
+      <MARK IF="i&lt;3">M22-LC-G</MARK><NOTE IF="i&lt;3">Зелёная линза</NOTE>
+      <MARK IF="i=3">M22-LC-R</MARK><NOTE IF="i=3">Красная линза</NOTE>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+     </OBJ>
+     <OBJ id="sb{i}">
+      <SNAME IF="i&lt;3">Кнопка управления, зелёная</SNAME><SNAME IF="i=3">Кнопка останова, красная</SNAME>
+      <POS>n-SB{i}</POS><QTY>{valves}</QTY>
+      <TPL IF="i&lt;3">SB_Pusk</TPL><MARK IF="i&lt;3">M22-D-G-X1/K10</MARK>
+      <TPL IF="i=3">SB_Stop</TPL><MARK IF="i=3">M22-D-R-X0/K01</MARK>
+      <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+     </OBJ>
+    </REPEAT>
+   </OBJS>
+  </OBJ>
+  <OBJ id="auma">
+   <SNAME>Электропривод задвижки</SNAME><POS>n</POS><TPL>Privod_Auma</TPL>
+   <QTY>{valves}</QTY><NOTE>См. проект ТМ</NOTE>
+   <OBJS>
+    <OBJ id="motor">
+     <SNAME>Двигатель электропривода</SNAME><POS>n-M</POS><TPL>Motor_AD</TPL>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+    </OBJ>
+   </OBJS>
+   <VIEW><TYPE>схема принципиальная</TYPE><REF>drive</REF></VIEW>
+  </OBJ>
+ </OBJS>
+ <CHAINS>
+  <CHAIN id="cL1" number="L1">
+   <PIN id="q" object="n-QF1" name="1"/>
+   <ROUTE d="M {q.x} 18 V {q.y}"/>
+  </CHAIN>
+  <CHAIN id="cL2" number="L2">
+   <PIN id="q" object="n-QF1" name="3"/>
+   <ROUTE d="M {q.x} 18 V {q.y}"/>
+  </CHAIN>
+  <CHAIN id="cL3" number="L3">
+   <PIN id="q" object="n-QF1" name="5"/>
+   <ROUTE d="M {q.x} 18 V {q.y}"/>
+  </CHAIN>
+  <CHAIN id="cPE" number="PE">
+   <PIN id="pe" object="n-M" name="PE"/>
+   <ROUTE d="M 28 18 V {pe.y} H {pe.x}"/>
+  </CHAIN>
+  <CHAIN id="cLine2" number="n-L2">
+   <PIN id="q" object="n-QF1" name="4"/>
+   <PIN id="k1" object="n-KM1" name="4"/>
+   <PIN id="k2" object="n-KM2" name="4"/>
+   <ROUTE d="M {q.x} {q.y} V {k1.y} M {q.x} 65 H {k2.x} V {k2.y}"/>
+  </CHAIN>
+  <CHAIN id="cLine3" number="n-L3">
+   <PIN id="q" object="n-QF1" name="6"/>
+   <PIN id="k1" object="n-KM1" name="6"/>
+   <PIN id="k2" object="n-KM2" name="2"/>
+   <ROUTE d="M {q.x} {q.y} V {k1.y} M {q.x} 75 H {k2.x} V {k2.y}"/>
+  </CHAIN>
+  <CHAIN id="cU" number="n-U">
+   <PIN id="k1" object="n-KM1" name="1"/>
+   <PIN id="k2" object="n-KM2" name="1"/>
+   <PIN id="motor" object="n-M" name="U"/>
+   <ROUTE d="M {k1.x} {k1.y} V {motor.y} M {k2.x} {k2.y} V 107 H {motor.x}"/>
+  </CHAIN>
+  <CHAIN id="cV" number="n-V">
+   <PIN id="k1" object="n-KM1" name="3"/>
+   <PIN id="k2" object="n-KM2" name="3"/>
+   <PIN id="motor" object="n-M" name="V"/>
+   <ROUTE d="M {k1.x} {k1.y} V {motor.y} M {k2.x} {k2.y} V 115 H {motor.x}"/>
+  </CHAIN>
+  <CHAIN id="cW" number="n-W">
+   <PIN id="k1" object="n-KM1" name="5"/>
+   <PIN id="k2" object="n-KM2" name="5"/>
+   <PIN id="motor" object="n-M" name="W"/>
+   <ROUTE d="M {k1.x} {k1.y} V {motor.y} M {k2.x} {k2.y} V 123 H {motor.x}"/>
+  </CHAIN>
+  <CHAIN id="c1" number="n-1">
+   <PIN id="q" object="n-QF1" name="2"/>
+   <PIN id="k1" object="n-KM1" name="2"/>
+   <PIN id="k2" object="n-KM2" name="6"/>
+   <PIN id="in" object="n-QF2" name="1"/>
+   <PIN id="feed" object="n" name="20"/>
+   <PIN id="s4" object="n" name="16"/>
+   <PIN id="s2" object="n" name="8"/>
+   <PIN id="heat" object="n" name="47"/>
+   <PIN id="s1" object="n" name="4"/>
+   <PIN id="s3" object="n" name="12"/>
+   <ROUTE d="M {q.x} {q.y} V {k1.y} M {q.x} 55 H 173 V {feed.y} H {feed.x} M {in.x} {in.y} H 173 M {k2.x} {k2.y} V {s4.y} H {s4.x} M 229 {s4.y} V {s3.y} H {s3.x} M 229 {s2.y} H {s2.x} M 229 {heat.y} H {heat.x} M 229 {s1.y} H {s1.x}"/>
+  </CHAIN>
+  <CHAIN id="c2" number="n-2">
+   <PIN id="mk" object="n-A1" name="15"/>
+   <PIN id="f" object="n" name="19"/>
+   <ROUTE d="M {mk.x} {mk.y} H {f.x}"/>
+  </CHAIN>
+  <CHAIN id="c3" number="n-3">
+   <PIN id="sa" object="n-SA1" name="14"/>
+   <PIN id="stop" object="n-SB3" name="21"/>
+   <ROUTE d="M {sa.x} {sa.y} H 178 V 123 H 150 V {stop.y} H {stop.x}"/>
+  </CHAIN>
+  <CHAIN id="c4" number="n-4">
+   <PIN id="stop" object="n-SB3" name="22"/>
+   <PIN id="open" object="n-SB1" name="13"/>
+   <PIN id="close" object="n-SB2" name="13"/>
+   <PIN id="h1" object="n-KM1" name="33"/>
+   <PIN id="h2" object="n-KM2" name="33"/>
+   <ROUTE d="M {open.x} {open.y} H 186 V {close.y} H {close.x} M {stop.x} {stop.y} H 186 M 186 {h1.y} H {h1.x} M 186 {h2.y} H {h2.x}"/>
+  </CHAIN>
+  <CHAIN id="c5" number="n-5">
+   <PIN id="mk" object="n-A1" name="19"/>
+   <PIN id="h" object="n-KM1" name="34"/>
+   <PIN id="sb" object="n-SB1" name="14"/>
+   <PIN id="end" object="n" name="5"/>
+   <ROUTE d="M {sb.x} {sb.y} H {end.x} M {mk.x} {mk.y} H 220 V {end.y} M {h.x} {h.y} H 220"/>
+  </CHAIN>
+  <CHAIN id="c6" number="n-6">
+   <PIN id="mk" object="n-A1" name="24"/>
+   <PIN id="h" object="n-KM2" name="34"/>
+   <PIN id="sb" object="n-SB2" name="14"/>
+   <PIN id="end" object="n" name="1"/>
+   <ROUTE d="M {sb.x} {sb.y} H {end.x} M {mk.x} {mk.y} H 220 V {h.y} H {h.x}"/>
+  </CHAIN>
+  <CHAIN id="c7" number="n-7">
+   <PIN id="s2" object="n" name="6"/>
+   <PIN id="s4" object="n" name="13"/>
+   <ROUTE d="M {s2.x} {s2.y} H {s4.x}"/>
+  </CHAIN>
+  <CHAIN id="c8" number="n-8">
+   <PIN id="s2" object="n" name="7"/>
+   <PIN id="s1" object="n" name="3"/>
+   <PIN id="k" object="n-K3" name="A1"/>
+   <PIN id="h" object="n-HL3" name="X1"/>
+   <ROUTE d="M {s2.x} {s2.y} H 257 V {s1.y} H {s1.x} M 257 {k.y} H {k.x} M 329 {k.y} V {h.y} H {h.x}"/>
+  </CHAIN>
+  <CHAIN id="c9" number="n-9">
+   <PIN id="s1" object="n" name="2"/>
+   <PIN id="s3" object="n" name="9"/>
+   <ROUTE d="M {s1.x} {s1.y} H {s3.x}"/>
+  </CHAIN>
+  <CHAIN id="c10" number="n-10">
+   <PIN id="s" object="n" name="15"/>
+   <PIN id="k" object="n-K1" name="A1"/>
+   <PIN id="h" object="n-HL1" name="X1"/>
+   <ROUTE d="M {s.x} {s.y} H {k.x} M 329 {k.y} V {h.y} H {h.x}"/>
+  </CHAIN>
+  <CHAIN id="c11" number="n-11">
+   <PIN id="s" object="n" name="14"/>
+   <PIN id="lock" object="n-KM2" name="21"/>
+   <ROUTE d="M {s.x} {s.y} H {lock.x}"/>
+  </CHAIN>
+  <CHAIN id="c12" number="n-12">
+   <PIN id="s" object="n" name="10"/>
+   <PIN id="lock" object="n-KM1" name="21"/>
+   <ROUTE d="M {s.x} {s.y} H {lock.x}"/>
+  </CHAIN>
+  <CHAIN id="c13" number="n-13">
+   <PIN id="s" object="n" name="11"/>
+   <PIN id="k" object="n-K2" name="A1"/>
+   <PIN id="h" object="n-HL2" name="X1"/>
+   <ROUTE d="M {s.x} {s.y} H {k.x} M 329 {k.y} V {h.y} H {h.x}"/>
+  </CHAIN>
+  <CHAIN id="c14" number="n-14">
+   <PIN id="lock" object="n-KM2" name="22"/>
+   <PIN id="coil" object="n-KM1" name="A1"/>
+   <ROUTE d="M {lock.x} {lock.y} H {coil.x}"/>
+  </CHAIN>
+  <CHAIN id="c15" number="n-15">
+   <PIN id="lock" object="n-KM1" name="22"/>
+   <PIN id="coil" object="n-KM2" name="A1"/>
+   <ROUTE d="M {lock.x} {lock.y} H {coil.x}"/>
+  </CHAIN>
+  <CHAIN id="c16" number="n-16">
+   <PIN id="mk" object="n-A1" name="16"/>
+   <PIN id="sa1" object="n-SA1" name="13"/>
+   <PIN id="sa2" object="n-SA1" name="23"/>
+   <ROUTE d="M {mk.x} {mk.y} H {sa2.x} M 142 {mk.y} V {sa1.y} H {sa1.x}"/>
+  </CHAIN>
+  <CHAIN id="c17" number="n-17">
+   <PIN id="a" object="n-A1" name="18"/>
+   <PIN id="b" object="n-A1" name="23"/>
+   <PIN id="sa" object="n-SA1" name="24"/>
+   <ROUTE d="M {a.x} {a.y} H 178 V {sa.y} H {sa.x} M 140 {a.y} V {b.y} H {b.x}"/>
+  </CHAIN>
+  <CHAIN id="c18" number="n-18">
+   <PIN id="mk" object="n-A1" name="3"/>
+   <PIN id="k1" object="n-K1" name="11"/>
+   <PIN id="k2" object="n-K2" name="11"/>
+   <PIN id="k3" object="n-K3" name="11"/>
+   <PIN id="sa" object="n-SA1" name="33"/>
+   <ROUTE d="M {mk.x} {mk.y} H 63 V {sa.y} H {sa.x} M 63 {k1.y} H {k1.x} M 63 {k2.y} H {k2.x} M 63 {k3.y} H {k3.x}"/>
+  </CHAIN>
+  <CHAIN id="c19" number="n-19">
+   <PIN id="k" object="n-K1" name="14"/>
+   <PIN id="mk" object="n-A1" name="5"/>
+   <ROUTE d="M {k.x} {k.y} H {mk.x}"/>
+  </CHAIN>
+  <CHAIN id="c20" number="n-20">
+   <PIN id="k" object="n-K2" name="14"/>
+   <PIN id="mk" object="n-A1" name="7"/>
+   <ROUTE d="M {k.x} {k.y} H {mk.x}"/>
+  </CHAIN>
+  <CHAIN id="c21" number="n-21">
+   <PIN id="k" object="n-K3" name="14"/>
+   <PIN id="mk" object="n-A1" name="9"/>
+   <ROUTE d="M {k.x} {k.y} H {mk.x}"/>
+  </CHAIN>
+  <CHAIN id="c22" number="n-22">
+   <PIN id="sa" object="n-SA1" name="34"/>
+   <PIN id="mk" object="n-A1" name="11"/>
+   <ROUTE d="M {sa.x} {sa.y} H {mk.x}"/>
+  </CHAIN>
+  <CHAIN id="c23" number="n-23">
+   <PIN id="mk" object="n-A1" name="1"/>
+   <PIN id="q" object="n-QF2" name="2"/>
+   <ROUTE d="M {mk.x} {mk.y} H {q.x}"/>
+  </CHAIN>
+  <CHAIN id="cPlus" number="n-24V">
+   <PIN id="p" object="n-A1" name="4"/>
+   <PIN id="i1" object="n-A1" name="6"/>
+   <PIN id="i2" object="n-A1" name="8"/>
+   <PIN id="i3" object="n-A1" name="10"/>
+   <PIN id="i4" object="n-A1" name="12"/>
+   <ROUTE d="M {p.x} {p.y} H 105 V {i4.y} H {i4.x} M 105 {i1.y} H {i1.x} M 105 {i2.y} H {i2.x} M 105 {i3.y} H {i3.x}"/>
+  </CHAIN>
+  <CHAIN id="cN" number="N">
+   <PIN id="mk" object="n-A1" name="2"/>
+   <PIN id="h1" object="n-HL1" name="X2"/>
+   <PIN id="k1" object="n-K1" name="A2"/>
+   <PIN id="km1" object="n-KM1" name="A2"/>
+   <PIN id="h3" object="n-HL3" name="X2"/>
+   <PIN id="k3" object="n-K3" name="A2"/>
+   <PIN id="heat" object="n" name="48"/>
+   <PIN id="km2" object="n-KM2" name="A2"/>
+   <PIN id="k2" object="n-K2" name="A2"/>
+   <PIN id="h2" object="n-HL2" name="X2"/>
+   <ROUTE d="M 360 17 V {mk.y} H {mk.x} M {h1.x} {h1.y} H 360 M {k1.x} {k1.y} H 360 M {km1.x} {km1.y} H 360 M {h3.x} {h3.y} H 360 M {k3.x} {k3.y} H 360 M {heat.x} {heat.y} H 360 M {km2.x} {km2.y} H 360 M {k2.x} {k2.y} H 360 M {h2.x} {h2.y} H 360"/>
+  </CHAIN>
+  <CHAIN id="busA" number="RS485-A">
+   <PIN id="a" object="n-A1" name="14"/>
+   <ROUTE d="M 30 74 H {36+38*valves}"/>
+   <REPEAT COUNT="{valves}" INDEX="v"><ROUTE d="M {36+38*v} 67 V 74"/></REPEAT>
+  </CHAIN>
+  <CHAIN id="busB" number="RS485-B">
+   <PIN id="b" object="n-A1" name="13"/>
+   <ROUTE d="M 30 84 H {48+38*valves}"/>
+   <REPEAT COUNT="{valves}" INDEX="v"><ROUTE d="M {48+38*v} 67 V 84"/></REPEAT>
+  </CHAIN>
+ </CHAINS>
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT id="drive" CUSTOM_TABLE="true">
+     <SNAME IF="valves=1">Задвижка SV1. Схема электрическая принципиальная</SNAME>
+     <SNAME IF="valves&gt;1">Задвижки SV1…SV{valves}. Схема электрическая принципиальная</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <!-- Лист 17. Слева привод и ввод, в центре управление, справа катушки и сигнализация. -->
+      <ObjView Name="qf1" transform="translate(40 51)"/>
+      <ObjView Name="motor" transform="translate(50 132)"/>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <text x="28" y="16">{chain_cPE}</text>
+       <text x="40" y="16">{chain_cL1}</text><text x="50" y="16">{chain_cL2}</text><text x="60" y="16">{chain_cL3}</text>
+      </g>
+      <ChainPath ref="cPE" index="1"/>
+      <REPEAT COUNT="3" INDEX="p"><ChainPath ref="cL{p}" index="1"/></REPEAT>
+      <ChainPath ref="cLine2" index="1"/><ChainPath ref="cLine3" index="1"/>
+      <ChainPath ref="cU" index="1"/><ChainPath ref="cV" index="1"/><ChainPath ref="cW" index="1"/>
+      <ObjView Name="mk" tip="SPC" transform="translate(110 69)"/>
+      <ObjView Name="qf2" tip="SPC" transform="translate(146 76)">
+       <Pr bid="orientation" transform="translate(0 0)"/><Pr bid="pin1" cx="15" cy="0"/>
+       <Pr bid="in"> </Pr><Pr bid="out"> </Pr>
+      </ObjView>
+      <ObjView Name="sa" tip="SPC" transform="translate(149 142)">
+       <Pr bid="feedback" transform="translate(-76 70)"/>
+      </ObjView>
+      <ObjView Name="sb1" transform="translate(195 65)"/>
+      <ObjView Name="sb3" transform="translate(157 116)"/>
+      <ObjView Name="sb2" transform="translate(195 170)"/>
+      <ObjView Name="auma" tip="SPC" transform="translate(236 65)">
+       <Pr bid="thermal" transform="translate(-90 23)"/>
+      </ObjView>
+      <ObjView Name="km1" tip="SPC" transform="translate(336 65)">
+       <Pr bid="power" transform="translate(-296 34)"/>
+       <Pr bid="hold" transform="translate(-141 15)"/>
+       <Pr bid="lock" transform="translate(-33 105)"/>
+      </ObjView>
+      <ObjView Name="km2" tip="SPC" transform="translate(336 170)">
+       <Pr bid="power" transform="translate(-256 -71)"/>
+       <Pr bid="hold" transform="translate(-141 -20)"/>
+       <Pr bid="lock" transform="translate(-33 -105)"/>
+      </ObjView>
+      <ObjView Name="k1" transform="translate(336 45)"><Pr bid="contact" transform="translate(-268 122)"/></ObjView>
+      <ObjView Name="k2" transform="translate(336 190)"><Pr bid="contact" transform="translate(-268 -11)"/></ObjView>
+      <ObjView Name="k3" transform="translate(336 113)"><Pr bid="contact" transform="translate(-268 78)"/></ObjView>
+      <ObjView Name="hl1" transform="translate(336 26)"/>
+      <ObjView Name="hl2" transform="translate(336 210)"/>
+      <ObjView Name="hl3" transform="translate(336 94)"/>
+      <REPEAT COUNT="23" INDEX="c"><ChainPath ref="c{c}" index="1"/></REPEAT>
+      <ChainPath ref="cPlus" index="1"/>
+      <ChainPath ref="cN" index="1"/>
+      <!-- Ветвления. Пересечения без соединения, углы и последний отвод без точек. -->
+      <circle cx="40" cy="55" r="0.5"/>
+      <circle cx="100" cy="55" r="0.5"/>
+      <circle cx="50" cy="65" r="0.5"/>
+      <circle cx="60" cy="75" r="0.5"/>
+      <circle cx="40" cy="107" r="0.5"/>
+      <circle cx="50" cy="115" r="0.5"/>
+      <circle cx="60" cy="123" r="0.5"/>
+      <circle cx="173" cy="76" r="0.5"/>
+      <circle cx="229" cy="45" r="0.5"/>
+      <circle cx="229" cy="75" r="0.5"/>
+      <circle cx="229" cy="130" r="0.5"/>
+      <circle cx="229" cy="160" r="0.5"/>
+      <circle cx="142" cy="160" r="0.5"/>
+      <circle cx="140" cy="171" r="0.5"/>
+      <circle cx="186" cy="80" r="0.5"/>
+      <circle cx="186" cy="116" r="0.5"/>
+      <circle cx="186" cy="150" r="0.5"/>
+      <circle cx="220" cy="65" r="0.5"/>
+      <circle cx="220" cy="80" r="0.5"/>
+      <circle cx="220" cy="170" r="0.5"/>
+      <circle cx="329" cy="45" r="0.5"/>
+      <circle cx="329" cy="113" r="0.5"/>
+      <circle cx="329" cy="190" r="0.5"/>
+      <circle cx="257" cy="113" r="0.5"/>
+      <circle cx="105" cy="115" r="0.5"/>
+      <circle cx="105" cy="120" r="0.5"/>
+      <circle cx="105" cy="125" r="0.5"/>
+      <circle cx="63" cy="167" r="0.5"/>
+      <circle cx="63" cy="179" r="0.5"/>
+      <circle cx="63" cy="191" r="0.5"/>
+      <circle cx="360" cy="26" r="0.5"/>
+      <circle cx="360" cy="45" r="0.5"/>
+      <circle cx="360" cy="65" r="0.5"/>
+      <circle cx="360" cy="94" r="0.5"/>
+      <circle cx="360" cy="113" r="0.5"/>
+      <circle cx="360" cy="130" r="0.5"/>
+      <circle cx="360" cy="170" r="0.5"/>
+      <circle cx="360" cy="190" r="0.5"/>
+      <circle cx="360" cy="210" r="0.5"/>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="360" y="14" font-size="5.11">{chain_cN}</text>
+       <text x="124" y="53">{chain_c1}</text>
+       <text x="140" y="86">{chain_c2}</text>
+       <text x="154" y="114">{chain_c3}</text>
+       <text x="190" y="63">{chain_c4}</text>
+       <text x="219" y="63">{chain_c5}</text>
+       <text x="215" y="168">{chain_c6}</text>
+       <text x="260" y="63">{chain_c7}</text>
+       <text x="270" y="111">{chain_c8}</text>
+       <text x="260" y="168">{chain_c9}</text>
+       <text x="294" y="43">{chain_c10}</text>
+       <text x="294" y="63">{chain_c11}</text>
+       <text x="294" y="168">{chain_c12}</text>
+       <text x="294" y="188">{chain_c13}</text>
+       <text x="326" y="63">{chain_c14}</text>
+       <text x="326" y="168">{chain_c15}</text>
+       <text x="150" y="158">{chain_c16}</text>
+       <text x="150" y="169">{chain_c17}</text>
+       <text x="95" y="151">{chain_c18}</text>
+       <text x="96" y="165">{chain_c19}</text>
+       <text x="96" y="177">{chain_c20}</text>
+       <text x="96" y="189">{chain_c21}</text>
+       <text x="104" y="210">{chain_c22}</text>
+       <text x="140" y="74">{chain_c23}</text>
+      </g>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <path d="M 370 17 H 410 V 214 H 370 Z M 370 55 H 410 M 370 78 H 410 M 370 108 H 410
+                M 370 122 H 410 M 370 157 H 410 M 370 180 H 410" fill="none" stroke="#000000" stroke-width="0.2"/>
+       <text x="390" y="34">Сигнализация</text><text x="390" y="40">«Открыто»</text>
+       <text x="390" y="65">Цепи открытия</text><text x="390" y="71">задвижки</text>
+       <text x="390" y="88">Автоматическое</text><text x="390" y="94">управление</text><text x="390" y="100">открытием</text>
+       <text x="390" y="114">Сигнализация</text><text x="390" y="120">аварии задвижки</text>
+       <text x="390" y="136">Автоматическое</text><text x="390" y="142">управление</text><text x="390" y="148">закрытием</text>
+       <text x="390" y="167">Цепи закрытия</text><text x="390" y="173">задвижки</text>
+       <text x="390" y="195">Сигнализация</text><text x="390" y="201">«Закрыто»</text>
+      </g>
+      <Bl Name="Диаграмма Auma" transform="translate(37 232)"/>
+      <g class="text" font-size="3.65">
+       <text x="230" y="223" IF="valves=1">1. Индекс n соответствует позиции задвижки SV1.</text>
+       <text x="230" y="223" IF="valves&gt;1">1. Вместо n подставляют позицию задвижки от SV1 до SV{valves}.</text>
+       <text x="230" y="230">2. Перечень элементов на листе 2 составлен на весь узел. Сеть RS-485 см. на листе 3.</text>
+      </g>
+     </svg>
+    </SHT>
+    <SHT id="list">
+     <SNAME IF="valves=1">Задвижка SV1. Схема электрическая принципиальная</SNAME>
+     <SNAME IF="valves&gt;1">Задвижки SV1…SV{valves}. Схема электрическая принципиальная</SNAME>
+     <TYPE>перечень элементов</TYPE><FMT>A4</FMT>
+     <svg tip="SP" viewBox="0 0 210 297">
+      <!-- Лист 18. Каждая пара KM1, KM2 входит в один реверсивный пускатель. -->
+      <g data-corner-spec="true" class="text" font-size="3.65">
+       <path d="M 20 5 H 205 V 165 H 20 Z M 40 5 V 165 M 150 5 V 165 M 165 5 V 165"
+             fill="none" stroke="#000000" stroke-width="0.2"/>
+       <REPEAT COUNT="18" INDEX="r">
+        <path d="M 20 {13+8*r} H 205" stroke="#000000" stroke-width="0.2" fill="none"/>
+       </REPEAT>
+       <g text-anchor="middle" font-size="5.11">
+        <text x="30" y="12">Поз.</text><text x="30" y="18">обозн.</text>
+        <text x="95" y="15">Наименование</text><text x="157.5" y="15">Кол.</text><text x="185" y="15">Примечание</text>
+        <text x="95" y="27">Щит ЩСА-2</text>
+        <text x="95" y="151">По месту</text>
+       </g>
+       <path d="M 84 28 H 106 M 86 152 H 104" fill="none" stroke="#000000" stroke-width="0.2"/>
+       <g transform="translate(0 34.3)">
+        <text x="30" y="0" text-anchor="middle">n-QF1</text>
+        <ObjView Name="qf1" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+        <text x="185" y="0" text-anchor="middle">См. проект ЭО</text>
+       </g>
+       <g transform="translate(0 42.3)">
+        <text x="30" y="-1.7" text-anchor="middle">n-KM1,</text><text x="30" y="1.7" text-anchor="middle">n-KM2</text>
+        <ObjView Name="km1" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+        <text x="185" y="0" text-anchor="middle">См. проект ЭО</text>
+       </g>
+       <g transform="translate(0 50.3)">
+        <text x="30" y="0" text-anchor="middle">n-QF2</text>
+        <ObjView Name="qf2" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+       </g>
+       <g transform="translate(0 58.3)">
+        <text x="30" y="0" text-anchor="middle">n-K1…3</text>
+        <ObjView Name="k1" field="SNAME" x="41.5" y="0">{SNAME} Finder {MARK} {PRM}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves*3}</text>
+       </g>
+       <g transform="translate(0 66.3)">
+        <text x="30" y="0" text-anchor="middle">n-A1</text>
+        <ObjView Name="mk" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+       </g>
+       <g transform="translate(0 74.3)">
+        <text x="30" y="0" text-anchor="middle">n-SA1</text>
+        <ObjView Name="sa" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+       </g>
+       <g transform="translate(0 82.3)">
+        <text x="41.5" y="0">Крепёжный адаптер M22-A</text>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+       </g>
+       <g transform="translate(0 90.3)">
+        <text x="41.5" y="0">Контактный элемент M22-K10</text>
+        <text x="157.5" y="0" text-anchor="middle">{valves*2}</text>
+       </g>
+       <g transform="translate(0 98.3)">
+        <text x="30" y="0" text-anchor="middle">n-HL1,2</text>
+        <ObjView Name="hl1" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves*2}</text>
+        <text x="185" y="0" text-anchor="middle">Зелёная линза</text>
+       </g>
+       <g transform="translate(0 106.3)">
+        <text x="30" y="0" text-anchor="middle">n-HL3</text>
+        <ObjView Name="hl3" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+        <text x="185" y="0" text-anchor="middle">Красная линза</text>
+       </g>
+       <g transform="translate(0 114.3)">
+        <text x="30" y="0" text-anchor="middle">n-SB1,2</text>
+        <ObjView Name="sb1" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves*2}</text>
+       </g>
+       <g transform="translate(0 122.3)">
+        <text x="30" y="0" text-anchor="middle">n-SB3</text>
+        <ObjView Name="sb3" field="SNAME" x="41.5" y="0">{SNAME} {MARK}</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+       </g>
+       <g transform="translate(0 162.3)">
+        <text x="30" y="-1.7" text-anchor="middle">n-S1…S4,</text><text x="30" y="1.7" text-anchor="middle">F1, R1, M</text>
+        <ObjView Name="auma" field="SNAME" x="41.5" y="0">{SNAME} Auma</ObjView>
+        <text x="157.5" y="0" text-anchor="middle">{valves}</text>
+        <text x="185" y="0" text-anchor="middle">См. проект ТМ</text>
+       </g>
+      </g>
+     </svg>
+    </SHT>
+    <SHT id="network">
+     <SNAME>Задвижки. Схема принципиальная сети RS-485</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <!-- Фрагмент листа 11. Остальные ветви сети и ведущая панель за границей узла. -->
+      <g class="text" font-size="5.11">
+       <text x="30" y="25">Щит ЩСА-2. Общая линия RS-485</text>
+       <text x="30" y="46" font-size="3.65">От СПК110</text>
+       <text x="30" y="53" font-size="3.65">A1</text>
+       <text x="30" y="72" font-size="3.65">{chain_busA}</text>
+       <text x="30" y="82" font-size="3.65">{chain_busB}</text>
+      </g>
+      <ChainPath ref="busA" index="1"/><ChainPath ref="busB" index="1"/>
+      <REPEAT COUNT="{valves}" INDEX="v">
+       <ObjView Name="mk" tip="SV" transform="translate({30+v*38} 39)">
+        <Pr bid="netpos">SV{v}-A1</Pr>
+       </ObjView>
+       <ChainPath ref="busA" index="{v+1}"/><ChainPath ref="busB" index="{v+1}"/>
+       <g IF="v_index&gt;0">
+        <circle cx="{36+38*v_index}" cy="74" r="0.5"/>
+        <circle cx="{48+38*v_index}" cy="84" r="0.5"/>
+       </g>
+      </REPEAT>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="30" y="108" font-size="5.11" text-anchor="start">Соответствие позиций и цепей принципиальной схеме на листе 1</text>
+       <path d="M 30 115 H 214 V {125+10*valves} H 30 Z M 30 125 H 214 M 60 115 V {125+10*valves}
+                M 97 115 V {125+10*valves} M 164 115 V {125+10*valves} M 189 115 V {125+10*valves}"
+             fill="none" stroke="#000000" stroke-width="0.2"/>
+       <text x="45" y="121">Задвижка n</text><text x="78.5" y="121">Модуль n-A1</text>
+       <text x="130.5" y="121">Цепи n-1…n-23</text><text x="176.5" y="121">A</text><text x="201.5" y="121">B</text>
+       <REPEAT COUNT="{valves}" INDEX="v">
+        <g transform="translate(0 {115+10*v})">
+         <path d="M 30 0 H 214" IF="v!=1" fill="none" stroke="#000000" stroke-width="0.2"/>
+         <text x="45" y="6">SV{v}</text><text x="78.5" y="6">SV{v}-A1</text>
+         <text x="130.5" y="6">SV{v}-1…SV{v}-23</text>
+         <text x="176.5" y="6">14</text><text x="201.5" y="6">13</text>
+        </g>
+       </REPEAT>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE><SNAME>Спецификация оборудования, изделий и материалов</SNAME>
+   <TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Аппаратура щита ЩСА-2</SNAME>
+     <OBJS>
+      <OBJ><REF>qf1</REF></OBJ>
+      <OBJ><REF>km1</REF><POS>n-KM1, n-KM2</POS></OBJ>
+      <OBJ><REF>qf2</REF></OBJ>
+      <OBJ><REF>k1</REF></OBJ><OBJ><REF>k2</REF></OBJ><OBJ><REF>k3</REF></OBJ>
+      <OBJ><REF>mk</REF></OBJ>
+      <OBJ><REF>sa</REF></OBJ>
+      <OBJ><REF>adapter</REF></OBJ><OBJ><REF>contact</REF></OBJ>
+      <OBJ><REF>hl1</REF></OBJ><OBJ><REF>hl2</REF></OBJ><OBJ><REF>hl3</REF></OBJ>
+      <OBJ><REF>sb1</REF></OBJ><OBJ><REF>sb2</REF></OBJ><OBJ><REF>sb3</REF></OBJ>
+     </OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>2. Оборудование по месту</SNAME>
+     <OBJS><OBJ><REF>auma</REF><POS>n-S1…S4, F1, R1, M</POS></OBJ></OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>

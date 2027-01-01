@@ -1,0 +1,37 @@
+<El Name="Блок питания Delta DRC-24V30W1AZ">
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Блок питания 24 В, 30 Вт</SNAME>
+ <MARK>DRC-24V30W1AZ</MARK>
+ <MAKER>Delta</MAKER>
+ <UNIT>шт</UNIT>
+ <var id="POS" name="Позиционное обозначение" type="s" default="БП1"/>
+ <PIN>L</PIN><PIN>N</PIN><PIN>+</PIN><PIN>-</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 27 33">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="25" height="25"/>
+   <Pr bid="2" x="18.5" y="-2">{POS}</Pr>
+   <Pr bid="3" x="12.5" y="13.7">DRC-24V30W1AZ</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(7.5 0)">
+   <Pr bid="1" y="0" height="10"/>
+   <Pr bid="2" y="6.2" transform="rotate(-90 2.5 5)">L</Pr>
+   <Pr bid="4" cx="2.5" cy="0" PIN="L"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(12.5 0)">
+   <Pr bid="1" y="0" height="10"/>
+   <Pr bid="2" y="6.2" transform="rotate(-90 2.5 5)">N</Pr>
+   <Pr bid="4" cx="2.5" cy="0" PIN="N"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(7.5 15)">
+   <Pr bid="1" y="0" height="10"/>
+   <Pr bid="2" y="6.2" transform="rotate(-90 2.5 5)">+</Pr>
+   <Pr bid="4" cx="2.5" cy="10" PIN="+"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(12.5 15)">
+   <Pr bid="1" y="0" height="10"/>
+   <Pr bid="2" y="6.2" transform="rotate(-90 2.5 5)">−</Pr>
+   <Pr bid="4" cx="2.5" cy="10" PIN="-"/>
+  </Bl>
+ </svg>
+</El>

@@ -19,5 +19,50 @@
   <Bl Name="R1"></Bl>
  </g>
 </svg>
-
+ <!-- Разнесённое изображение для схемы задвижек. -->
+ <svg tip="SPC" viewBox="-6 -36 84 164" xmlns="http://www.w3.org/2000/svg">
+  <Bl0 Name="Font"/>
+  <g transform="translate(0 105)">
+   <rect x="-3" y="-16" width="21" height="23" stroke="#000000" stroke-width="0.2" fill="none" stroke-dasharray="3 1"/>
+   <Bl Name="Концевые выключатели Auma"><Pr bid="1">1</Pr><Pr bid="prefix">{POS}-</Pr></Bl>
+   <circle cx="0" cy="-10" r="0" PIN="4"/>
+   <circle cx="15" cy="-10" r="0" PIN="3"/>
+   <circle cx="0" cy="0" r="0" PIN="1"/>
+   <circle cx="15" cy="0" r="0" PIN="2"/>
+  </g>
+  <g transform="translate(0 0)">
+   <rect x="-3" y="-6" width="21" height="22" stroke="#000000" stroke-width="0.2" fill="none" stroke-dasharray="3 1"/>
+   <Bl Name="Концевые выключатели Auma"><Pr bid="1">2</Pr><Pr bid="prefix">{POS}-</Pr></Bl>
+   <circle cx="0" cy="0" r="0" PIN="5"/>
+   <circle cx="15" cy="0" r="0" PIN="6"/>
+   <circle cx="0" cy="10" r="0" PIN="8"/>
+   <circle cx="15" cy="10" r="0" PIN="7"/>
+  </g>
+  <g transform="translate(34 105)">
+   <rect x="-3" y="-6" width="21" height="32" stroke="#000000" stroke-width="0.2" fill="none" stroke-dasharray="3 1"/>
+   <Bl Name="Концевые выключатели Auma"><Pr bid="1">3</Pr><Pr bid="prefix">{POS}-</Pr></Bl>
+   <circle cx="0" cy="0" r="0" PIN="9"/>
+   <circle cx="15" cy="0" r="0" PIN="10"/>
+   <circle cx="0" cy="20" r="0" PIN="12"/>
+   <circle cx="15" cy="20" r="0" PIN="11"/>
+  </g>
+  <g transform="translate(34 0)">
+   <rect x="-3" y="-26" width="21" height="33" stroke="#000000" stroke-width="0.2" fill="none" stroke-dasharray="3 1"/>
+   <Bl Name="Концевые выключатели Auma"><Pr bid="1">4</Pr><Pr bid="prefix">{POS}-</Pr></Bl>
+   <circle cx="0" cy="-20" r="0" PIN="16"/>
+   <circle cx="15" cy="-20" r="0" PIN="15"/>
+   <circle cx="0" cy="0" r="0" PIN="13"/>
+   <circle cx="15" cy="0" r="0" PIN="14"/>
+  </g>
+  <g id="thermal" transform="translate(60 0)">
+   <Bl Name="Концевые выключатели Auma"><Pr bid="1">F1</Pr><Pr bid="prefix">{POS}-</Pr></Bl>
+   <circle cx="0" cy="0" r="0" PIN="19"/><circle cx="15" cy="0" r="0" PIN="20"/>
+  </g>
+  <g id="heater" transform="translate(31 65)">
+   <Bl Name="R1"><Pr bid="caption" font-size="5.11" y="-4">{POS}-R1</Pr></Bl>
+   <Bl Name="XT1"><Pr bid="2">47</Pr></Bl>
+   <Bl Name="XT1" transform="translate(20 0)"><Pr bid="2">48</Pr></Bl>
+   <circle cx="0" cy="0" r="0" PIN="47"/><circle cx="20" cy="0" r="0" PIN="48"/>
+  </g>
+ </svg>
 </El>

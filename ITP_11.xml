@@ -1,0 +1,28 @@
+<El Name="Индикатор токовой петли 4–20 мА ОВЕН ИТП-11">
+ <TYPE>прибор</TYPE>
+ <SNAME>Индикатор токовой петли 4–20 мА</SNAME>
+ <FAMILY>ИТП-11</FAMILY>
+ <MARK>ИТП-11</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/itp</SOURCE>
+ <ALIAS>ИТП11</ALIAS>
+ <!-- Рисунок 5 руководства ИТП-11. Вывод 1 положительный, вывод 2 отрицательный. -->
+ <PIN>1</PIN><PIN>2</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="ИТП"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 18.7 26.3">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="16.7" height="18.3"/>
+   <Pr bid="2" x="0" y="-1.5" text-anchor="start">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.7 6.7)">
+   <Pr bid="2">−</Pr>
+   <Pr bid="4" cx="5" PIN="2"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.7 11.7)">
+   <Pr bid="2">+</Pr>
+   <Pr bid="4" cx="5" PIN="1"/>
+  </Bl>
+ </svg>
+</El>

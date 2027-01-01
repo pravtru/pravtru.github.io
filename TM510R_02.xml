@@ -1,0 +1,44 @@
+<El Name="Манометр с электроконтактной приставкой РОСМА ТМ-510Р.02">
+ <TYPE>прибор</TYPE>
+ <SNAME>Манометр электроконтактный, исп. II (ОР)</SNAME>
+ <MARK>ТМ-510Р.02 (0–0,6 МПа) М20х1,5 1,5 IP54</MARK>
+ <MAKER>РОСМА</MAKER>
+ <UNIT>шт</UNIT>
+ <PIN>1</PIN><PIN>2</PIN><PIN>4</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="7-ДД"/>
+ <var id="MARK" name="Предел измерений" type="e" default="ТМ-510Р.02 (0–0,6 МПа) М20х1,5 1,5 IP54">
+  <opt value="ТМ-510Р.02 (0–0,6 МПа) М20х1,5 1,5 IP54" name="0–0,6 МПа"/>
+  <opt value="ТМ-510Р.02 (0–1,0 МПа) М20х1,5 1,5 IP54" name="0–1,0 МПа"/>
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-5 -11 25 19">
+  <Bl0 Name="Font"/>
+  <rect x="-4" y="-3.8" width="23" height="10.5" stroke-dasharray="3 1" stroke-width="0.2" stroke="#000000" fill="none"/>
+  <Bl Name="NC">
+   <Pr bid="2" y="-5.1">{POS}</Pr><Pr bid="3">1</Pr><Pr bid="4">2</Pr>
+  </Bl>
+  <circle cx="-1" cy="0" r="0" PIN="1"/>
+  <circle cx="16" cy="0" r="0" PIN="2"/>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -1 22 58">
+  <Bl0 Name="Font"/>
+  <!-- Отборное устройство давления с запорным клапаном. -->
+  <path d="M 7 0 H 13 M 10 0 V 5 M 10 13 V 26 M 6 3.5 H 14 V 15.5 H 6 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <Bl Name="Vlv" transform="translate(10 9) rotate(90)"/>
+  <Bl Name="Dev" transform="translate(0 26)">
+   <Pr bid="1" width="20" height="15"/>
+   <Pr bid="2" display="none"/>
+   <Pr bid="3" x="10" y="6.25">ТМ-510Р.02</Pr>
+  </Bl>
+  <path d="M 0 36 H 20 M 5 36 V 41 M 10 36 V 41 M 15 36 V 41 M 2.5 41 V 56 M 7.5 41 V 56 M 17.5 41 V 56" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <g class="text" font-size="3.65" text-anchor="middle">
+   <text x="2.5" y="39.7">1</text><text x="7.5" y="39.7">2</text>
+   <text x="12.5" y="39.7">3</text><text x="17.5" y="39.7">4</text>
+   <text transform="translate(1.7 48.5) rotate(-90)">{LNK_1}</text>
+   <text transform="translate(6.7 48.5) rotate(-90)">{LNK_2}</text>
+   <text transform="translate(16.7 48.5) rotate(-90)">{LNK_4}</text>
+  </g>
+  <circle cx="2.5" cy="56" r="0" PIN="1"/>
+  <circle cx="7.5" cy="56" r="0" PIN="2"/>
+  <circle cx="17.5" cy="56" r="0" PIN="4"/>
+ </svg>
+</El>

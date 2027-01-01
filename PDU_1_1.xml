@@ -1,0 +1,45 @@
+<El Name="Поплавковый датчик уровня ОВЕН ПДУ-1.1">
+ <TYPE>прибор</TYPE>
+ <SNAME>Поплавковый датчик уровня</SNAME>
+ <FAMILY>ПДУ</FAMILY>
+ <MARK>ПДУ-1.1</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/datchiki_urovnya_poplavkovie_pdu</SOURCE>
+ <PRM>один уровень, нормально разомкнутый контакт, кабельный вывод</PRM>
+ <FUNC>LS</FUNC>
+ <!-- Логические концы контакта. Номера цепей на жилах задаёт проект. -->
+ <PIN>1</PIN><PIN>2</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="ДУ1"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA">
+   <Pr bid="2">LS</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-5 -10 25 16">
+  <Bl0 Name="Font"/>
+  <rect x="-4" y="-8.5" width="23" height="13.5" fill="none" stroke="#000000" stroke-width="0.2" stroke-dasharray="3 2"/>
+  <Bl Name="NO">
+   <Pr bid="2" y="-4.5">{POS}</Pr>
+   <Pr bid="3" display="none"/><Pr bid="4" display="none"/>
+  </Bl>
+  <circle cx="-1" cy="0" r="0" PIN="1"/>
+  <circle cx="16" cy="0" r="0" PIN="2"/>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -1 24 26">
+  <Bl0 Name="Font"/>
+  <rect x="0" y="0" width="22" height="13.5" fill="none" stroke="#000000" stroke-width="0.4"/>
+  <path d="M 3.5 9.5 V 23.5 M 18.5 9.5 V 23.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <Bl Name="NO" transform="translate(3.5 8.5)">
+   <Pr bid="2" display="none"/><Pr bid="3" display="none"/><Pr bid="4" display="none"/>
+  </Bl>
+  <g class="text" font-size="3.65" text-anchor="middle">
+   <text transform="translate(2.7 18.5) rotate(-90)">{LNK_1}</text>
+   <text transform="translate(17.7 18.5) rotate(-90)">{LNK_2}</text>
+  </g>
+  <circle cx="3.5" cy="23.5" r="0" PIN="1"/>
+  <circle cx="18.5" cy="23.5" r="0" PIN="2"/>
+ </svg>
+</El>

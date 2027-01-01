@@ -1,0 +1,354 @@
+<El Name="Программируемый логический контроллер ОВЕН ПЛК110-220.30.Р-L [М02]">
+ <TYPE>прибор</TYPE>
+ <FAMILY>ПЛК110 [М02]</FAMILY>
+ <SNAME>Программируемый логический контроллер</SNAME>
+ <MARK>ПЛК110-220.30.Р-L</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>ПЛК110-220.30.Р-L(M02)</ALIAS>
+ <SOURCE>https://owen.ru/product/plk110_m02</SOURCE>
+ <PROTOCOL name="Modbus RTU / ASCII / TCP" interface="RS-485, Ethernet" source="https://owen.ru/product/plk110_m02/specifications">
+  <NOTE name="Применимость">Роли портов и адреса переменных определяются прикладным проектом. Для сверки используйте конфигурацию устройства и таблицу переменных проекта.</NOTE>
+ </PROTOCOL>
+ <PARAMETERS source="https://owen.ru/product/plk110_m02/specifications">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485, Ethernet" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus RTU / ASCII / TCP" default="—" access="—"/>
+  </GROUP>
+ </PARAMETERS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*"/>
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По схеме подключения"/>
+  <opt value="standard" name="Обычная"/>
+  <opt value="compact" name="Компактная"/>
+ </var>
+ <var id="POS" name="Позиционное обозначение" type="s" default="A1"/>
+ <!-- Рисунок 6.1 РЭ ПЛК110 [М02]. Клеммы 3 и 4 обозначены N/C и не используются. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 37 281.5">
+  <Bl0 Name="Font"/>
+  <Device pos="{POS}" mark="ПЛК110-220.30.Р-L" pins="{pins}" layout="{device_layout}" source-box="-1 -7 37 281.5">
+   <Bl Name="Dev">
+    <Pr bid="1" width="35" height="273.5" id="body"/>
+    <Pr bid="2" x="17.5" y="-2">{POS}</Pr>
+    <Pr bid="3" x="17.5" y="271.5" id="mark">ПЛК110-220.30.Р-L(М02)</Pr>
+   </Bl>
+   <Group block="P230" side="L" title="Питание ~220 В">
+    <Pin n="1" label="L" requires="2" source-block="Trm" transform="translate(0 12.0)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">L</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="2" label="N" requires="1" source-block="Trm" transform="translate(0 17.0)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">N</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 9.5 h 10 v 10 h -10 Z M 5 14.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="P24" side="L" title="Питание входов">
+    <Pin n="25" label="24V" requires="26 6" source-block="Trm" transform="translate(0 38.5)">
+     <Pr bid="2">25</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">24V</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="26" label="0V" requires="25 6" source-block="Trm" transform="translate(0 43.5)">
+     <Pr bid="2">26</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">0V</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="6" label="S/S" requires="25 26" source-block="Trm" transform="translate(0 48.5)">
+     <Pr bid="2">6</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">S/S</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 36.0 h 10 v 15 h -10 Z M 5 41.0 h 10 M 5 46.0 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Общий входов">
+    <Pin n="5" label="S/S" source-block="Trm" transform="translate(0 53.5)">
+     <Pr bid="2">5</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">S/S</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 51.0 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI1">
+    <Pin n="7" label="DI1" source-block="Trm" transform="translate(0 63.5)">
+     <Pr bid="2">7</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI1</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 61.0 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI2">
+    <Pin n="8" label="DI2" source-block="Trm" transform="translate(0 85.1)">
+     <Pr bid="2">8</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI2</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 82.6 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI3">
+    <Pin n="9" label="DI3" source-block="Trm" transform="translate(0 100.2)">
+     <Pr bid="2">9</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI3</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 97.7 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI4">
+    <Pin n="10" label="DI4" source-block="Trm" transform="translate(0 118.3)">
+     <Pr bid="2">10</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI4</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 115.8 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI5">
+    <Pin n="11" label="DI5" source-block="Trm" transform="translate(0 136.4)">
+     <Pr bid="2">11</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI5</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 133.9 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI6">
+    <Pin n="12" label="DI6" source-block="Trm" transform="translate(0 154.5)">
+     <Pr bid="2">12</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI6</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 152.0 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI7">
+    <Pin n="13" label="DI7" source-block="Trm" transform="translate(0 172.6)">
+     <Pr bid="2">13</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI7</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 170.1 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI8">
+    <Pin n="14" label="DI8" source-block="Trm" transform="translate(0 193.2)">
+     <Pr bid="2">14</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI8</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 190.7 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI9">
+    <Pin n="15" label="DI9" source-block="Trm" transform="translate(0 212.2)">
+     <Pr bid="2">15</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI9</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 209.7 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI10">
+    <Pin n="16" label="DI10" source-block="Trm" transform="translate(0 227.2)">
+     <Pr bid="2">16</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI10</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 224.7 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI11">
+    <Pin n="17" label="DI11" source-block="Trm" transform="translate(0 247.2)">
+     <Pr bid="2">17</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI11</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 244.7 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="L" title="Вход DI12">
+    <Pin n="18" label="DI12" source-block="Trm" transform="translate(0 262.0)">
+     <Pr bid="2">18</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">DI12</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 259.5 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="R" title="Вход DI13">
+    <Pin n="19" label="DI13" source-block="Trm" transform="translate(30 31.0)">
+     <Pr bid="2">19</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DI13</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 28.5 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="R" title="Вход DI14">
+    <Pin n="20" label="DI14" source-block="Trm" transform="translate(30 46.0)">
+     <Pr bid="2">20</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DI14</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 43.5 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="R" title="Вход DI15">
+    <Pin n="21" label="DI15" source-block="Trm" transform="translate(30 61.0)">
+     <Pr bid="2">21</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DI15</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 58.5 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="R" title="Вход DI16">
+    <Pin n="22" label="DI16" source-block="Trm" transform="translate(30 76.0)">
+     <Pr bid="2">22</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DI16</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 73.5 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="R" title="Вход DI17">
+    <Pin n="23" label="DI17" source-block="Trm" transform="translate(30 91.0)">
+     <Pr bid="2">23</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DI17</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 88.5 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DI" side="R" title="Вход DI18">
+    <Pin n="24" label="DI18" source-block="Trm" transform="translate(30 106.0)">
+     <Pr bid="2">24</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DI18</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 103.5 h 10 v 5 h -10 Z" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DR" side="R" title="Выход DO1">
+    <Pin n="31" label="DO1" requires="32" source-block="Trm" transform="translate(30 12.0)">
+     <Pr bid="2">31</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO1</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="32" label="COM1" requires="31" source-block="Trm" transform="translate(30 17.0)">
+     <Pr bid="2">32</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">COM1</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 9.5 h 10 v 10 h -10 Z M 20 14.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DR" side="R" title="Выход DO2">
+    <Pin n="33" label="DO2" requires="34" source-block="Trm" transform="translate(30 119.0)">
+     <Pr bid="2">33</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO2</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="34" label="COM2" requires="33" source-block="Trm" transform="translate(30 124.0)">
+     <Pr bid="2">34</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">COM2</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 116.5 h 10 v 10 h -10 Z M 20 121.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DR" side="R" title="Выход DO3">
+    <Pin n="35" label="DO3" requires="36" source-block="Trm" transform="translate(30 134.0)">
+     <Pr bid="2">35</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO3</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="36" label="COM3" requires="35" source-block="Trm" transform="translate(30 139.0)">
+     <Pr bid="2">36</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">COM3</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 131.5 h 10 v 10 h -10 Z M 20 136.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DR" side="R" title="Выход DO4">
+    <Pin n="37" label="DO4" requires="38" source-block="Trm" transform="translate(30 149.0)">
+     <Pr bid="2">37</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO4</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="38" label="COM4" requires="37" source-block="Trm" transform="translate(30 154.0)">
+     <Pr bid="2">38</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">COM4</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 146.5 h 10 v 10 h -10 Z M 20 151.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DR" side="R" title="Выходы DO5–DO8">
+    <Pin n="39" label="COM5" requires="40 41 42 43" source-block="Trm" transform="translate(30 164.0)">
+     <Pr bid="2">39</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">COM5</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="40" label="DO5" requires="39 41 42 43" source-block="Trm" transform="translate(30 169.0)">
+     <Pr bid="2">40</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO5</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="41" label="DO6" requires="39 40 42 43" source-block="Trm" transform="translate(30 174.0)">
+     <Pr bid="2">41</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO6</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="42" label="DO7" requires="39 40 41 43" source-block="Trm" transform="translate(30 179.0)">
+     <Pr bid="2">42</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO7</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="43" label="DO8" requires="39 40 41 42" source-block="Trm" transform="translate(30 184.0)">
+     <Pr bid="2">43</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO8</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 161.5 h 10 v 25 h -10 Z M 20 166.5 h 10 M 20 171.5 h 10 M 20 176.5 h 10 M 20 181.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="DR" side="R" title="Выходы DO9–DO12">
+    <Pin n="44" label="COM6" requires="45 46 47 48" source-block="Trm" transform="translate(30 190.0)">
+     <Pr bid="2">44</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">COM6</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="45" label="DO9" requires="44 46 47 48" source-block="Trm" transform="translate(30 195.0)">
+     <Pr bid="2">45</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO9</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="46" label="DO10" requires="44 45 47 48" source-block="Trm" transform="translate(30 200.0)">
+     <Pr bid="2">46</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO10</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="47" label="DO11" requires="44 45 46 48" source-block="Trm" transform="translate(30 205.0)">
+     <Pr bid="2">47</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO11</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="48" label="DO12" requires="44 45 46 47" source-block="Trm" transform="translate(30 210.0)">
+     <Pr bid="2">48</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">DO12</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 187.5 h 10 v 25 h -10 Z M 20 192.5 h 10 M 20 197.5 h 10 M 20 202.5 h 10 M 20 207.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="R485" side="R" title="RS-485-1">
+    <Pin n="29" label="B1" requires="27" source-block="Trm" transform="translate(30 216.9)">
+     <Pr bid="2">29</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">B1</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="27" label="A1" requires="29" source-block="Trm" transform="translate(30 221.9)">
+     <Pr bid="2">27</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">A1</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path d="M 20 214.4 h 10 v 10 h -10 Z M 20 219.4 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="R485" side="R" title="RS-485-2">
+    <Pin n="30" id="pin30" label="B2" requires="28" source-block="Trm" transform="translate(30 254.8)">
+     <Pr bid="2">30</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">B2</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="28" id="pin28" label="A2" requires="30" source-block="Trm" transform="translate(30 259.8)">
+     <Pr bid="2">28</Pr>
+     <Pr bid="3" x="-5" text-anchor="middle">A2</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <path id="bus2" d="M 20 252.3 h 10 v 10 h -10 Z M 20 257.3 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+  </Device>
+ </svg>
+</El>

@@ -1,0 +1,152 @@
+<Prj Name="ОВЕН. Контроль изоляции с МВ110 и ДПС-4АМ/СК">
+ <var id="point" name="Номер детектора AE" type="i" min="1" max="99" default="1"/>
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит автоматизации</SNAME><POS>ЩА</POS><TPL>Shchit_ShA</TPL>
+   <OBJS>
+    <OBJ id="module">
+     <SNAME>Модуль дискретного ввода, 32 входа, RS-485</SNAME><POS>A5</POS><TPL>MV110_32DN</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="detector">
+     <SNAME>Детектор повреждений изоляции, четырёхканальный</SNAME><POS>AE{point}</POS><TPL>DPS_4AM_SK</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+   </OBJS>
+  </OBJ>
+ </OBJS>
+
+ <CHAINS>
+  <CHAIN id="neutral" number="N">
+   <PIN id="n" object="A5" name="1"/>
+   <ROUTE d="M {n.x} {n.y} H 66.9"/>
+  </CHAIN>
+  <CHAIN id="feed" number="805">
+   <PIN id="l" object="A5" name="2"/>
+   <ROUTE d="M {l.x} {l.y} H 66.9"/>
+  </CHAIN>
+  <CHAIN id="common" number="27">
+   <PIN id="zero" object="A5" name="27"/>
+   <PIN id="first" object="AE{point}" name="7"/><PIN id="second" object="AE{point}" name="14"/>
+   <ROUTE d="M {zero.x} {zero.y} H 55 V {second.y} H {second.x} M 55 {first.y} H {first.x}"/>
+  </CHAIN>
+  <CHAIN id="supply" number="56">
+   <PIN id="plus" object="A5" name="28"/>
+   <PIN id="a" object="A5" name="9"/><PIN id="b" object="A5" name="14"/><PIN id="c" object="A5" name="19"/>
+   <ROUTE d="M {plus.x} {plus.y} H 135 V {c.y} H {c.x} M 135 {a.y} H {a.x} M 135 {b.y} H {b.x}"/>
+  </CHAIN>
+  <CHAIN id="di1" number="28">
+   <PIN id="d" object="AE{point}" name="1"/><PIN id="m" object="A5" name="5"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di2" number="29">
+   <PIN id="d" object="AE{point}" name="2"/><PIN id="m" object="A5" name="6"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di3" number="30">
+   <PIN id="d" object="AE{point}" name="3"/><PIN id="m" object="A5" name="7"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di4" number="31">
+   <PIN id="d" object="AE{point}" name="4"/><PIN id="m" object="A5" name="8"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di5" number="32">
+   <PIN id="d" object="AE{point}" name="5"/><PIN id="m" object="A5" name="10"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di6" number="33">
+   <PIN id="d" object="AE{point}" name="6"/><PIN id="m" object="A5" name="11"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di7" number="34">
+   <PIN id="d" object="AE{point}" name="8"/><PIN id="m" object="A5" name="12"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di8" number="35">
+   <PIN id="d" object="AE{point}" name="9"/><PIN id="m" object="A5" name="13"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di9" number="36">
+   <PIN id="d" object="AE{point}" name="10"/><PIN id="m" object="A5" name="15"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di10" number="37">
+   <PIN id="d" object="AE{point}" name="11"/><PIN id="m" object="A5" name="16"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di11" number="38">
+   <PIN id="d" object="AE{point}" name="12"/><PIN id="m" object="A5" name="17"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+  <CHAIN id="di12" number="39">
+   <PIN id="d" object="AE{point}" name="13"/><PIN id="m" object="A5" name="18"/>
+   <ROUTE d="M {d.x} {d.y} L {m.x} {m.y}"/>
+  </CHAIN>
+ </CHAINS>
+
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT id="sp">
+     <SNAME>Контроль изоляции трубопроводов. Схема электрическая принципиальная</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <ObjView Name="module" transform="translate(86.9 16)"/>
+      <ObjView Name="detector" transform="translate(60 51.2)"/>
+      <ChainPath ref="neutral" index="1"/>
+      <ChainPath ref="feed" index="1"/>
+      <ChainPath ref="common" index="1"/>
+      <ChainPath ref="supply" index="1"/>
+      <REPEAT COUNT="12" INDEX="n">
+       <ChainPath ref="di{n}" index="1"/>
+       <text x="81.9" y="{n*15+37.2}" class="text" font-size="3.65" text-anchor="middle">{chain_di{n}}</text>
+      </REPEAT>
+      <circle cx="55" cy="53.7" r="0.5"/>
+      <circle cx="135" cy="76.2" r="0.5"/>
+      <circle cx="135" cy="136.2" r="0.5"/>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="76.9" y="23.2">{chain_neutral}</text>
+       <text x="76.9" y="28.2">{chain_feed}</text>
+       <text x="81.9" y="42.2">{chain_common}</text>
+       <text x="128.4" y="42.2">{chain_supply}</text>
+      </g>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <path d="M 145 10 H 195 V 226.2 H 145 Z M 145 46.2 H 195 M 155 46.2 V 226.2 M 145 91.2 H 195 M 145 136.2 H 195 M 145 181.2 H 195" stroke="#000000" stroke-width="0.2" fill="none"/>
+       <text x="170" y="26.5">Питание модуля</text>
+       <text x="170" y="32.5">~220 В</text>
+       <text transform="translate(151.6 68.7) rotate(-90)">Трубопровод 1 в ТС</text>
+       <text transform="translate(151.6 113.7) rotate(-90)">Трубопровод 2 в ТС</text>
+       <text transform="translate(151.6 158.7) rotate(-90)">Трубопровод 1 из ТС</text>
+       <text transform="translate(151.6 203.7) rotate(-90)">Трубопровод 2 из ТС</text>
+       <REPEAT COUNT="4" INDEX="i">
+        <path d="M 155 {i*45+16.2} H 195 M 155 {i*45+31.2} H 195" stroke="#000000" stroke-width="0.2" fill="none"/>
+        <text x="175" y="{i*45+10.3}">Обрыв</text>
+        <text x="175" y="{i*45+25.3}">Намокание</text>
+        <text x="175" y="{i*45+40.3}">Норма</text>
+       </REPEAT>
+      </g>
+      <g class="text" font-size="3.65">
+       <text x="235" y="71">1. У AE{point} показаны только сигнальные выходы. Питание детектора и линии контроля не показаны.</text>
+       <text x="235" y="79">2. Состав и нумерацию сухих контактов сверить с паспортом детектора до подключения.</text>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME><TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Аппаратура щита ЩА</SNAME>
+     <OBJS>
+      <OBJ><REF>module</REF></OBJ>
+      <OBJ><REF>detector</REF></OBJ>
+     </OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>

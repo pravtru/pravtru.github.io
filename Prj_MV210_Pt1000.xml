@@ -1,0 +1,132 @@
+<Prj Name="ОВЕН. Измерение температуры с МВ210-101">
+ <!-- Восьмой вход отдан под такой же ТСП.
+      В образце на нём был датчик давления. Его цепи и питание в задание не входят. -->
+ <var id="channels" name="Количество датчиков Pt1000" type="i" min="1" max="8" default="7"/>
+ <var id="length" name="TE{index}. Длина кабеля, м" type="i" min="1" max="100" repeat="channels"
+      default="20" defaults="25 25 15 15 15 15 20 20"/>
+
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит диспетчеризации</SNAME><POS>ЩД</POS><TPL>Shchit_ShA</TPL>
+   <OBJS>
+    <OBJ id="module">
+     <SNAME>Модуль аналогового ввода (Ethernet)</SNAME><POS>A1</POS><TPL>MV210_101</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+   </OBJS>
+  </OBJ>
+  <REPEAT COUNT="{channels}" INDEX="n">
+   <OBJ id="sensor{n}">
+    <SNAME>Термометр сопротивления трёхпроводный</SNAME><POS>TE{n}</POS><TPL>TSP_Pt1000</TPL><QTY>1</QTY>
+    <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+   </OBJ>
+   <OBJ id="cable{n}">
+    <SNAME>Кабель экранированный</SNAME><POS>{n}</POS><TPL>Kabel_3</TPL>
+    <MARK>КПСВЭВнг(А)-LSLTx 2х2х0,75</MARK><QTY>{length_{n}}</QTY>
+    <FROM><SNAME>TE{n}</SNAME></FROM><TO><SNAME>A1</SNAME></TO>
+    <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+   </OBJ>
+  </REPEAT>
+ </OBJS>
+ <CHAINS>
+  <REPEAT COUNT="{channels}" INDEX="n">
+   <REPEAT COUNT="3" INDEX="p">
+    <CHAIN id="t{n}_{p}" number="{n_index*3+p}">
+     <PIN id="te" object="TE{n}" name="{p}"/>
+     <PIN id="near" object="{n}" name="{p}a"/>
+     <PIN id="far" object="{n}" name="{p}b"/>
+     <PIN IF="p=1" id="ai" object="A1" name="AI-R:{n}"/>
+     <PIN IF="p&gt;1" id="ai" object="A1" name="AI{n}-{4-p}"/>
+     <ROUTE d="M {te.x} {te.y} L {near.x} {near.y} M {far.x} {far.y} L {ai.x} {ai.y}"/>
+    </CHAIN>
+   </REPEAT>
+  </REPEAT>
+ </CHAINS>
+ <LNKS>
+  <REPEAT COUNT="{channels}" INDEX="n">
+   <REPEAT COUNT="3" INDEX="p">
+    <LNK>
+     <TYPE>цепь</TYPE><POS>{chain_t{n}_{p}}</POS>
+     <FROM><SNAME>TE{n}</SNAME><PIN>{p}</PIN></FROM>
+     <TO><SNAME>A1</SNAME><PIN IF="p=1">AI-R:{n}</PIN><PIN IF="p&gt;1">AI{n}-{4-p}</PIN></TO>
+     <VIA>{n}</VIA>
+    </LNK>
+   </REPEAT>
+  </REPEAT>
+ </LNKS>
+
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT id="sp" CABLES="true">
+     <SNAME>Схема подключения термометров сопротивления</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <ObjView Name="module" transform="translate(135.4 25)"/>
+      <!-- В исходном виде шаг входов 22,3 мм, у последнего 22,4 мм. -->
+      <REPEAT COUNT="{channels}" INDEX="n">
+       <g transform="translate(0 {37+n_index*22.3})">
+        <ObjView IF="n&lt;8" Name="sensor{n}" transform="translate(30.4 0)"/>
+        <ObjView IF="n=8" Name="sensor{n}" transform="translate(30.4 0.1)"/>
+        <ObjView IF="n&lt;8" Name="cable{n}" transform="translate(66.4 0)"/>
+        <ObjView IF="n=8" Name="cable{n}" transform="translate(66.4 0.1)"/>
+        <REPEAT COUNT="3" INDEX="p">
+         <ChainPath ref="t{n}_{p}" index="1"/>
+         <text x="61.4" y="{p*5-11.1}" class="text" font-size="3.65" text-anchor="middle">{chain_t{n}_{p}}</text>
+         <text x="130.4" y="{p*5-11.1}" class="text" font-size="3.65" text-anchor="middle">{chain_t{n}_{p}}</text>
+        </REPEAT>
+       </g>
+      </REPEAT>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <path d="M 170 25.85 H 220 V 204.35 H 170 Z M 178 25.85 V 204.35" fill="none" stroke="#000000" stroke-width="0.2"/>
+       <text transform="translate(175.5 115.1) rotate(-90)">Температура</text>
+       <REPEAT COUNT="7" INDEX="k">
+        <path d="M 178 {25.85+k*22.3} H 220" fill="none" stroke="#000000" stroke-width="0.2"/>
+       </REPEAT>
+       <text x="199" y="38.7">Из теплосети</text>
+       <text IF="channels&gt;=2" x="199" y="61">В теплосеть</text>
+       <text IF="channels&gt;=3" x="199" y="83.3">ГВС</text>
+       <text IF="channels&gt;=4" x="199" y="105.6">Циркуляция ГВС</text>
+       <text IF="channels&gt;=5" x="199" y="127.9">ХВ</text>
+       <text IF="channels&gt;=6" x="199" y="150.2">Обратка отопления</text>
+       <text IF="channels&gt;=7" x="199" y="172.5">Обратка вентиляции</text>
+       <text IF="channels=8" x="199" y="194.9">Датчик TE8</text>
+       <text IF="channels&lt;2" x="199" y="61">Резерв</text>
+       <text IF="channels&lt;3" x="199" y="83.3">Резерв</text>
+       <text IF="channels&lt;4" x="199" y="105.6">Резерв</text>
+       <text IF="channels&lt;5" x="199" y="127.9">Резерв</text>
+       <text IF="channels&lt;6" x="199" y="150.2">Резерв</text>
+       <text IF="channels&lt;7" x="199" y="172.5">Резерв</text>
+       <text IF="channels&lt;8" x="199" y="194.9">Резерв</text>
+      </g>
+      <g class="text" font-size="3.65">
+       <text x="235" y="104">1. Для занятых входов A1 выбрать НСХ Pt1000. Переключатели шунтов установить в положение 0.</text>
+       <text x="235" y="111">2. Подключить AI-R и AIi-2 к одному концу чувствительного элемента, AIi-1 к другому.</text>
+       <text x="240" y="117">Индекс i обозначает номер входа. Три жилы должны иметь одинаковые длину и сечение.</text>
+       <text x="235" y="124">3. Длина линии до 100 м, сопротивление линии до 15 Ом. Питание A1 и сеть Ethernet не показаны.</text>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME><TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Приборы по месту</SNAME>
+     <OBJS><REPEAT COUNT="{channels}" INDEX="n"><OBJ><REF>sensor{n}</REF></OBJ></REPEAT></OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>2. Аппаратура щита ЩД</SNAME>
+     <OBJS><OBJ><REF>module</REF></OBJ></OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>3. Кабельная продукция</SNAME>
+     <OBJS><REPEAT COUNT="{channels}" INDEX="n"><OBJ><REF>cable{n}</REF></OBJ></REPEAT></OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>

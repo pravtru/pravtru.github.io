@@ -1,0 +1,34 @@
+<El Name="Поплавковый уровнемер с выходом 4–20 мА ОВЕН ПДУ-И">
+ <TYPE>прибор</TYPE>
+ <SNAME>Поплавковый уровнемер с выходом 4–20 мА</SNAME>
+ <FAMILY>ПДУ-И</FAMILY>
+ <MARK>ПДУ-И</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/poplavkovie_datchiki_urovnya_pdu_i</SOURCE>
+ <FUNC>LT</FUNC>
+ <PIN>+</PIN><PIN>-</PIN>
+ <var id="POS" name="Позиционное обозначение" default="ДУ3" type="s"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA">
+   <Pr bid="2">LT</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 18.7 26.3">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="16.7" height="18.3"/>
+   <Pr bid="2" x="0" y="-1.5" text-anchor="start">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.7 6.7)">
+   <Pr bid="2">+</Pr>
+   <Pr bid="4" cx="5" PIN="+"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.7 11.7)">
+   <Pr bid="2">−</Pr>
+   <Pr bid="4" cx="5" PIN="-"/>
+  </Bl>
+ </svg>
+</El>

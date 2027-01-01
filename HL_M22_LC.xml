@@ -1,0 +1,10 @@
+<El Name="Арматура сигнальная M22-LC">
+ <TYPE>электроаппарат</TYPE><UNIT>шт</UNIT>
+ <MARK>M22-LC-G</MARK><ALIAS>M22-LC-R</ALIAS>
+ <PIN>X1</PIN><PIN>X2</PIN>
+ <svg tip="SP" viewBox="-5 -12 25 18" xmlns="http://www.w3.org/2000/svg">
+  <Bl0 Name="Font"/>
+  <Bl Name="EL1"><Pr bid="2" font-size="5.11" y="-5">{POS}</Pr><Pr bid="3"> </Pr><Pr bid="4"> </Pr></Bl>
+  <circle cx="0" cy="0" r="0" PIN="X1"/><circle cx="15" cy="0" r="0" PIN="X2"/>
+ </svg>
+</El>

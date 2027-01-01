@@ -1,0 +1,256 @@
+<El Name="Восьмиканальный измеритель-регулятор ОВЕН ТРМ138-И">
+ <TYPE>прибор</TYPE>
+ <SNAME>Измеритель-регулятор восьмиканальный</SNAME>
+ <FAMILY>ТРМ138</FAMILY>
+ <MARK>ТРМ138-И</MARK>
+ <ALIAS>ТРМ138</ALIAS>
+ <PRM>Корпус Щ4, питание ~220 В, встроенный источник 24 В, RS-485</PRM>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/trm138</SOURCE>
+ <PROTOCOL name="Modbus RTU / ASCII" interface="RS-485" source="https://docs.owen.ru/product/trm138/29">
+  <NOTE name="Применимость">Различайте адреса по коду функции Modbus.</NOTE>
+  <NOTE name="Адресация">В таблице указан начальный адрес в HEX. Учитывайте исполнение, версию ПО, тип данных и длину значения. Для настройки сверяйтесь с руководством ОВЕН.</NOTE>
+  <REGISTER address="0000" name="положение десятичной точки" access="R" scale="—">Код функции 04 · Канал 1 измерителя</REGISTER>
+  <REGISTER address="0001" name="значение температуры int" access="R" scale="—">Код функции 04 · Канал 1 измерителя</REGISTER>
+  <REGISTER address="0002" name="код ошибки" access="R" scale="—">Код функции 04 · Канал 1 измерителя</REGISTER>
+  <REGISTER address="0003" name="значение температуры float ст. слово" access="R" scale="—">Код функции 04 · Канал 1 измерителя</REGISTER>
+  <REGISTER address="0004" name="значение температуры float мл. слово" access="R" scale="—">Код функции 04 · Канал 1 измерителя</REGISTER>
+  <REGISTER address="0005" name="положение десятичной точки" access="R" scale="—">Код функции 04 · Канал 2 измерителя</REGISTER>
+  <REGISTER address="0006" name="значение температуры int" access="R" scale="—">Код функции 04 · Канал 2 измерителя</REGISTER>
+  <REGISTER address="0007" name="код ошибки" access="R" scale="—">Код функции 04 · Канал 2 измерителя</REGISTER>
+  <REGISTER address="0008" name="значение температуры float ст. слово" access="R" scale="—">Код функции 04 · Канал 2 измерителя</REGISTER>
+  <REGISTER address="0009" name="значение температуры float мл. слово" access="R" scale="—">Код функции 04 · Канал 2 измерителя</REGISTER>
+  <REGISTER address="0000" name="Входной сигнал ЛУ1" access="RW" scale="—" code="r.Cin">Код функции 03/06</REGISTER>
+  <REGISTER address="0001" name="Входной сигнал ЛУ2" access="RW" scale="—" code="r.Cin">Код функции 03/06</REGISTER>
+  <REGISTER address="0000" name="Состояние ВУ 1" access="RW" scale="—">Код функции 01/05</REGISTER>
+  <REGISTER address="0001" name="Состояние ВУ 2" access="RW" scale="—">Код функции 01/05</REGISTER>
+ </PROTOCOL>
+ <PARAMETERS source="https://docs.owen.ru/product/trm138/29">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus RTU / ASCII" default="—" access="—"/>
+  </GROUP>
+  <GROUP id="REG" name="Параметры прибора">
+   <PARAM code="r.Cin" name="Входной сигнал ЛУ1" range="—" default="—" access="RW">Код функции 03/06 · HEX 0000</PARAM>
+   <PARAM code="r.Cin" name="Входной сигнал ЛУ2" range="—" default="—" access="RW">Код функции 03/06 · HEX 0001</PARAM>
+   <PARAM code="0x0000" name="Состояние ВУ 1" range="—" default="—" access="RW">Код функции 01/05</PARAM>
+   <PARAM code="0x0001" name="Состояние ВУ 2" range="—" default="—" access="RW">Код функции 01/05</PARAM>
+  </GROUP>
+ </PARAMETERS>
+ <var id="POS" name="Позиционное обозначение" type="s" default="ТРМ"/>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*"/>
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По схеме подключения"/>
+  <opt value="standard" name="Обычная"/>
+  <opt value="compact" name="Компактная"/>
+ </var>
+ <!-- Щ4. Показаны группы входов, ЦАП, RS-485 и питания, используемые на схеме. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 37 189.9">
+  <Bl0 Name="Font"/>
+  <Device pos="{POS}" mark="ТРМ138-И" pins="{pins}" layout="{device_layout}" source-box="-1 -7 37 189.9">
+   <Bl Name="Dev">
+    <Pr bid="1" width="35" height="181.9" id="body"/>
+    <Pr bid="2" x="17.5" y="-2">{POS}</Pr>
+   </Bl>
+   <Group block="P230" side="L" title="Питание ~220 В">
+    <Pin n="45" text="45" transform="translate(0 9.7)" source-block="Trm" requires="46" label="~220 В">
+     <Pr bid="2">45</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="46" text="46" transform="translate(0 14.7)" source-block="Trm" requires="45" label="~220 В">
+     <Pr bid="2">46</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 1">
+    <Pin n="15" text="15" transform="translate(0 27.2)" source-block="Trm" requires="16 17" label="Вх. 1-1">
+     <Pr bid="2">15</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="16" text="16" transform="translate(0 32.2)" source-block="Trm" requires="15 17" label="Вх. 1-2">
+     <Pr bid="2">16</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="17" text="17" transform="translate(0 37.2)" source-block="Trm" requires="15 16" label="Вх. 1-3">
+     <Pr bid="2">17</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="24.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="29.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="34.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="28.4" font-size="3.65" class="text" text-anchor="middle">Вх. 1-1</text>
+    <text x="11.5" y="33.4" font-size="3.65" class="text" text-anchor="middle">Вх. 1-2</text>
+    <text x="11.5" y="38.4" font-size="3.65" class="text" text-anchor="middle">Вх. 1-3</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 2">
+    <Pin n="18" text="18" transform="translate(0 47.2)" source-block="Trm" requires="19 20" label="Вх. 2-1">
+     <Pr bid="2">18</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="19" text="19" transform="translate(0 52.2)" source-block="Trm" requires="18 20" label="Вх. 2-2">
+     <Pr bid="2">19</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="20" text="20" transform="translate(0 57.2)" source-block="Trm" requires="18 19" label="Вх. 2-3">
+     <Pr bid="2">20</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="44.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="49.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="54.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="48.4" font-size="3.65" class="text" text-anchor="middle">Вх. 2-1</text>
+    <text x="11.5" y="53.4" font-size="3.65" class="text" text-anchor="middle">Вх. 2-2</text>
+    <text x="11.5" y="58.4" font-size="3.65" class="text" text-anchor="middle">Вх. 2-3</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 3">
+    <Pin n="21" text="21" transform="translate(0 67.2)" source-block="Trm" requires="22 23" label="Вх. 3-1">
+     <Pr bid="2">21</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="22" text="22" transform="translate(0 72.2)" source-block="Trm" requires="21 23" label="Вх. 3-2">
+     <Pr bid="2">22</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="23" text="23" transform="translate(0 77.2)" source-block="Trm" requires="21 22" label="Вх. 3-3">
+     <Pr bid="2">23</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="64.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="69.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="74.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="68.4" font-size="3.65" class="text" text-anchor="middle">Вх. 3-1</text>
+    <text x="11.5" y="73.4" font-size="3.65" class="text" text-anchor="middle">Вх. 3-2</text>
+    <text x="11.5" y="78.4" font-size="3.65" class="text" text-anchor="middle">Вх. 3-3</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 4">
+    <Pin n="25" text="25" transform="translate(0 87.2)" source-block="Trm" requires="26" label="Вх. 4-2">
+     <Pr bid="2">25</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="26" text="26" transform="translate(0 92.2)" source-block="Trm" requires="25" label="Вх. 4-3">
+     <Pr bid="2">26</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="84.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="89.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="88.4" font-size="3.65" class="text" text-anchor="middle">Вх. 4-2</text>
+    <text x="11.5" y="93.4" font-size="3.65" class="text" text-anchor="middle">Вх. 4-3</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 5">
+    <Pin n="31" text="31" transform="translate(0 107.2)" source-block="Trm" requires="32" label="Вх. 5-2">
+     <Pr bid="2">31</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="32" text="32" transform="translate(0 112.2)" source-block="Trm" requires="31" label="Вх. 5-3">
+     <Pr bid="2">32</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="104.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="109.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="108.4" font-size="3.65" class="text" text-anchor="middle">Вх. 5-2</text>
+    <text x="11.5" y="113.4" font-size="3.65" class="text" text-anchor="middle">Вх. 5-3</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 6">
+    <Pin n="34" text="34" transform="translate(0 127.2)" source-block="Trm" requires="35" label="Вх. 6-2">
+     <Pr bid="2">34</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="35" text="35" transform="translate(0 132.2)" source-block="Trm" requires="34" label="Вх. 6-3">
+     <Pr bid="2">35</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="124.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="5" y="129.7" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="128.4" font-size="3.65" class="text" text-anchor="middle">Вх. 6-2</text>
+    <text x="11.5" y="133.4" font-size="3.65" class="text" text-anchor="middle">Вх. 6-3</text>
+   </Group>
+   <Group block="AI" side="L" title="Вход 7">
+    <Pin n="38" text="38" transform="translate(0 151.4)" source-block="Trm" requires="37" label="Вх. 7-3" id="pin38">
+     <Pr bid="2">38</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="37" text="37" transform="translate(0 156.4)" source-block="Trm" requires="38" label="Вх. 7-2" id="pin37">
+     <Pr bid="2">37</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <g id="input7">
+     <rect x="5" y="148.9" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+     <rect x="5" y="153.9" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+     <text x="11.5" y="152.6" font-size="3.65" class="text" text-anchor="middle">Вх. 7-3</text>
+     <text x="11.5" y="157.6" font-size="3.65" class="text" text-anchor="middle">Вх. 7-2</text>
+    </g>
+   </Group>
+   <Group block="P24" side="L" title="Питание датчиков">
+    <Pin n="57" text="57" transform="translate(0 169.7)" source-block="Trm" requires="58" label="+24 В" id="pin57">
+     <Pr bid="2">57</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="58" text="58" transform="translate(0 174.7)" source-block="Trm" requires="57" label="−24 В" id="pin58">
+     <Pr bid="2">58</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="AO" side="R" title="ЦАП1">
+    <Pin n="47" text="47" transform="translate(30 29.7)" source-block="Trm" requires="48" label="−">
+     <Pr bid="2">47</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="48" text="48" transform="translate(30 34.7)" source-block="Trm" requires="47" label="+">
+     <Pr bid="2">48</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="20" y="27.2" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="25" y="27.2" width="5" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="25" y="32.2" width="5" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="27.5" y="30.9" font-size="3.65" class="text" text-anchor="middle">-</text>
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(22.5 32.2) rotate(-90)">ЦАП1</text>
+    <text x="27.5" y="35.9" font-size="3.65" class="text" text-anchor="middle">+</text>
+   </Group>
+   <Group block="AO" side="R" title="ЦАП2">
+    <Pin n="49" text="49" transform="translate(30 49.7)" source-block="Trm" requires="50" label="−">
+     <Pr bid="2">49</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="50" text="50" transform="translate(30 54.7)" source-block="Trm" requires="49" label="+">
+     <Pr bid="2">50</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="20" y="47.2" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="25" y="47.2" width="5" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="25" y="52.2" width="5" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="27.5" y="50.9" font-size="3.65" class="text" text-anchor="middle">-</text>
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(22.5 52.2) rotate(-90)">ЦАП2</text>
+    <text x="27.5" y="55.9" font-size="3.65" class="text" text-anchor="middle">+</text>
+   </Group>
+   <Group block="AO" side="R" title="ЦАП3">
+    <Pin n="51" text="51" transform="translate(30 69.7)" source-block="Trm" requires="52" label="−">
+     <Pr bid="2">51</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="52" text="52" transform="translate(30 74.7)" source-block="Trm" requires="51" label="+">
+     <Pr bid="2">52</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="20" y="67.2" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="25" y="67.2" width="5" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <rect x="25" y="72.2" width="5" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="27.5" y="70.9" font-size="3.65" class="text" text-anchor="middle">-</text>
+    <text x="0" y="1.2" font-size="3.65" class="text" text-anchor="middle" transform="translate(22.5 72.2) rotate(-90)">ЦАП3</text>
+    <text x="27.5" y="75.9" font-size="3.65" class="text" text-anchor="middle">+</text>
+   </Group>
+   <Group block="R485" side="R" title="RS-485">
+    <Pin n="55" text="55" transform="translate(30 89.7)" source-block="Trm" requires="56" label="B">
+     <Pr bid="2">55</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="56" text="56" transform="translate(30 94.7)" source-block="Trm" requires="55" label="A">
+     <Pr bid="2">56</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="25" y="87.2" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="0" y="1.2" font-size="3.25" class="text" text-anchor="middle" transform="translate(27.5 92.2) rotate(-90)">RS-485</text>
+   </Group>
+  </Device>
+ </svg>
+</El>

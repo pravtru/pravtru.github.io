@@ -1,0 +1,39 @@
+<El Name="Нормирующий преобразователь ОВЕН НПТ-2.32.1.2">
+ <TYPE>прибор</TYPE>
+ <SNAME>Нормирующий преобразователь</SNAME>
+ <FAMILY>НПТ-2</FAMILY>
+ <MARK>НПТ-2.32.1.2</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/npt</SOURCE>
+ <PRM>100П, 0…150 °C, выход 4–20 мА, питание от петли 12…36 В</PRM>
+ <var id="POS" name="Позиционное обозначение" type="s" default="T51-A"/>
+ <PIN>IN+</PIN><PIN>IN-</PIN><PIN>+</PIN><PIN>-</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 26 23">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="24" height="15"/>
+   <Pr bid="2" x="12" y="-2">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 2.5)">
+   <Pr bid="1" width="8"/>
+   <Pr bid="2" x="4">+ВХ</Pr>
+   <Pr bid="4" cx="0" PIN="IN+"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 12.5)">
+   <Pr bid="1" width="8"/>
+   <Pr bid="2" x="4">−ВХ</Pr>
+   <Pr bid="4" cx="0" PIN="IN-"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(14 2.5)">
+   <Pr bid="1" width="10"/>
+   <Pr bid="2" x="5">+ВЫХ</Pr>
+   <Pr bid="4" cx="10" PIN="+"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(14 12.5)">
+   <Pr bid="1" width="10"/>
+   <Pr bid="2" x="5">−ВЫХ</Pr>
+   <Pr bid="4" cx="10" PIN="-"/>
+  </Bl>
+ </svg>
+</El>

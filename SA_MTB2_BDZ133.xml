@@ -1,0 +1,25 @@
+<El Name="Переключатель на три положения с фиксацией MTB2-BDZ133">
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Переключатель на три положения с фиксацией</SNAME>
+ <MARK>MTB2-BDZ133</MARK>
+ <MAKER>MEYERTEC</MAKER>
+ <UNIT>шт</UNIT>
+ <PIN>13</PIN><PIN>14</PIN><PIN>23</PIN><PIN>24</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="9.1-SA"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-5 -23 35 41">
+  <Bl0 Name="Font"/>
+  <Bl Name="Perekl3">
+   <Pr bid="pitch">10</Pr>
+   <Pr bid="1" font-size="5.11">{POS}</Pr>
+   <Pr bid="2_0" font-size="3.65">13</Pr><Pr bid="3_0" font-size="3.65">14</Pr>
+   <Pr bid="2_1" font-size="3.65">23</Pr><Pr bid="3_1" font-size="3.65">24</Pr>
+   <Pr bid="4_0" font-size="3.65" text-anchor="start">Вкл.</Pr>
+   <Pr bid="4_1" font-size="3.65" text-anchor="start">Откл.</Pr>
+   <Pr bid="4_2" font-size="3.65" text-anchor="start">Автом.</Pr>
+   <Pr bid="terminal_0" fill="#FFFFFF"/><Pr bid="terminal_1" fill="#FFFFFF"/>
+   <Pr bid="terminal_2" fill="#FFFFFF"/><Pr bid="terminal_3" fill="#FFFFFF"/>
+  </Bl>
+  <circle cx="0" cy="0" r="0" PIN="13"/><circle cx="10" cy="0" r="0" PIN="14"/>
+  <circle cx="0" cy="10" r="0" PIN="23"/><circle cx="10" cy="10" r="0" PIN="24"/>
+ </svg>
+</El>

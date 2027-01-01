@@ -1,0 +1,17 @@
+<El Name="Лампа сигнальная зелёная, 220 В MTB2-BV633">
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Лампа сигнальная зелёная, 220 В</SNAME>
+ <MARK>MTB2-BV633</MARK>
+ <MAKER>MEYERTEC</MAKER>
+ <UNIT>шт</UNIT>
+ <PIN>X1</PIN><PIN>X2</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="9.1-HL"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-4 -11 23 19">
+  <Bl0 Name="Font"/>
+  <Bl Name="EL1">
+   <Pr bid="2" font-size="5.11" y="-5">{POS}</Pr>
+   <Pr bid="3">X1</Pr><Pr bid="4">X2</Pr>
+  </Bl>
+  <circle cx="0" cy="0" r="0" PIN="X1"/><circle cx="15" cy="0" r="0" PIN="X2"/>
+ </svg>
+</El>

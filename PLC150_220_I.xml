@@ -1,0 +1,137 @@
+<El Name="Программируемый логический контроллер ОВЕН ПЛК150-220.И-М">
+ <TYPE>прибор</TYPE>
+ <SNAME>Программируемый логический контроллер</SNAME>
+ <MARK>ПЛК150-220.И-М</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>ПЛК150-220.И-М</ALIAS>
+ <PRM>~220 В, 6DI, 4DO, 4AI, 2AO</PRM>
+ <PIN>13</PIN>
+ <PIN>14</PIN>
+ <PIN>25</PIN>
+ <PIN>9</PIN>
+ <PIN>26</PIN>
+ <PIN>10</PIN>
+ <PIN>27</PIN>
+ <PIN>11</PIN>
+ <PIN>28</PIN>
+ <PIN>12</PIN>
+ <PIN>30</PIN>
+ <PIN>15</PIN>
+ <PIN>29</PIN>
+ <PIN>16</PIN>
+ <PIN>31</PIN>
+ <PIN>18</PIN>
+ <PIN>19</PIN>
+ <PIN>32</PIN>
+ <PIN>A</PIN>
+ <PIN>B</PIN>
+
+ <var id="POS" name="Позиционное обозначение" type="s" default="ПЛК"/>
+ <var id="sp_layout" name="Вид принципиальной схемы" type="e" default="full">
+  <opt value="full" name="Полный"/>
+  <opt value="level" name="Питание и измерение уровня"/>
+ </var>
+<svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 26.6 126.8">
+ <Bl0 Name="Font" />
+ <Bl Name="Dev">
+  <Pr bid="1" width="24.6" height="118.8" />
+  <Pr bid="2" x="9.9" y="-2" font-size="5.11">{POS}</Pr>
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 4.8)">
+  <Pr bid="2">13</Pr>
+  <Pr bid="4" PIN="13" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 9.8)">
+  <Pr bid="2">14</Pr>
+  <Pr bid="4" PIN="14" cx="0" />
+ </Bl>
+ <g IF="sp_layout=full">
+ <Bl Name="Trm" transform="translate(0 33.5)">
+  <Pr bid="2">25</Pr>
+  <Pr bid="4" PIN="25" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 33.5)">
+  <Pr bid="2">9</Pr>
+  <Pr bid="4" PIN="9" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 38.5)">
+  <Pr bid="2">26</Pr>
+  <Pr bid="4" PIN="26" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 38.5)">
+  <Pr bid="2">10</Pr>
+  <Pr bid="4" PIN="10" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 52)">
+  <Pr bid="2">27</Pr>
+  <Pr bid="4" PIN="27" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 52)">
+  <Pr bid="2">11</Pr>
+  <Pr bid="4" PIN="11" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 57)">
+  <Pr bid="2">28</Pr>
+  <Pr bid="4" PIN="28" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 57)">
+  <Pr bid="2">12</Pr>
+  <Pr bid="4" PIN="12" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 70.6)">
+  <Pr bid="2">30</Pr>
+  <Pr bid="4" PIN="30" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 70.6)">
+  <Pr bid="2">15</Pr>
+  <Pr bid="4" PIN="15" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 75.6)">
+  <Pr bid="2">29</Pr>
+  <Pr bid="4" PIN="29" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 75.6)">
+  <Pr bid="2">16</Pr>
+  <Pr bid="4" PIN="16" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 87.4)">
+  <Pr bid="2">31</Pr>
+  <Pr bid="4" PIN="31" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 89.2)">
+  <Pr bid="2">18</Pr>
+  <Pr bid="4" PIN="18" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(19.6 94.2)">
+  <Pr bid="2">19</Pr>
+  <Pr bid="4" PIN="19" cx="5" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 97.4)">
+  <Pr bid="2">32</Pr>
+  <Pr bid="4" PIN="32" cx="0" />
+ </Bl>
+ <Bl Name="Trm" transform="translate(0 107)">
+  <Pr bid="2">A</Pr>
+  <Pr bid="4" PIN="A" cx="0" />
+ </Bl>
+ <rect x="5" y="104.5" width="5" height="10" fill="none" stroke="#000000" stroke-width="0.2" />
+ <text class="text" font-size="3.65" text-anchor="middle" x="0" y="1.2" transform="translate(7.5 109.5) rotate(-90)">RS-485</text>
+ <Bl Name="Trm" transform="translate(0 112)">
+  <Pr bid="2">B</Pr>
+  <Pr bid="4" PIN="B" cx="0" />
+ </Bl>
+ </g>
+ <g IF="sp_layout=level">
+  <Bl Name="Trm" transform="translate(0 79.3)">
+   <Pr bid="2">26</Pr>
+   <Pr bid="4" cx="0" PIN="26"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 84.3)">
+   <Pr bid="2">25</Pr>
+   <Pr bid="4" cx="0" PIN="25"/>
+  </Bl>
+ </g>
+</svg>
+
+</El>

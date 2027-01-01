@@ -1,0 +1,179 @@
+<El Name="Модуль аналогового ввода ОВЕН МВ110-24.8АС">
+ <TYPE>прибор</TYPE>
+ <FAMILY>МВ110-8АС</FAMILY>
+ <SNAME>Модуль аналогового ввода</SNAME>
+ <MARK>МВ110-24.8АС</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <ALIAS>МВ110-24.8АС</ALIAS>
+ <SOURCE>https://owen.ru/product/moduli_analogovogo_vvoda_s_bistrimi_vhodami_s_interfejsom_rs_485</SOURCE>
+ <PROTOCOL name="Modbus RTU / ASCII" interface="RS-485" source="https://docs.owen.ru/product/moduli_analogovogo_vvoda_s_bistrimi_vhodami_s_interfejsom_rs_485/459">
+  <NOTE name="Применимость">Карта относится к моделям из руководства. Сверьте вариант питания и аппаратную версию модуля.</NOTE>
+  <NOTE name="Адресация">В таблице указан начальный адрес в HEX. Учитывайте исполнение, версию ПО, тип данных и длину значения. Для настройки сверяйтесь с руководством ОВЕН.</NOTE>
+  <REGISTER address="0088" name="Код выхода exit" access="R" scale="Word_16"/>
+  <REGISTER address="0090" name="Код последней сетевой ошибки n.Err" access="R" scale="Byte"/>
+  <REGISTER address="0078" name="Запись изменений в энергонезависимую память и перестройка сетевых параметров Aply" access="W" scale="Word_16"/>
+  <REGISTER address="0080" name="Запись изменений в энергонезависимую память и применение новых параметров INIT" access="W" scale="Word_16"/>
+  <REGISTER address="0100" name="Измеренное значение iRD" access="R" scale="—"/>
+  <REGISTER address="0108" name="Измеренное значение iRDt" access="R" scale="—"/>
+  <REGISTER address="0118" name="Чтение статуса результатов измерения SRD" access="R" scale="int_16"/>
+  <REGISTER address="0120" name="Измеренное значение Read" access="R" scale="—"/>
+ </PROTOCOL>
+ <PARAMETERS source="https://docs.owen.ru/product/moduli_analogovogo_vvoda_s_bistrimi_vhodami_s_interfejsom_rs_485/459">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus RTU / ASCII" default="—" access="—"/>
+  </GROUP>
+  <GROUP id="REG" name="Параметры прибора">
+   <PARAM code="0x0078" name="Запись изменений в энергонезависимую память и перестройка сетевых параметров Aply" range="Word_16" default="—" access="W"/>
+   <PARAM code="0x0080" name="Запись изменений в энергонезависимую память и применение новых параметров INIT" range="Word_16" default="—" access="W"/>
+  </GROUP>
+ </PARAMETERS>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*"/>
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По схеме подключения"/>
+  <opt value="standard" name="Обычная"/>
+  <opt value="compact" name="Компактная"/>
+ </var>
+ <var id="POS" name="Позиционное обозначение" type="s" default="A4"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 27 143">
+  <Bl0 Name="Font"/>
+  <Device pos="{POS}" mark="МВ110-24.8АС" pins="{pins}" layout="{device_layout}" source-box="-1 -7 27 143">
+   <Bl Name="Dev">
+    <Pr bid="1" width="25" height="135"/>
+    <Pr bid="2" x="12.5" y="-2">{POS}</Pr>
+    <Pr bid="3" x="12.5" y="132.5">МВ110-24.8АС</Pr>
+   </Bl>
+   <Group block="P24" side="L" title="Питание 24 В">
+    <Pin n="1" label="−24V" requires="2" source-block="Trm" transform="translate(0 55)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">−24V</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="2" label="+24V" requires="1" source-block="Trm" transform="translate(0 60)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">+24V</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 52.5 h 10 v 10 h -10 Z M 5 57.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 1">
+    <Pin n="5" label="AI1−" requires="6" source-block="Trm" transform="translate(0 6)">
+     <Pr bid="2">5</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI1−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="6" label="AI1+" requires="5" source-block="Trm" transform="translate(0 11)">
+     <Pr bid="2">6</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI1+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 3.5 h 10 v 10 h -10 Z M 5 8.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 2">
+    <Pin n="7" label="AI2−" requires="8" source-block="Trm" transform="translate(0 18)">
+     <Pr bid="2">7</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI2−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="8" label="AI2+" requires="7" source-block="Trm" transform="translate(0 23)">
+     <Pr bid="2">8</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI2+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 15.5 h 10 v 10 h -10 Z M 5 20.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 3">
+    <Pin n="9" label="AI3−" requires="10" source-block="Trm" transform="translate(0 30)">
+     <Pr bid="2">9</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI3−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="10" label="AI3+" requires="9" source-block="Trm" transform="translate(0 35)">
+     <Pr bid="2">10</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI3+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 27.5 h 10 v 10 h -10 Z M 5 32.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 4">
+    <Pin n="11" label="AI4−" requires="12" source-block="Trm" transform="translate(0 42)">
+     <Pr bid="2">11</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI4−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="12" label="AI4+" requires="11" source-block="Trm" transform="translate(0 47)">
+     <Pr bid="2">12</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI4+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 39.5 h 10 v 10 h -10 Z M 5 44.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 5">
+    <Pin n="17" label="AI5−" requires="18" source-block="Trm" transform="translate(0 68)">
+     <Pr bid="2">17</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI5−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="18" label="AI5+" requires="17" source-block="Trm" transform="translate(0 73)">
+     <Pr bid="2">18</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI5+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 65.5 h 10 v 10 h -10 Z M 5 70.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 6">
+    <Pin n="19" label="AI6−" requires="20" source-block="Trm" transform="translate(0 80)">
+     <Pr bid="2">19</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI6−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="20" label="AI6+" requires="19" source-block="Trm" transform="translate(0 85)">
+     <Pr bid="2">20</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI6+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 77.5 h 10 v 10 h -10 Z M 5 82.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 7">
+    <Pin n="21" label="AI7−" requires="22" source-block="Trm" transform="translate(0 92)">
+     <Pr bid="2">21</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI7−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="22" label="AI7+" requires="21" source-block="Trm" transform="translate(0 97)">
+     <Pr bid="2">22</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI7+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 89.5 h 10 v 10 h -10 Z M 5 94.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="AI" side="L" title="Вход 8">
+    <Pin n="23" label="AI8−" requires="24" source-block="Trm" transform="translate(0 104)">
+     <Pr bid="2">23</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI8−</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="24" label="AI8+" requires="23" source-block="Trm" transform="translate(0 109)">
+     <Pr bid="2">24</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">AI8+</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 101.5 h 10 v 10 h -10 Z M 5 106.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+   <Group block="R485" side="L" title="RS-485">
+    <Pin n="13" label="B" requires="14" source-block="Trm" transform="translate(0 118)">
+     <Pr bid="2">13</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">B</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="14" label="A" requires="13" source-block="Trm" transform="translate(0 123)">
+     <Pr bid="2">14</Pr>
+     <Pr bid="3" x="10" text-anchor="middle">A</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <path d="M 5 115.5 h 10 v 10 h -10 Z M 5 120.5 h 10" fill="none" stroke="#000000" stroke-width="0.2"/>
+   </Group>
+  </Device>
+ </svg>
+</El>

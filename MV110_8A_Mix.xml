@@ -1,0 +1,136 @@
+<El Name="Модуль ввода аналоговых сигналов ОВЕН МВ110-224.8А, смешанные входы">
+ <TYPE>прибор</TYPE>
+ <MARK>МВ110-224.8А</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*" />
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По исходной схеме" />
+  <opt value="standard" name="Обычная" />
+  <opt value="compact" name="Компактная" />
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 26.5 205.1">
+  <!--A3 — МВ110-224.8А, смешанные входы. Корпус 24.5 × 197.1 мм. Показаны выводы настоящего листа.-->
+  <Bl0 Name="Font" />
+  <Device pos="{POS}" mark="МВ110-224.8А" pins="{pins}" layout="{device_layout}" source-box="-1 -7 26.5 205.1">
+   <Bl Name="Dev">
+    <Pr bid="1" width="24.5" height="197.1" />
+    <Pr bid="2" x="9.9" y="-2">{POS}</Pr>
+   </Bl>
+   <Group block="P24" side="L" title="Питание">
+    <Pin n="1" source-block="Trm" transform="translate(0 4.7)">
+     <Pr bid="2">1</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="2" source-block="Trm" transform="translate(0 9.7)">
+     <Pr bid="2">2</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 1">
+    <Pin n="4" source-block="Trm" transform="translate(0 27.1)">
+     <Pr bid="2">4</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="24.6" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="29.6" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 29.6)">Вход 1</text>
+    <Pin n="3" source-block="Trm" transform="translate(0 32.1)">
+     <Pr bid="2">3</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 2">
+    <Pin n="7" source-block="Trm" transform="translate(0 49.4)">
+     <Pr bid="2">7</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="46.9" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="51.9" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 51.9)">Вход 2</text>
+    <Pin n="6" source-block="Trm" transform="translate(0 54.4)">
+     <Pr bid="2">6</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 3">
+    <Pin n="9" source-block="Trm" transform="translate(0 71.7)">
+     <Pr bid="2">9</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="69.2" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="74.2" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 74.2)">Вход 3</text>
+    <Pin n="8" source-block="Trm" transform="translate(0 76.7)">
+     <Pr bid="2">8</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 4">
+    <Pin n="12" source-block="Trm" transform="translate(0 94)">
+     <Pr bid="2">12</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="91.5" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="96.5" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 96.5)">Вход 4</text>
+    <Pin n="11" source-block="Trm" transform="translate(0 99)">
+     <Pr bid="2">11</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 5">
+    <Pin n="16" source-block="Trm" transform="translate(0 116.3)">
+     <Pr bid="2">16</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="113.8" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="118.8" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 118.8)">Вход 5</text>
+    <Pin n="15" source-block="Trm" transform="translate(0 121.3)">
+     <Pr bid="2">15</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 6">
+    <Pin n="19" source-block="Trm" transform="translate(0 138.7)">
+     <Pr bid="2">19</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="136.2" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="141.2" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 141.2)">Вход 6</text>
+    <Pin n="18" source-block="Trm" transform="translate(0 143.7)">
+     <Pr bid="2">18</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 7">
+    <Pin n="17" source-block="Trm" transform="translate(0 156)">
+     <Pr bid="2">17</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="21" source-block="Trm" transform="translate(0 161)">
+     <Pr bid="2">21</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="158.5" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="163.5" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 163.5)">Вход 7</text>
+    <Pin n="20" source-block="Trm" transform="translate(0 166)">
+     <Pr bid="2">20</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Вход 8">
+    <Pin n="22" source-block="Trm" transform="translate(0 178.3)">
+     <Pr bid="2">22</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <Pin n="24" source-block="Trm" transform="translate(0 183.3)">
+     <Pr bid="2">24</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+    <rect x="5" y="180.8" width="5" height="10" stroke="black" stroke-width="0.2" fill="none" />
+    <text x="7.5" y="185.8" text-anchor="middle" dominant-baseline="middle" font-size="3.65" class="text" font-family="gost" fill="black" transform="rotate(-90 7.5 185.8)">Вход 8</text>
+    <Pin n="23" source-block="Trm" transform="translate(0 188.3)">
+     <Pr bid="2">23</Pr>
+     <Pr bid="4" cx="0" />
+    </Pin>
+   </Group>
+  </Device>
+ </svg>
+</El>

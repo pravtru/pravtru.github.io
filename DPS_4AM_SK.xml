@@ -1,0 +1,75 @@
+<El Name="Детектор повреждений изоляции Термолайн ДПС-4АМ/СК">
+ <TYPE>прибор</TYPE>
+ <SNAME>Детектор повреждений изоляции, четырёхканальный</SNAME>
+ <MARK>ДПС-4АМ/СК</MARK>
+ <MAKER>Термолайн</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://xn----7sbnboqksvbl.xn--p1ai/catalog/detektory-povrezhdeniy/dps-4am-sk/</SOURCE>
+ <!-- Сигнальные выводы варианта с 12 сухими контактами. Сверить с паспортом исполнения. -->
+ <PIN>1</PIN><PIN>2</PIN><PIN>3</PIN><PIN>4</PIN><PIN>5</PIN><PIN>6</PIN><PIN>7</PIN>
+ <PIN>8</PIN><PIN>9</PIN><PIN>10</PIN><PIN>11</PIN><PIN>12</PIN><PIN>13</PIN><PIN>14</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="AE1"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 18.9 181.5">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="16.9" height="173.5"/>
+   <Pr bid="2" x="8.45" y="-2">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 2.5)">
+   <Pr bid="2">7</Pr>
+   <Pr bid="4" cx="0" PIN="7"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 92.5)">
+   <Pr bid="2">14</Pr>
+   <Pr bid="4" cx="0" PIN="14"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 2.5)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" cx="5" PIN="1"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 17.5)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" cx="5" PIN="2"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 32.5)">
+   <Pr bid="2">3</Pr>
+   <Pr bid="4" cx="5" PIN="3"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 47.5)">
+   <Pr bid="2">4</Pr>
+   <Pr bid="4" cx="5" PIN="4"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 62.5)">
+   <Pr bid="2">5</Pr>
+   <Pr bid="4" cx="5" PIN="5"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 77.5)">
+   <Pr bid="2">6</Pr>
+   <Pr bid="4" cx="5" PIN="6"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 92.5)">
+   <Pr bid="2">8</Pr>
+   <Pr bid="4" cx="5" PIN="8"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 107.5)">
+   <Pr bid="2">9</Pr>
+   <Pr bid="4" cx="5" PIN="9"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 122.5)">
+   <Pr bid="2">10</Pr>
+   <Pr bid="4" cx="5" PIN="10"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 137.5)">
+   <Pr bid="2">11</Pr>
+   <Pr bid="4" cx="5" PIN="11"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 152.5)">
+   <Pr bid="2">12</Pr>
+   <Pr bid="4" cx="5" PIN="12"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.9 167.5)">
+   <Pr bid="2">13</Pr>
+   <Pr bid="4" cx="5" PIN="13"/>
+  </Bl>
+ </svg>
+</El>

@@ -1,0 +1,125 @@
+<El Name="Регулятор отопления и ГВС ОВЕН ТРМ32-Щ4.01.RS">
+ <TYPE>прибор</TYPE>
+ <SNAME>Регулятор отопления и ГВС</SNAME>
+ <FAMILY>ТРМ32</FAMILY>
+ <MARK>ТРМ32-Щ4.01.RS</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <PRM>входы 50М или 50П, RS-485</PRM>
+ <SOURCE>https://owen.ru/product/trm32</SOURCE>
+ <PROTOCOL name="Modbus RTU" interface="RS-485" source="https://owen.ru/downloads/re_trm32_shh7.pdf">
+  <NOTE name="Исполнение">ТРМ32-Щ4 с RS-485. В таблице Е.5 для Щ4 приведены четыре температуры и три уставки. Все семь значений доступны только для чтения.</NOTE>
+  <NOTE name="Адресация">Указан начальный адрес в HEX. Каждое значение занимает два соседних 16-битных регистра, от 0080–0081 до 008C–008D. Коды ошибок измерения приведены в таблице Е.6.</NOTE>
+  <REGISTER address="0080" name="Температура наружного воздуха" access="R" scale="Float32 (IEEE 754), 2 регистра" page="52"/>
+  <REGISTER address="0082" name="Температура обратной воды" access="R" scale="Float32 (IEEE 754), 2 регистра" page="52"/>
+  <REGISTER address="0084" name="Температура отопления" access="R" scale="Float32 (IEEE 754), 2 регистра" page="52"/>
+  <REGISTER address="0086" name="Температура ГВС" access="R" scale="Float32 (IEEE 754), 2 регистра" page="52"/>
+  <REGISTER address="0088" name="Рассчитанная уставка температуры обратной воды отопления" access="R" scale="Float32 (IEEE 754), 2 регистра" page="52"/>
+  <REGISTER address="008A" name="Рассчитанная уставка отопления" access="R" scale="Float32 (IEEE 754), 2 регистра" page="52"/>
+  <REGISTER address="008C" name="Уставка температуры горячего водоснабжения" access="R" scale="Float32 (IEEE 754), 2 регистра" page="52"/>
+ </PROTOCOL>
+ <PARAMETERS source="https://owen.ru/product/msd200/example">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus RTU" default="—" access="—"/>
+  </GROUP>
+ </PARAMETERS>
+ <!-- Схема и назначение клемм для Щ4, тип входа 01. https://owen.ru/uploads/trm32-sh4.pdf#page=4 -->
+ <var id="POS" name="Позиционное обозначение" type="s" default="A5"/>
+ <var id="pins" name="Видимые клеммы через пробел (* — все на схеме)" default="*"/>
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По схеме отопления"/>
+  <opt value="standard" name="Обычная"/>
+  <opt value="compact" name="Компактная"/>
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 25.3 131">
+  <Bl0 Name="Font"/>
+  <Device pos="{POS}" mark="ТРМ32-Щ4.01.RS" pins="{pins}" layout="{device_layout}" source-box="-1 -7 25.3 131">
+   <Bl Name="Dev">
+    <Pr bid="1" width="23.3" height="123" id="body"/>
+    <Pr bid="2" x="11.65" y="-2">{POS}</Pr>
+    <Pr bid="3" id="mark" x="11.65" display="none">ТРМ32-Щ4.01.RS</Pr>
+   </Bl>
+   <Group block="P230" side="L" title="Питание ~220 В">
+    <Pin n="45" text="45" transform="translate(0 6.4)" source-block="Trm" requires="46" label="~220 В">
+     <Pr bid="2">45</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="46" text="46" transform="translate(0 11.4)" source-block="Trm" requires="45" label="~220 В">
+     <Pr bid="2">46</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="DR" side="L" title="Клапан отопления">
+    <Pin n="2" text="2" transform="translate(0 22.9)" source-block="Trm" requires="4 5" label="Открыть">
+     <Pr bid="2">2</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="4" text="4" transform="translate(0 27.9)" source-block="Trm" requires="2 5" label="Общий">
+     <Pr bid="2">4</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="5" text="5" transform="translate(0 32.9)" source-block="Trm" requires="2 4" label="Закрыть">
+     <Pr bid="2">5</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Наружный воздух">
+    <Pin n="33" text="33" transform="translate(0 45.1)" source-block="Trm" requires="34 35" label="Тнар.">
+     <Pr bid="2">33</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="34" text="34" transform="translate(0 50.1)" source-block="Trm" requires="33 35" label="Тнар.">
+     <Pr bid="2">34</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="35" text="35" transform="translate(0 55.1)" source-block="Trm" requires="33 34" label="Тнар.">
+     <Pr bid="2">35</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Обратная вода">
+    <Pin n="36" text="36" transform="translate(0 64.9)" source-block="Trm" requires="37 38" label="Тобр.">
+     <Pr bid="2">36</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="37" text="37" transform="translate(0 69.9)" source-block="Trm" requires="36 38" label="Тобр.">
+     <Pr bid="2">37</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="38" text="38" transform="translate(0 74.9)" source-block="Trm" requires="36 37" label="Тобр.">
+     <Pr bid="2">38</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="AI" side="L" title="Контур отопления">
+    <Pin n="39" text="39" transform="translate(0 87.1)" source-block="Trm" requires="40 41" label="Тотоп.">
+     <Pr bid="2">39</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="40" text="40" transform="translate(0 92.1)" source-block="Trm" requires="39 41" label="Тотоп.">
+     <Pr bid="2">40</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="41" text="41" transform="translate(0 97.1)" source-block="Trm" requires="39 40" label="Тотоп.">
+     <Pr bid="2">41</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="R485" side="L" title="RS-485">
+    <Pin n="57" id="pin57" text="57" transform="translate(0 109.7)" source-block="Trm" requires="58" label="RS+/A">
+     <Pr bid="2">57</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" id="busABox" y="107.2" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" id="busALabel" y="110.9" font-size="3.65" class="text" text-anchor="middle">RS+/A</text>
+    <Pin n="58" id="pin58" text="58" transform="translate(0 114.7)" source-block="Trm" requires="57" label="RS−/B">
+     <Pr bid="2">58</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" id="busBBox" y="112.2" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" id="busBLabel" y="115.9" font-size="3.65" class="text" text-anchor="middle">RS−/B</text>
+   </Group>
+  </Device>
+ </svg>
+</El>

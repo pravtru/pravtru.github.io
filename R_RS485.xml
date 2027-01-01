@@ -1,0 +1,16 @@
+<El Name="Согласующий резистор для RS-485">
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Согласующий резистор RS-485</SNAME>
+ <MARK>120 Ом</MARK>
+ <UNIT>шт</UNIT>
+ <PIN>1</PIN><PIN>2</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="R1"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -6 26 9">
+  <Bl0 Name="Font"/>
+  <Bl Name="R1">
+   <Pr bid="caption" x="21" y="-2.5">{POS}</Pr>
+  </Bl>
+  <circle cx="0" cy="0" r="0" PIN="1"/>
+  <circle cx="20" cy="0" r="0" PIN="2"/>
+ </svg>
+</El>

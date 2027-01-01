@@ -1,0 +1,30 @@
+<El Name="Термометр сопротивления ОВЕН ДТС045Л-100П.В2.120">
+ <TYPE>прибор</TYPE>
+ <SNAME>Термометр сопротивления</SNAME>
+ <FAMILY>ДТСхх5</FAMILY>
+ <MARK>ДТС045Л-100П.В2.120</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/dtshh5_termosoprotivleniya_s_kommutatcionnoj_golovkoj</SOURCE>
+ <PRM>100П, класс B, 2 провода, 120 мм, увеличенная пластмассовая головка</PRM>
+ <FUNC>TE</FUNC>
+ <var id="POS" name="Позиционное обозначение" type="s" default="T51"/>
+ <PIN>1</PIN><PIN>2</PIN>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA">
+   <Pr bid="2">TE</Pr>
+   <Pr bid="3">{POS}</Pr>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -1 19 16">
+  <Bl0 Name="Font"/>
+  <Bl Name="TSP" transform="translate(7 8)">
+   <Pr bid="terminals" display="none"/>
+   <Pr bid="position" x="6" y="-2">{POS}</Pr>
+  </Bl>
+  <path d="M 17 0 H 0 V 10 H 7" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <circle cx="17" cy="0" r="0" PIN="1"/>
+  <circle cx="17" cy="10" r="0" PIN="2"/>
+ </svg>
+</El>

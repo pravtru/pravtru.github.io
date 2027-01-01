@@ -1,0 +1,51 @@
+<El Name="Преобразователь избыточного давления ОВЕН ПД100-ДИ0,6-0,5.И.11">
+ <TYPE>прибор</TYPE>
+ <SNAME>Преобразователь избыточного давления</SNAME>
+ <FAMILY>ПД100 · 1х1</FAMILY>
+ <MARK>ПД100-ДИ0,6-0,5.И.11</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/datchik_preobrazovatel_izbitochnogo_davleniya_PD100_dlya_nasosov_kotelnykh_vodosnabzheniya</SOURCE>
+ <FUNC>PT</FUNC>
+ <PRM>0…0,6 МПа, 4–20 мА, двухпроводный</PRM>
+ <PIN>plus</PIN><PIN>minus</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="ДД1"/>
+ <var id="LNK_plus" name="Цепь питания (+)" type="s" default="325"/>
+ <var id="LNK_minus" name="Сигнальная цепь (−)" type="s" default="329"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SA" viewBox="-7 -7 14 14">
+  <Bl0 Name="Font"/>
+  <Bl Name="PriborSA"><Pr bid="2">PT</Pr><Pr bid="3">{POS}</Pr></Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 20.3 22.2">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="18.3" height="14.2"/>
+   <Pr bid="2" x="9.15" y="-2">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(13.3 4.6)">
+   <Pr bid="2">+</Pr><Pr bid="4" cx="5" PIN="plus"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(13.3 9.6)">
+   <Pr bid="2">−</Pr><Pr bid="4" cx="5" PIN="minus"/>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-2 -1 24 32">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="20" height="15"/>
+   <Pr bid="2" display="none"/>
+   <Pr bid="3" x="10" y="6.25">ПД100</Pr>
+  </Bl>
+  <path d="M 0 10 H 20 M 10 10 V 15 M 5 15 V 30 M 15 15 V 30 M 17.5 17.5 H 20 V 30" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <path d="M 15 30 H 20" fill="none" stroke="#000000" stroke-width="0.4"/>
+  <rect x="2.5" y="15.5" rx="2" width="15" height="4" fill="none" stroke="#000000" stroke-width="0.2" stroke-dasharray="1.5 0.8"/>
+  <circle cx="17.5" cy="17.5" r="0.5" fill="#000000"/>
+  <g class="text" font-size="3.65" text-anchor="middle">
+   <text x="5" y="13.7">+</text><text x="15" y="13.7">−</text>
+   <text transform="translate(4.2 24.7) rotate(-90)">{LNK_plus}</text>
+   <text transform="translate(14.2 24.7) rotate(-90)">{LNK_minus}</text>
+  </g>
+  <circle cx="5" cy="30" r="0" PIN="plus"/>
+  <circle cx="15" cy="30" r="0" PIN="minus"/>
+ </svg>
+</El>

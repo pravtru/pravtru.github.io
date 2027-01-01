@@ -1,0 +1,60 @@
+<El Name="Электропривод регулирующего клапана 24 В, 0–10 В">
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Электропривод регулирующего клапана</SNAME>
+ <PRM>питание 24 В постоянного тока, управление 0–10 В</PRM>
+ <UNIT>шт</UNIT>
+ <var id="POS" name="Позиционное обозначение" type="s" default="CV1"/>
+ <PIN>1</PIN><PIN>2</PIN><PIN>3</PIN>
+ <!-- Условные выводы привода без привязки к изготовителю. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 20 28">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="18" height="20"/>
+   <Pr bid="2" x="9">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 5)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" PIN="1"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 10)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" PIN="2"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 15)">
+   <Pr bid="2">3</Pr>
+   <Pr bid="4" PIN="3"/>
+  </Bl>
+ </svg>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SV" viewBox="-1 -7 17 38">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="15" height="18"/>
+   <Pr bid="2" x="7.5">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 15.5)">
+   <Pr bid="2">1</Pr>
+   <Pr bid="4" cx="2.5" cy="14.5" PIN="1"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(5 15.5)">
+   <Pr bid="2">2</Pr>
+   <Pr bid="4" cx="2.5" cy="14.5" PIN="2"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(10 15.5)">
+   <Pr bid="2">3</Pr>
+   <Pr bid="4" cx="2.5" cy="14.5" PIN="3"/>
+  </Bl>
+  <path d="M 2.5 18 V 30 M 7.5 18 V 30 M 12.5 18 V 30" stroke="#000000" stroke-width="0.2" fill="none"/>
+  <!-- Экран входит в кабель. У привода остаются три контактных вывода. -->
+  <g stroke="#000000" stroke-width="0.2" fill="none">
+   <ellipse cx="7.5" cy="27.2" rx="6.5" ry="1.3" stroke-dasharray="1.2 0.8"/>
+   <circle cx="14" cy="27.2" r="0.5" fill="#000000"/>
+   <path d="M 14 27.2 H 16 V 30"/>
+   <path d="M 12.5 30 H 16" stroke-width="0.4"/>
+  </g>
+  <g class="text" font-size="3.65" text-anchor="middle">
+   <text transform="translate(1.7 22) rotate(-90)">{LNK_1}</text>
+   <text transform="translate(6.7 22) rotate(-90)">{LNK_2}</text>
+   <text transform="translate(11.7 22) rotate(-90)">{LNK_3}</text>
+  </g>
+ </svg>
+</El>

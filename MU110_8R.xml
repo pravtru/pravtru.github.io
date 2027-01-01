@@ -1,0 +1,244 @@
+<El Name="Модуль дискретного вывода ОВЕН МУ110-224.8Р">
+ <TYPE>прибор</TYPE>
+ <SNAME>Модуль дискретного вывода, 8 реле, RS-485</SNAME>
+ <FAMILY>МУ110-8Р</FAMILY>
+ <MARK>МУ110-224.8Р</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/moduli_diskretnogo_vivoda_s_interfejsom_rs_485</SOURCE>
+ <PROTOCOL name="Modbus RTU / ASCII" interface="RS-485" source="https://docs.owen.ru/product/moduli_diskretnogo_vivoda_s_interfejsom_rs_485/468">
+  <NOTE name="Адресация">В таблице указан начальный адрес в HEX. Учитывайте исполнение, версию ПО, тип данных и длину значения. Для настройки сверяйтесь с руководством ОВЕН.</NOTE>
+  <NOTE name="Права доступа">Если права для отдельного регистра не подтверждены, в таблице указано «Уточнить доступ».</NOTE>
+  <REGISTER address="0000" name="Коэффициент заполнения ШИМ на выходе 1" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0001" name="Коэффициент заполнения ШИМ на выходе 2" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0002" name="Коэффициент заполнения ШИМ на выходе 3" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0003" name="Коэффициент заполнения ШИМ на выходе 4" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0004" name="Коэффициент заполнения ШИМ на выходе 5" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0005" name="Коэффициент заполнения ШИМ на выходе 6" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0006" name="Коэффициент заполнения ШИМ на выходе 7" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0007" name="Коэффициент заполнения ШИМ на выходе 8" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0010" name="Безопасное состояние выхода 1" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0011" name="Безопасное состояние выхода 2" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0012" name="Безопасное состояние выхода 3" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0013" name="Безопасное состояние выхода 4" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0014" name="Безопасное состояние выхода 5" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0015" name="Безопасное состояние выхода 6" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0016" name="Безопасное состояние выхода 7" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0017" name="Безопасное состояние выхода 8" access="check" scale="Uint16 · 0…1000 (0,1 %)"/>
+  <REGISTER address="0020" name="Период ШИМ на выходе 1" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0021" name="Период ШИМ на выходе 2" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0022" name="Период ШИМ на выходе 3" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0023" name="Период ШИМ на выходе 4" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0024" name="Период ШИМ на выходе 5" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0025" name="Период ШИМ на выходе 6" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0026" name="Период ШИМ на выходе 7" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0027" name="Период ШИМ на выходе 8" access="check" scale="Uint16 · 1…900 с"/>
+  <REGISTER address="0032" name="Битовая маска значений выходов" access="check" scale="Uint16 · 0…255"/>
+  <REGISTER address="0209" name="Скорость обмена, кбит/с" access="check" scale="Uint16"/>
+  <REGISTER address="020A" name="Размер данных" access="check" scale="Uint16 · 0 – 7; 1 – 8"/>
+  <REGISTER address="020B" name="Количество стоп-бит" access="check" scale="Uint16 · 0 – 1 стоп-бит; 1 – 2 стоп-бита"/>
+  <REGISTER address="020C" name="Контроль четности" access="check" scale="Uint16"/>
+  <REGISTER address="020D" name="Задержка ответа" access="check" scale="Uint16 · 0…45 мс"/>
+  <REGISTER address="020F" name="Адрес прибора" access="check" scale="Uint16 · 1…255"/>
+  <REGISTER address="0211" name="Длина сетевого адреса" access="check" scale="Uint16 · 0 – 8; 1 – 11"/>
+  <REGISTER address="0030" name="Максимальный сетевой тайм-аут" access="check" scale="Uint16 · 0…600 с"/>
+  <REGISTER address="F000" name="Имя прибора" access="check" scale="String8"/>
+  <REGISTER address="F010" name="Версия прибора" access="check" scale="String8"/>
+ </PROTOCOL>
+ <PARAMETERS source="https://docs.owen.ru/product/moduli_diskretnogo_vivoda_s_interfejsom_rs_485/468">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus RTU / ASCII" default="—" access="—"/>
+  </GROUP>
+  <GROUP id="REG" name="Параметры прибора">
+   <PARAM code="0x0032" name="Битовая маска значений выходов" range="Uint16 · 0…255" default="—" access="check"/>
+   <PARAM code="0x0209" name="Скорость обмена, кбит/с" range="Uint16" default="—" access="check"/>
+   <PARAM code="0x020C" name="Контроль четности" range="Uint16" default="—" access="check"/>
+   <PARAM code="0x020D" name="Задержка ответа" range="Uint16 · 0…45 мс" default="—" access="check"/>
+  </GROUP>
+ </PARAMETERS>
+ <var id="POS" name="Позиционное обозначение" type="s" default="A3"/>
+ <var id="pins" name="Видимые клеммы через пробел (* — все)" default="*"/>
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По схеме управления насосами"/>
+  <opt value="standard" name="Обычная"/>
+  <opt value="compact" name="Компактная"/>
+ </var>
+ <!-- Назначение контактов по таблице 5.2 и рисунку 5.5 руководства МУ110-224.8Р. -->
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 27 218">
+  <Bl0 Name="Font"/>
+  <Device pos="{POS}" mark="МУ110-224.8Р" pins="{pins}" layout="{device_layout}" source-box="-1 -7 27 218">
+   <Bl Name="Dev">
+    <Pr bid="1" width="25" height="210" id="body"/>
+    <Pr bid="2" x="12.5" y="-2">{POS}</Pr>
+    <Pr bid="3" x="12.5" y="208.8" id="model">МУ110-224.8Р</Pr>
+   </Bl>
+   <Group block="P230" side="L" title="Питание">
+    <Pin n="1" text="1" transform="translate(0 11.4)" source-block="Trm" requires="2" label="~220 В / 0 В">
+     <Pr bid="2">1</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="2" text="2" transform="translate(0 16.4)" source-block="Trm" requires="1" label="~220 В / +24 В">
+     <Pr bid="2">2</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="8.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="12.6" font-size="3.65" class="text" text-anchor="middle">~220 В</text>
+    <rect x="5" y="13.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="17.6" font-size="3.65" class="text" text-anchor="middle">~220 В</text>
+   </Group>
+   <Group block="DR" side="L" title="Выход 3">
+    <Pin n="9" text="9" transform="translate(0 87.4)" source-block="Trm" requires="8 10" label="DO3B (общий)">
+     <Pr bid="2">9</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="8" text="8" transform="translate(0 92.4)" source-block="Trm" requires="9 10" label="DO3C (НО)">
+     <Pr bid="2">8</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="10" text="10" transform="translate(0 97.4)" source-block="Trm" requires="9 8" label="DO3A (НЗ)">
+     <Pr bid="2">10</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="84.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="88.6" font-size="3.65" class="text" text-anchor="middle">DO3 B</text>
+    <rect x="5" y="89.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="93.6" font-size="3.65" class="text" text-anchor="middle">DO3 C</text>
+    <rect x="5" y="94.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="98.6" font-size="3.65" class="text" text-anchor="middle">DO3 A</text>
+   </Group>
+   <Group block="DR" side="L" title="Выход 4">
+    <Pin n="11" text="11" transform="translate(0 177.4)" source-block="Trm" requires="12" label="DO4B (НО)">
+     <Pr bid="2">11</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="12" text="12" transform="translate(0 182.4)" source-block="Trm" requires="11" label="DO4A (общий)">
+     <Pr bid="2">12</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="174.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="178.6" font-size="3.65" class="text" text-anchor="middle">DO4 B</text>
+    <rect x="5" y="179.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="183.6" font-size="3.65" class="text" text-anchor="middle">DO4 A</text>
+   </Group>
+   <Group block="DR" side="R" title="Выход 1">
+    <Pin n="5" text="5" transform="translate(20 67.4)" source-block="Trm" requires="4 3" label="DO1A (НЗ)">
+     <Pr bid="2">5</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="4" text="4" transform="translate(20 72.4)" source-block="Trm" requires="5 3" label="DO1B (общий)">
+     <Pr bid="2">4</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="3" text="3" transform="translate(20 77.4)" source-block="Trm" requires="5 4" label="DO1C (НО)">
+     <Pr bid="2">3</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="10" y="64.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="68.6" font-size="3.65" class="text" text-anchor="middle">DO1 A</text>
+    <rect x="10" y="69.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="73.6" font-size="3.65" class="text" text-anchor="middle">DO1 B</text>
+    <rect x="10" y="74.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="78.6" font-size="3.65" class="text" text-anchor="middle">DO1 C</text>
+   </Group>
+   <Group block="DR" side="R" title="Выход 5">
+    <Pin n="15" text="15" transform="translate(20 107.4)" source-block="Trm" requires="16 17" label="DO5A (НЗ)">
+     <Pr bid="2">15</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="16" text="16" transform="translate(20 112.4)" source-block="Trm" requires="15 17" label="DO5B (общий)">
+     <Pr bid="2">16</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="17" text="17" transform="translate(20 117.4)" source-block="Trm" requires="15 16" label="DO5C (НО)">
+     <Pr bid="2">17</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="10" y="104.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="108.6" font-size="3.65" class="text" text-anchor="middle">DO5 A</text>
+    <rect x="10" y="109.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="113.6" font-size="3.65" class="text" text-anchor="middle">DO5 B</text>
+    <rect x="10" y="114.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="118.6" font-size="3.65" class="text" text-anchor="middle">DO5 C</text>
+   </Group>
+   <Group block="DR" side="R" title="Выход 6">
+    <Pin n="18" text="18" transform="translate(20 122.4)" source-block="Trm" requires="19" label="DO6A (общий)">
+     <Pr bid="2">18</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="19" text="19" transform="translate(20 127.4)" source-block="Trm" requires="18" label="DO6B (НО)">
+     <Pr bid="2">19</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="10" y="119.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="123.6" font-size="3.65" class="text" text-anchor="middle">DO6 A</text>
+    <rect x="10" y="124.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="128.6" font-size="3.65" class="text" text-anchor="middle">DO6 B</text>
+   </Group>
+   <Group block="DR" side="R" title="Выход 7">
+    <Pin n="20" text="20" transform="translate(20 132.4)" source-block="Trm" requires="21 22" label="DO7A (НЗ)">
+     <Pr bid="2">20</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="21" text="21" transform="translate(20 137.4)" source-block="Trm" requires="20 22" label="DO7B (общий)">
+     <Pr bid="2">21</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="22" text="22" transform="translate(20 142.4)" source-block="Trm" requires="20 21" label="DO7C (НО)">
+     <Pr bid="2">22</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="10" y="129.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="133.6" font-size="3.65" class="text" text-anchor="middle">DO7 A</text>
+    <rect x="10" y="134.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="138.6" font-size="3.65" class="text" text-anchor="middle">DO7 B</text>
+    <rect x="10" y="139.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="143.6" font-size="3.65" class="text" text-anchor="middle">DO7 C</text>
+   </Group>
+   <Group block="DR" side="R" title="Выход 8">
+    <Pin n="23" text="23" transform="translate(20 147.4)" source-block="Trm" requires="24" label="DO8A (общий)">
+     <Pr bid="2">23</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="24" text="24" transform="translate(20 152.4)" source-block="Trm" requires="23" label="DO8B (НО)">
+     <Pr bid="2">24</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="10" y="144.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="148.6" font-size="3.65" class="text" text-anchor="middle">DO8 A</text>
+    <rect x="10" y="149.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="153.6" font-size="3.65" class="text" text-anchor="middle">DO8 B</text>
+   </Group>
+   <Group block="DR" side="R" title="Выход 2">
+    <Pin n="6" text="6" transform="translate(20 162.4)" source-block="Trm" requires="7" label="DO2B (НО)">
+     <Pr bid="2">6</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <Pin n="7" text="7" transform="translate(20 167.4)" source-block="Trm" requires="6" label="DO2A (общий)">
+     <Pr bid="2">7</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="10" y="159.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="163.6" font-size="3.65" class="text" text-anchor="middle">DO2 B</text>
+    <rect x="10" y="164.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="15" y="168.6" font-size="3.65" class="text" text-anchor="middle">DO2 A</text>
+   </Group>
+   <Group block="R485" side="L" title="RS-485">
+    <Pin n="13" text="13" transform="translate(0 197.4)" source-block="Trm" requires="14" label="B" id="pin13">
+     <Pr bid="2">13</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="14" text="14" transform="translate(0 202.4)" source-block="Trm" requires="13" label="A" id="pin14">
+     <Pr bid="2">14</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <g id="bus">
+    <rect x="5" y="194.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="198.6" font-size="3.65" class="text" text-anchor="middle">B</text>
+    <rect x="5" y="199.9" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="10" y="203.6" font-size="3.65" class="text" text-anchor="middle">A</text>
+    </g>
+   </Group>
+  </Device>
+ </svg>
+</El>

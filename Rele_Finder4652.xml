@@ -1,0 +1,15 @@
+<El Name="Промежуточное реле Finder с колодкой 97.P2">
+ <TYPE>электроаппарат</TYPE>
+ <MARK>46.52.8.230.0054</MARK><MAKER>Finder</MAKER><UNIT>шт</UNIT>
+ <PRM>с колодкой 97.P2</PRM>
+ <PIN>A1</PIN><PIN>A2</PIN><PIN>11</PIN><PIN>14</PIN>
+ <svg tip="SP" viewBox="-6 -14 27 42" xmlns="http://www.w3.org/2000/svg">
+  <Bl0 Name="Font"/>
+  <Bl Name="KT"><Pr bid="2">{POS}</Pr></Bl>
+  <circle cx="0" cy="0" r="0" PIN="A1"/><circle cx="15" cy="0" r="0" PIN="A2"/>
+  <g id="contact" transform="translate(0 20)">
+   <Bl Name="NO"><Pr bid="2">{POS}</Pr><Pr bid="3">11</Pr><Pr bid="4">14</Pr></Bl>
+   <circle cx="0" cy="0" r="0" PIN="11"/><circle cx="15" cy="0" r="0" PIN="14"/>
+  </g>
+ </svg>
+</El>

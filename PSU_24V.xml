@@ -1,0 +1,30 @@
+<El Name="Блок питания 24 В постоянного тока">
+ <TYPE>электроаппарат</TYPE>
+ <SNAME>Блок питания 24 В</SNAME>
+ <UNIT>шт</UNIT>
+ <PIN>L</PIN><PIN>N</PIN><PIN>+</PIN><PIN>-</PIN>
+ <var id="POS" name="Позиционное обозначение" type="s" default="G1"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 18.7 26.3">
+  <Bl0 Name="Font"/>
+  <Bl Name="Dev">
+   <Pr bid="1" width="16.7" height="18.3"/>
+   <Pr bid="2" x="0" y="-1.5" text-anchor="start">{POS}</Pr>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 6.7)">
+   <Pr bid="2">L</Pr>
+   <Pr bid="4" cx="0" PIN="L"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(0 11.7)">
+   <Pr bid="2">N</Pr>
+   <Pr bid="4" cx="0" PIN="N"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.7 6.7)">
+   <Pr bid="2">+</Pr>
+   <Pr bid="4" cx="5" PIN="+"/>
+  </Bl>
+  <Bl Name="Trm" transform="translate(11.7 11.7)">
+   <Pr bid="2">−</Pr>
+   <Pr bid="4" cx="5" PIN="-"/>
+  </Bl>
+ </svg>
+</El>

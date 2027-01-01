@@ -1,0 +1,199 @@
+<Prj Name="ОВЕН. Управление клапанами с МУ110-224.6У">
+ <var id="valves" name="Количество приводов (1 — отопление, 2 — отопление и подпитка)" type="i" min="1" max="2" default="2"/>
+ <var id="length" name="CV{index}. Длина кабеля, м" type="i" min="1" repeat="valves" default="14" defaults="14 20"/>
+
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит автоматизации</SNAME><POS>ЩА</POS><TPL>Shchit_ShA</TPL>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+   <OBJS>
+    <OBJ id="module">
+     <SNAME>Модуль аналогового вывода</SNAME><POS>A4</POS><TPL>MU110_6U</TPL><QTY>1</QTY>
+     <PINS IF="valves=1">1 2 4 5 6</PINS>
+     <PINS IF="valves=2">1 2 4 5 6 7 8 9</PINS>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+   </OBJS>
+  </OBJ>
+  <REPEAT COUNT="{valves}" INDEX="n">
+   <OBJ id="drive{n}">
+    <SNAME>Электропривод регулирующего клапана</SNAME>
+    <POS>CV{n}</POS><TPL>CV_24_010V</TPL><QTY>1</QTY>
+    <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    <VIEW>
+     <TYPE>схема внешних соединений</TYPE><REF>sv</REF>
+     <SNAME IF="n=1">Регулятор отопления</SNAME>
+     <SNAME IF="n=2">Регулятор подпитки</SNAME>
+    </VIEW>
+   </OBJ>
+   <OBJ id="cable{n}">
+    <SNAME>Кабель сигнальный экранированный</SNAME><POS>{n+10}</POS><TPL>Kabel</TPL>
+    <MARK>SAS 4х0,5</MARK><QTY>{length_{n}}</QTY>
+    <FROM><SNAME>ЩА</SNAME></FROM><TO><SNAME>CV{n}</SNAME></TO>
+    <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+   </OBJ>
+  </REPEAT>
+ </OBJS>
+
+ <CHAINS>
+  <CHAIN id="phase" number="808">
+   <PIN id="l" object="A4" name="1"/>
+   <ROUTE d="M {l.x} {l.y} H 45"/>
+  </CHAIN>
+  <CHAIN id="neutral" number="N">
+   <PIN id="n" object="A4" name="2"/>
+   <ROUTE d="M {n.x} {n.y} H 45"/>
+  </CHAIN>
+  <!-- Входы питания ЦАП и приводы используют две общие цепи. -->
+  <CHAIN id="zero" number="804">
+   <REPEAT COUNT="{valves}" INDEX="n">
+    <PIN id="b{n}" object="A4" name="{n*3+2}"/>
+    <PIN id="v{n}" object="CV{n}" name="1"/>
+   </REPEAT>
+   <ROUTE d="M 119 29 V {b{valves}.y} M {b1.x} {b1.y} L {v1.x} {v1.y}"/>
+   <ROUTE IF="valves=2" d="M {b2.x} {b2.y} L {v2.x} {v2.y}"/>
+  </CHAIN>
+  <CHAIN id="plus" number="803">
+   <REPEAT COUNT="{valves}" INDEX="n">
+    <PIN id="c{n}" object="A4" name="{n*3+3}"/>
+    <PIN id="v{n}" object="CV{n}" name="2"/>
+   </REPEAT>
+   <ROUTE d="M 112 29 V {c{valves}.y} M {c1.x} {c1.y} L {v1.x} {v1.y}"/>
+   <ROUTE IF="valves=2" d="M {c2.x} {c2.y} L {v2.x} {v2.y}"/>
+  </CHAIN>
+  <CHAIN id="signal1" number="23">
+   <PIN id="a" object="A4" name="4"/><PIN id="v" object="CV1" name="3"/>
+   <ROUTE d="M {a.x} {a.y} L {v.x} {v.y}"/>
+  </CHAIN>
+  <CHAIN id="signal2" number="14" IF="valves=2">
+   <PIN id="a" object="A4" name="7"/><PIN id="v" object="CV2" name="3"/>
+   <ROUTE d="M {a.x} {a.y} L {v.x} {v.y}"/>
+  </CHAIN>
+ </CHAINS>
+
+ <LNKS>
+  <REPEAT COUNT="{valves}" INDEX="n">
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_zero}</POS>
+    <FROM><SNAME>A4</SNAME><PIN>{n*3+2}</PIN></FROM>
+    <TO><SNAME>CV{n}</SNAME><PIN>1</PIN></TO><VIA>{n+10}</VIA>
+   </LNK>
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_plus}</POS>
+    <FROM><SNAME>A4</SNAME><PIN>{n*3+3}</PIN></FROM>
+    <TO><SNAME>CV{n}</SNAME><PIN>2</PIN></TO><VIA>{n+10}</VIA>
+   </LNK>
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_signal{n}}</POS>
+    <FROM><SNAME>A4</SNAME><PIN>{n*3+1}</PIN></FROM>
+    <TO><SNAME>CV{n}</SNAME><PIN>3</PIN></TO><VIA>{n+10}</VIA>
+   </LNK>
+  </REPEAT>
+  <LNK IF="valves=2">
+   <TYPE>цепь</TYPE><POS>{chain_zero}</POS>
+   <FROM><SNAME>A4</SNAME><PIN>5</PIN></FROM><TO><SNAME>A4</SNAME><PIN>8</PIN></TO>
+  </LNK>
+  <LNK IF="valves=2">
+   <TYPE>цепь</TYPE><POS>{chain_plus}</POS>
+   <FROM><SNAME>A4</SNAME><PIN>6</PIN></FROM><TO><SNAME>A4</SNAME><PIN>9</PIN></TO>
+  </LNK>
+ </LNKS>
+
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT id="sp">
+     <SNAME>Управление регулирующими клапанами. Схема электрическая принципиальная</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <ObjView Name="module" transform="translate(77.5 20.7)"/>
+      <ObjView Name="drive1" transform="translate(127 32)"/>
+      <ObjView Name="drive2" IF="valves=2" transform="translate(127 60.4)"/>
+      <ChainPath ref="phase" index="1"/>
+      <ChainPath ref="neutral" index="1"/>
+      <ChainPath ref="zero" index="1"/>
+      <ChainPath ref="plus" index="1"/>
+      <ChainPath ref="signal1" index="1"/>
+      <circle cx="119" cy="37" r="0.5"/>
+      <circle cx="112" cy="42" r="0.5"/>
+      <g IF="valves=2">
+       <ChainPath ref="zero" index="2"/>
+       <ChainPath ref="plus" index="2"/>
+       <ChainPath ref="signal2" index="1"/>
+       <circle cx="119" cy="65.4" r="0.5"/>
+       <circle cx="112" cy="70.4" r="0.5"/>
+      </g>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="61" y="24.2">{chain_phase}</text>
+       <text x="61" y="29.2">{chain_neutral}</text>
+       <text x="112" y="27.5">{chain_plus}</text>
+       <text x="119" y="27.5">{chain_zero}</text>
+       <text x="107" y="45.8">{chain_signal1}</text>
+       <text x="107" y="74.2" IF="valves=2">{chain_signal2}</text>
+      </g>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <path d="M 155 10 H 205 V 57 H 155 Z M 155 31 H 205" fill="none" stroke="#000000" stroke-width="0.2"/>
+       <text x="180" y="19">Питание модуля</text>
+       <text x="180" y="25">~220 В</text>
+       <text x="180" y="42">Регулятор отопления</text>
+       <text x="180" y="48">CV1, 0–10 В</text>
+       <g IF="valves=2">
+        <path d="M 155 57 V 84 H 205 V 57" fill="none" stroke="#000000" stroke-width="0.2"/>
+        <text x="180" y="69">Регулятор подпитки</text>
+        <text x="180" y="75">CV2, 0–10 В</text>
+       </g>
+      </g>
+      <g class="text" font-size="3.65">
+       <text x="235" y="78">1. Внешнее питание выходов A4 и приводов поступает по цепям {chain_plus} (+24 В) и {chain_zero} (0 В).</text>
+       <text x="235" y="86">2. Обозначения выводов привода условные. Сверить с паспортом выбранной модели.</text>
+       <text x="235" y="94">3. Входное сопротивление привода должно быть не менее 2 кОм.</text>
+      </g>
+     </svg>
+    </SHT>
+    <SHT id="sv" FIT_CABLE_MARKS="1" DEVICE_GAP="4">
+     <SNAME>Управление регулирующими клапанами. Схема внешних соединений</SNAME>
+     <TYPE>схема внешних соединений</TYPE><FMT>A3</FMT>
+     <svg tip="SV" viewBox="0 0 420 297">
+      <g class="text" font-size="3.65">
+       <text x="235" y="58" font-size="5.11">Подключение приводов к модулю A4</text>
+       <path d="M 235 64 H 403 M 235 76 H 403 M 235 86 H 403 M 235 64 V 86 M 260 64 V 86 M 285 64 V 86 M 323 64 V 86 M 361 64 V 86 M 403 64 V 86" stroke="#000000" stroke-width="0.2" fill="none"/>
+       <g text-anchor="middle">
+        <text x="247.5" y="71">Привод</text><text x="272.5" y="71">Кабель</text>
+        <text x="304" y="69">1 · 0 В</text><text x="304" y="74">Вывод A4</text>
+        <text x="342" y="69">2 · +24 В</text><text x="342" y="74">Вывод A4</text>
+        <text x="382" y="69">3 · 0–10 В</text><text x="382" y="74">Вывод A4</text>
+        <REPEAT COUNT="{valves}" INDEX="n">
+         <g transform="translate(0 {n*10+72})">
+          <text x="247.5" y="0">CV{n}</text><text x="272.5" y="0">{n+10}</text>
+          <text x="304" y="0">{n*3+2}</text><text x="342" y="0">{n*3+3}</text><text x="382" y="0">{n*3+1}</text>
+         </g>
+        </REPEAT>
+       </g>
+       <path IF="valves=2" d="M 235 86 V 96 H 403 V 86 M 260 86 V 96 M 285 86 V 96 M 323 86 V 96 M 361 86 V 96" stroke="#000000" stroke-width="0.2" fill="none"/>
+       <text x="235" y="108">Номера 1, 2 и 3 относятся к условным выводам привода. Четвёртая жила на схеме не задействована.</text>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME><TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Аппаратура щита ЩА</SNAME>
+     <OBJS><OBJ><REF>module</REF></OBJ></OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>2. Приборы по месту</SNAME>
+     <OBJS><REPEAT COUNT="{valves}" INDEX="n"><OBJ><REF>drive{n}</REF></OBJ></REPEAT></OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>3. Кабельная продукция</SNAME>
+     <OBJS><REPEAT COUNT="{valves}" INDEX="n"><OBJ><REF>cable{n}</REF></OBJ></REPEAT></OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>

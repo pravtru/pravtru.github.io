@@ -1,0 +1,22 @@
+<El Name="Кабель с тремя подключёнными жилами">
+ <TYPE>кабель</TYPE>
+ <SNAME>Кабель экранированный</SNAME>
+ <UNIT>м</UNIT>
+ <var id="POS" name="Номер кабеля" type="s" default="1"/>
+ <var id="MARK" name="Марка кабеля" type="s" default="КПСВЭВнг(А)-LSLTx 2х2х0,75"/>
+ <var id="QTY" name="Длина кабеля, м" type="i" min="1" default="25"/>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -6 61 12">
+  <Bl0 Name="Font"/>
+  <!-- Групповая линия, три независимые жилы с каждой стороны. -->
+  <Bl Name="Kbl" transform="translate(-15 -5)">
+   <Pr bid="horizontal" x2="74"/>
+   <Pr bid="position" font-size="5.11">{POS}</Pr>
+   <Pr bid="cable" x="54" font-size="3.65">{MARK}</Pr>
+   <Pr bid="length" x="54" y="9" font-size="3.65">{QTY} м</Pr>
+  </Bl>
+  <path d="M 0 -5 V 5 M 59 -5 V 5" stroke="#000000" stroke-width="0.2" fill="none"/>
+  <circle cx="0" cy="-5" r="0" PIN="1a"/><circle cx="59" cy="-5" r="0" PIN="1b"/>
+  <circle cx="0" cy="0" r="0" PIN="2a"/><circle cx="59" cy="0" r="0" PIN="2b"/>
+  <circle cx="0" cy="5" r="0" PIN="3a"/><circle cx="59" cy="5" r="0" PIN="3b"/>
+ </svg>
+</El>

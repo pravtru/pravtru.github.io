@@ -1,0 +1,214 @@
+<Prj Name="ОВЕН. Сеть RS-485 с ПЛК110 и СП310-Р">
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит автоматизации</SNAME><POS>ЩА</POS><TPL>Shchit_ShA</TPL>
+   <OBJS>
+    <OBJ id="plc">
+     <SNAME>Контроллер программируемый [М02]</SNAME><POS>A1</POS><TPL>PLC110_220_30RL</TPL><QTY>1</QTY>
+     <PINS>1 2 28 30</PINS>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="hmi">
+     <SNAME>Сенсорная панель оператора 10″</SNAME><POS>A2</POS><TPL>SP310_R</TPL><QTY>1</QTY>
+     <PINS>1 2 3 4 7</PINS>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="module">
+     <SNAME>Модуль дискретного вывода, 8 реле, RS-485</SNAME><POS>A3</POS><TPL>MU110_8R</TPL><QTY>1</QTY>
+     <PINS>1 2 13 14</PINS>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="trm">
+     <SNAME>Регулятор отопления и ГВС</SNAME><POS>A5</POS><TPL>TRM32_Sh4_01_RS</TPL><QTY>1</QTY>
+     <PINS>45 46 57 58</PINS>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="power">
+     <SNAME>Блок питания 24 В, 30 Вт</SNAME><POS>БП1</POS><TPL>DRC_24V30W1AZ</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="first">
+     <SNAME>Согласующий резистор RS-485</SNAME><POS>R1</POS><TPL>R_RS485</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="last">
+     <SNAME>Согласующий резистор RS-485</SNAME><POS>R2</POS><TPL>R_RS485</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+   </OBJS>
+  </OBJ>
+ </OBJS>
+
+ <CHAINS>
+  <CHAIN id="feed1" number="801">
+   <PIN id="p" object="A1" name="1"/>
+   <ROUTE d="M {p.x} {p.y} H 26"/>
+  </CHAIN>
+  <CHAIN id="feed3" number="802">
+   <PIN id="p" object="A3" name="1"/>
+   <ROUTE d="M {p.x} {p.y} H 135"/>
+  </CHAIN>
+  <CHAIN id="feed5" number="803">
+   <PIN id="p" object="A5" name="45"/>
+   <ROUTE d="M {p.x} {p.y} H 182"/>
+  </CHAIN>
+  <CHAIN id="supply" number="804">
+   <PIN id="p" object="БП1" name="L"/>
+   <ROUTE d="M {p.x} {p.y} V 12"/>
+  </CHAIN>
+  <CHAIN id="neutral" number="N">
+   <PIN id="plc" object="A1" name="2"/>
+   <PIN id="mu" object="A3" name="2"/>
+   <PIN id="trm" object="A5" name="46"/>
+   <PIN id="bp" object="БП1" name="N"/>
+   <ROUTE d="M {plc.x} {plc.y} H 26 M {mu.x} {mu.y} H 135 M {trm.x} {trm.y} H 182 M {bp.x} {bp.y} V 12"/>
+  </CHAIN>
+  <CHAIN id="positive" number="810">
+   <PIN id="s" object="БП1" name="+"/>
+   <PIN id="p" object="A2" name="1"/>
+   <ROUTE d="M {s.x} {s.y} V {p.y} H {p.x}"/>
+  </CHAIN>
+  <CHAIN id="zero" number="811">
+   <PIN id="s" object="БП1" name="-"/>
+   <PIN id="p" object="A2" name="2"/>
+   <ROUTE d="M {s.x} {s.y} V {p.y} H {p.x}"/>
+  </CHAIN>
+  <CHAIN id="ground" number="PE">
+   <PIN id="p" object="A2" name="3"/>
+   <ROUTE d="M {p.x} {p.y} H 103"/>
+  </CHAIN>
+  <CHAIN id="busA" number="A2">
+   <PIN id="plc" object="A1" name="28"/>
+   <PIN id="hmi" object="A2" name="4"/>
+   <PIN id="mu" object="A3" name="14"/>
+   <PIN id="trm" object="A5" name="57"/>
+   <PIN id="r1" object="R1" name="1"/>
+   <PIN id="r2" object="R2" name="2"/>
+   <ROUTE d="M {plc.x} {plc.y} H 160 V {trm.y} H {trm.x} M {hmi.x} {hmi.y} H 111 V {plc.y} M {mu.x} {mu.y} H 149 V {plc.y} M {r1.x} {r1.y} V {plc.y} M {r2.x} {r2.y} V {trm.y}"/>
+  </CHAIN>
+  <CHAIN id="busB" number="B2">
+   <PIN id="plc" object="A1" name="30"/>
+   <PIN id="hmi" object="A2" name="7"/>
+   <PIN id="mu" object="A3" name="13"/>
+   <PIN id="trm" object="A5" name="58"/>
+   <PIN id="r1" object="R1" name="2"/>
+   <PIN id="r2" object="R2" name="1"/>
+   <ROUTE d="M {plc.x} {plc.y} H 155 V {trm.y} H {trm.x} M {hmi.x} {hmi.y} H 116 V {plc.y} M {mu.x} {mu.y} H 144 V {plc.y} M {r1.x} {r1.y} V {plc.y} M {r2.x} {r2.y} V {trm.y}"/>
+  </CHAIN>
+ </CHAINS>
+
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT id="sp">
+     <SNAME>Сеть RS-485 в щите ЩА. Схема электрическая принципиальная</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <ObjView Name="plc" transform="translate(45 62)">
+       <Pr bid="body" height="55"/>
+       <Pr bid="mark" y="53"/>
+       <Pr bid="pin30" transform="translate(30 38)"/>
+       <Pr bid="pin28" transform="translate(30 43)"/>
+       <Pr bid="bus2" transform="translate(0 -216.8)"/>
+      </ObjView>
+      <ObjView Name="power" transform="translate(84 26)"/>
+      <ObjView Name="hmi" transform="translate(121 54)"/>
+      <ObjView Name="module" transform="translate(154 30)">
+       <Pr bid="body" height="52"/>
+       <Pr bid="model" y="50.7"/>
+       <Pr bid="pin13" transform="translate(0 38)"/>
+       <Pr bid="pin14" transform="translate(0 43)"/>
+       <Pr bid="bus" transform="translate(0 -159.4)"/>
+      </ObjView>
+      <ObjView Name="trm" transform="translate(201 74)">
+       <Pr bid="body" height="55"/>
+       <Pr bid="mark" display="inline" y="53"/>
+       <Pr bid="pin57" transform="translate(0 38)"/>
+       <Pr bid="pin58" transform="translate(0 43)"/>
+       <Pr bid="busABox" y="35.5"/><Pr bid="busALabel" y="39.2"/>
+       <Pr bid="busBBox" y="40.5"/><Pr bid="busBLabel" y="44.2"/>
+      </ObjView>
+      <ObjView Name="first" transform="translate(86 94)"/>
+      <ObjView Name="last" transform="translate(171 106)"/>
+      <ChainPath ref="feed1" index="1"/>
+      <ChainPath ref="feed3" index="1"/>
+      <ChainPath ref="feed5" index="1"/>
+      <ChainPath ref="supply" index="1"/>
+      <ChainPath ref="neutral" index="1"/>
+      <ChainPath ref="positive" index="1"/>
+      <ChainPath ref="zero" index="1"/>
+      <ChainPath ref="ground" index="1"/>
+      <ChainPath ref="busA" index="1"/>
+      <ChainPath ref="busB" index="1"/>
+      <circle cx="86" cy="105" r="0.5"/><circle cx="106" cy="100" r="0.5"/>
+      <circle cx="111" cy="105" r="0.5"/><circle cx="116" cy="100" r="0.5"/>
+      <circle cx="149" cy="105" r="0.5"/><circle cx="144" cy="100" r="0.5"/>
+      <circle cx="191" cy="112" r="0.5"/><circle cx="171" cy="117" r="0.5"/>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="35.5" y="72.6">{chain_feed1}</text><text x="35.5" y="77.6">{chain_neutral}</text>
+       <text x="144.5" y="40">{chain_feed3}</text><text x="144.5" y="45">{chain_neutral}</text>
+       <text x="191.5" y="79">{chain_feed5}</text><text x="191.5" y="84">{chain_neutral}</text>
+       <text transform="translate(92.6 18) rotate(-90)">{chain_supply}</text>
+       <text transform="translate(97.6 18) rotate(-90)">{chain_neutral}</text>
+       <text x="112" y="60.1">{chain_positive}</text>
+       <text x="112" y="65.1">{chain_zero}</text>
+       <text x="112" y="70.1">{chain_ground}</text>
+       <text x="130" y="98.6">{chain_busB}</text><text x="130" y="103.6">{chain_busA}</text>
+      </g>
+      <g class="text" text-anchor="middle" font-size="3.65">
+       <path d="M 26 146 H 224 V 213 H 26 Z M 26 157 H 224 M 26 171 H 224 M 26 185 H 224 M 26 199 H 224 M 42 146 V 213 M 99 146 V 213 M 131 146 V 213 M 153 146 V 213 M 175 146 V 213" fill="none" stroke="#000000" stroke-width="0.2"/>
+       <text x="34" y="152.7">Поз.</text><text x="70.5" y="152.7">Назначение</text>
+       <text x="115" y="152.7">Интерфейс</text><text x="142" y="152.7">Вывод {chain_busA}</text>
+       <text x="164" y="152.7">Вывод {chain_busB}</text><text x="199.5" y="152.7">Цепи питания</text>
+       <text x="34" y="165.2">A1</text>
+       <text x="70.5" y="165.2">Программируемый контроллер</text>
+       <text x="115" y="165.2">RS-485-2</text>
+       <text x="142" y="165.2">28</text>
+       <text x="164" y="165.2">30</text>
+       <text x="199.5" y="165.2">{chain_feed1}, {chain_neutral}</text>
+       <text x="34" y="179.2">A2</text>
+       <text x="70.5" y="179.2">Сенсорная панель оператора</text>
+       <text x="115" y="179.2">PLC (DB9M)</text>
+       <text x="142" y="179.2">4</text>
+       <text x="164" y="179.2">7</text>
+       <text x="199.5" y="179.2">{chain_positive}, {chain_zero}, {chain_ground}</text>
+       <text x="34" y="193.2">A3</text>
+       <text x="70.5" y="193.2">Модуль дискретного вывода</text>
+       <text x="115" y="193.2">RS-485</text>
+       <text x="142" y="193.2">14</text>
+       <text x="164" y="193.2">13</text>
+       <text x="199.5" y="193.2">{chain_feed3}, {chain_neutral}</text>
+       <text x="34" y="207.2">A5</text>
+       <text x="70.5" y="207.2">Регулятор отопления и ГВС</text>
+       <text x="115" y="207.2">RS-485</text>
+       <text x="142" y="207.2">57</text>
+       <text x="164" y="207.2">58</text>
+       <text x="199.5" y="207.2">{chain_feed5}, {chain_neutral}</text>
+      </g>
+      <g class="text" font-size="3.65">
+       <text x="235" y="103">1. Все приборы установлены в щите ЩА. Показаны только выводы питания и связи.</text>
+       <text x="235" y="112">2. БП1 питает панель A2. Цепь {chain_positive} соответствует +24 В, цепь {chain_zero} соответствует 0 В.</text>
+       <text x="235" y="121">3. Линию RS-485 выполнить витой парой. R1 и R2 установить на концах линии.</text>
+       <text x="235" y="130">4. Адреса и параметры обмена Modbus задаются в проекте автоматизации.</text>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME><TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Аппаратура щита ЩА</SNAME>
+     <OBJS>
+      <OBJ><REF>plc</REF></OBJ><OBJ><REF>hmi</REF></OBJ>
+      <OBJ><REF>module</REF></OBJ><OBJ><REF>trm</REF></OBJ>
+      <OBJ><REF>power</REF></OBJ><OBJ><REF>first</REF></OBJ><OBJ><REF>last</REF></OBJ>
+     </OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>

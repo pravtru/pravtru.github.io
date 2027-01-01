@@ -11,5 +11,30 @@
  <Bl0 Name="Font"></Bl0>
  <Bl Name="KM1"></Bl>
 </svg>
-
+ <!-- Разнесённое изображение для схемы задвижек. -->
+ <svg tip="SPC" viewBox="-6 -22 74 70" xmlns="http://www.w3.org/2000/svg">
+  <Bl0 Name="Font"/>
+  <g id="power" transform="translate(40 0)">
+   <Bl Name="KM1">
+    <Pr bid="pz">{POS}</Pr>
+    <Pr bid="2" display="none"/><Pr bid="3" display="none"/><Pr bid="4" display="none"/>
+    <Pr bid="5">2</Pr><Pr bid="6">1</Pr>
+    <Pr bid="7">4</Pr><Pr bid="8">3</Pr>
+    <Pr bid="9">6</Pr><Pr bid="10">5</Pr>
+   </Bl>
+   <circle cx="0" cy="-15" r="0" PIN="2"/><circle cx="0" cy="0" r="0" PIN="1"/>
+   <circle cx="10" cy="-15" r="0" PIN="4"/><circle cx="10" cy="0" r="0" PIN="3"/>
+   <circle cx="20" cy="-15" r="0" PIN="6"/><circle cx="20" cy="0" r="0" PIN="5"/>
+  </g>
+  <Bl Name="KT"><Pr bid="2">{POS}</Pr></Bl>
+  <circle cx="0" cy="0" r="0" PIN="A1"/><circle cx="15" cy="0" r="0" PIN="A2"/>
+  <g id="hold" transform="translate(0 20)">
+   <Bl Name="NO"><Pr bid="2">{POS}</Pr><Pr bid="3">33</Pr><Pr bid="4">34</Pr></Bl>
+   <circle cx="0" cy="0" r="0" PIN="33"/><circle cx="15" cy="0" r="0" PIN="34"/>
+  </g>
+  <g id="lock" transform="translate(0 40)">
+   <Bl Name="NC"><Pr bid="2">{POS}</Pr><Pr bid="3">21</Pr><Pr bid="4">22</Pr></Bl>
+   <circle cx="0" cy="0" r="0" PIN="21"/><circle cx="15" cy="0" r="0" PIN="22"/>
+  </g>
+ </svg>
 </El>

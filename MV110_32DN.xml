@@ -1,0 +1,266 @@
+<El Name="Модуль дискретного ввода ОВЕН МВ110-32ДН">
+ <TYPE>прибор</TYPE>
+ <SNAME>Модуль дискретного ввода, 32 входа, RS-485</SNAME>
+ <FAMILY>МВ110-32ДН</FAMILY>
+ <MARK>МВ110-220.32ДН</MARK>
+ <MAKER>ОВЕН</MAKER>
+ <UNIT>шт</UNIT>
+ <SOURCE>https://owen.ru/product/moduli_diskretnogo_vvoda_s_interfejsom_rs_485</SOURCE>
+ <PROTOCOL name="Modbus RTU / ASCII" interface="RS-485" source="https://docs.owen.ru/product/moduli_diskretnogo_vvoda_s_interfejsom_rs_485/560">
+  <NOTE name="Адресация">В таблице указан начальный адрес в HEX. Учитывайте исполнение, версию ПО, тип данных и длину значения. Для настройки сверяйтесь с руководством ОВЕН.</NOTE>
+  <NOTE name="Проверка адресов">Строки с несовпадающими адресами или неоднозначным назначением исключены. Подробнее в отчёте проверки.</NOTE>
+  <NOTE name="Права доступа">Если права для отдельного регистра не подтверждены, в таблице указано «Уточнить доступ».</NOTE>
+  <REGISTER address="0BB9" name="Порядок регистров для битовой маски значений входов" access="check" scale="Uint16 · 0 - младшим словом вперед; 1 - старшим словом вперед"/>
+  <REGISTER address="0065" name="Значение счетчика импульсов на входе 1" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0066" name="Значение счетчика импульсов на входе 2" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0067" name="Значение счетчика импульсов на входе 3" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0068" name="Значение счетчика импульсов на входе 4" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0069" name="Значение счетчика импульсов на входе 5" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="006A" name="Значение счетчика импульсов на входе 6" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="006B" name="Значение счетчика импульсов на входе 7" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="006C" name="Значение счетчика импульсов на входе 8" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="006D" name="Значение счетчика импульсов на входе 9" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="006E" name="Значение счетчика импульсов на входе 10" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="006F" name="Значение счетчика импульсов на входе 11" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0070" name="Значение счетчика импульсов на входе 12" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0071" name="Значение счетчика импульсов на входе 13" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0072" name="Значение счетчика импульсов на входе 14" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0073" name="Значение счетчика импульсов на входе 15" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0074" name="Значение счетчика импульсов на входе 16" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0075" name="Значение счетчика импульсов на входе 17" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0076" name="Значение счетчика импульсов на входе 18" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0077" name="Значение счетчика импульсов на входе 19" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0078" name="Значение счетчика импульсов на входе 20" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0079" name="Значение счетчика импульсов на входе 21" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="007A" name="Значение счетчика импульсов на входе 22" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="007B" name="Значение счетчика импульсов на входе 23" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="007C" name="Значение счетчика импульсов на входе 24" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="007D" name="Значение счетчика импульсов на входе 25" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="007E" name="Значение счетчика импульсов на входе 26" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="007F" name="Значение счетчика импульсов на входе 27" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0080" name="Значение счетчика импульсов на входе 28" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0081" name="Значение счетчика импульсов на входе 29" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0082" name="Значение счетчика импульсов на входе 30" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0083" name="Значение счетчика импульсов на входе 31" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="0084" name="Значение счетчика импульсов на входе 32" access="check" scale="Uint16 · 0…65535"/>
+  <REGISTER address="00C8" name="Включение фильтра антидребезга на входе 1" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00C9" name="Включение фильтра антидребезга на входе 2" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00CA" name="Включение фильтра антидребезга на входе 3" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00CB" name="Включение фильтра антидребезга на входе 4" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00CC" name="Включение фильтра антидребезга на входе 5" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00CD" name="Включение фильтра антидребезга на входе 6" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00CE" name="Включение фильтра антидребезга на входе 7" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00CF" name="Включение фильтра антидребезга на входе 8" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D1" name="Включение фильтра антидребезга на входе 10" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D2" name="Включение фильтра антидребезга на входе 11" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D3" name="Включение фильтра антидребезга на входе 12" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D4" name="Включение фильтра антидребезга на входе 13" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D5" name="Включение фильтра антидребезга на входе 14" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D6" name="Включение фильтра антидребезга на входе 15" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D7" name="Включение фильтра антидребезга на входе 16" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D8" name="Включение фильтра антидребезга на входе 17" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00D9" name="Включение фильтра антидребезга на входе 18" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00DA" name="Включение фильтра антидребезга на входе 19" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00DB" name="Включение фильтра антидребезга на входе 20" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00DC" name="Включение фильтра антидребезга на входе 21" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00DD" name="Включение фильтра антидребезга на входе 22" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00DE" name="Включение фильтра антидребезга на входе 23" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00DF" name="Включение фильтра антидребезга на входе 24" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E0" name="Включение фильтра антидребезга на входе 25" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E1" name="Включение фильтра антидребезга на входе 26" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E2" name="Включение фильтра антидребезга на входе 27" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E3" name="Включение фильтра антидребезга на входе 28" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E4" name="Включение фильтра антидребезга на входе 29" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E5" name="Включение фильтра антидребезга на входе 30" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E6" name="Включение фильтра антидребезга на входе 31" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="00E7" name="Включение фильтра антидребезга на входе 32" access="check" scale="Uint16 · 0 – выкл. 1 – вкл."/>
+  <REGISTER address="0209" name="Скорость обмена, кбит/с" access="check" scale="Uint16"/>
+  <REGISTER address="020A" name="Размер данных" access="check" scale="Uint16 · 0 – 7; 1 – 8"/>
+  <REGISTER address="020B" name="Количество стоп-бит" access="check" scale="Uint16 · 0 – 1 стоп-бит ; 1 – 2 стоп-бита"/>
+  <REGISTER address="020C" name="Контроль четности" access="check" scale="Uint16"/>
+  <REGISTER address="020D" name="Задержка ответа" access="check" scale="Uint16 · 0…45 мс"/>
+  <REGISTER address="020F" name="Адрес прибора" access="check" scale="Uint16 · 1…255"/>
+  <REGISTER address="0211" name="Длина сетевого адреса" access="check" scale="Uint16 · 0 – 8; 1 – 11"/>
+  <REGISTER address="0060" name="Максимальный сетевой тайм-аут" access="check" scale="Uint16 · 0…600 с"/>
+  <REGISTER address="F000" name="Имя прибора" access="check" scale="String8"/>
+  <REGISTER address="F010" name="Версия прибора" access="check" scale="String8"/>
+ </PROTOCOL>
+ <PARAMETERS source="https://docs.owen.ru/product/moduli_diskretnogo_vvoda_s_interfejsom_rs_485/560">
+  <GROUP id="NET" name="Обмен данными">
+   <PARAM code="Порт" name="Интерфейс" range="RS-485" default="—" access="—"/>
+   <PARAM code="Протокол" name="Протокол обмена" range="Modbus RTU / ASCII" default="—" access="—"/>
+  </GROUP>
+  <GROUP id="REG" name="Параметры прибора">
+   <PARAM code="0x0BB9" name="Порядок регистров для битовой маски значений входов" range="Uint16 · 0 - младшим словом вперед; 1 - старшим словом вперед" default="—" access="check"/>
+   <PARAM code="0x0209" name="Скорость обмена, кбит/с" range="Uint16" default="—" access="check"/>
+   <PARAM code="0x020C" name="Контроль четности" range="Uint16" default="—" access="check"/>
+   <PARAM code="0x020D" name="Задержка ответа" range="Uint16 · 0…45 мс" default="—" access="check"/>
+  </GROUP>
+ </PARAMETERS>
+ <var id="MARK" name="Исполнение" default="МВ110-220.32ДН">
+  <opt value="МВ110-220.32ДН" name="МВ110-220.32ДН"/>
+  <opt value="МВ110-24.32ДН" name="МВ110-24.32ДН"/>
+ </var>
+ <var id="POS" name="Позиционное обозначение" type="s" default="A5"/>
+ <var id="pins" name="Видимые клеммы через пробел (* — все на схеме)" default="*"/>
+ <var id="device_layout" name="Компоновка корпуса" default="source">
+  <opt value="source" name="По схеме, входы 1–12"/>
+  <opt value="standard" name="Обычная"/>
+  <opt value="compact" name="Компактная"/>
+ </var>
+ <svg xmlns="http://www.w3.org/2000/svg" tip="SP" viewBox="-1 -7 37 219.6">
+  <Bl0 Name="Font"/>
+  <Device pos="{POS}" mark="{MARK}" pins="{pins}" layout="{device_layout}" source-box="-1 -7 37 219.6">
+   <Bl Name="Dev">
+    <Pr bid="1" width="35" height="211.6"/>
+    <Pr bid="2" x="17.5" y="-2">{POS}</Pr>
+   </Bl>
+   <Group block="P230" side="L" title="Питание модуля">
+    <Pin n="1" text="1" transform="translate(0 8.7)" source-block="Trm" requires="2" label="N / PWR−">
+     <Pr bid="2">1</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <Pin n="2" text="2" transform="translate(0 13.7)" source-block="Trm" requires="1" label="L / PWR+">
+     <Pr bid="2">2</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+   </Group>
+   <Group block="P24" side="L" title="Источник 24 В">
+    <Pin n="27" text="27" transform="translate(0 27.7)" source-block="Trm" requires="28" label="0 В">
+     <Pr bid="2">27</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="25.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="28.9" font-size="3.65" class="text" text-anchor="middle">0 В</text>
+   </Group>
+   <Group block="DI" side="L" title="DI1">
+    <Pin n="5" text="5" transform="translate(0 37.7)" source-block="Trm" requires="9" label="Вход 1">
+     <Pr bid="2">5</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="35.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="38.9" font-size="3.65" class="text" text-anchor="middle">Вход 1</text>
+   </Group>
+   <Group block="DI" side="L" title="DI2">
+    <Pin n="6" text="6" transform="translate(0 52.7)" source-block="Trm" requires="9" label="Вход 2">
+     <Pr bid="2">6</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="50.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="53.9" font-size="3.65" class="text" text-anchor="middle">Вход 2</text>
+   </Group>
+   <Group block="DI" side="L" title="DI3">
+    <Pin n="7" text="7" transform="translate(0 67.7)" source-block="Trm" requires="9" label="Вход 3">
+     <Pr bid="2">7</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="65.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="68.9" font-size="3.65" class="text" text-anchor="middle">Вход 3</text>
+   </Group>
+   <Group block="DI" side="L" title="DI4">
+    <Pin n="8" text="8" transform="translate(0 82.7)" source-block="Trm" requires="9" label="Вход 4">
+     <Pr bid="2">8</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="80.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="83.9" font-size="3.65" class="text" text-anchor="middle">Вход 4</text>
+   </Group>
+   <Group block="DI" side="L" title="DI5">
+    <Pin n="10" text="10" transform="translate(0 97.7)" source-block="Trm" requires="14" label="Вход 5">
+     <Pr bid="2">10</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="95.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="98.9" font-size="3.65" class="text" text-anchor="middle">Вход 5</text>
+   </Group>
+   <Group block="DI" side="L" title="DI6">
+    <Pin n="11" text="11" transform="translate(0 112.7)" source-block="Trm" requires="14" label="Вход 6">
+     <Pr bid="2">11</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="110.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="113.9" font-size="3.65" class="text" text-anchor="middle">Вход 6</text>
+   </Group>
+   <Group block="DI" side="L" title="DI7">
+    <Pin n="12" text="12" transform="translate(0 127.7)" source-block="Trm" requires="14" label="Вход 7">
+     <Pr bid="2">12</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="125.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="128.9" font-size="3.65" class="text" text-anchor="middle">Вход 7</text>
+   </Group>
+   <Group block="DI" side="L" title="DI8">
+    <Pin n="13" text="13" transform="translate(0 142.7)" source-block="Trm" requires="14" label="Вход 8">
+     <Pr bid="2">13</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="140.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="143.9" font-size="3.65" class="text" text-anchor="middle">Вход 8</text>
+   </Group>
+   <Group block="DI" side="L" title="DI9">
+    <Pin n="15" text="15" transform="translate(0 157.7)" source-block="Trm" requires="19" label="Вход 9">
+     <Pr bid="2">15</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="155.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="158.9" font-size="3.65" class="text" text-anchor="middle">Вход 9</text>
+   </Group>
+   <Group block="DI" side="L" title="DI10">
+    <Pin n="16" text="16" transform="translate(0 172.7)" source-block="Trm" requires="19" label="Вход 10">
+     <Pr bid="2">16</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="170.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="173.9" font-size="3.65" class="text" text-anchor="middle">Вход 10</text>
+   </Group>
+   <Group block="DI" side="L" title="DI11">
+    <Pin n="17" text="17" transform="translate(0 187.7)" source-block="Trm" requires="19" label="Вход 11">
+     <Pr bid="2">17</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="185.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="188.9" font-size="3.65" class="text" text-anchor="middle">Вход 11</text>
+   </Group>
+   <Group block="DI" side="L" title="DI12">
+    <Pin n="18" text="18" transform="translate(0 202.7)" source-block="Trm" requires="19" label="Вход 12">
+     <Pr bid="2">18</Pr>
+     <Pr bid="4" cx="0"/>
+    </Pin>
+    <rect x="5" y="200.2" width="13" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="11.5" y="203.9" font-size="3.65" class="text" text-anchor="middle">Вход 12</text>
+   </Group>
+   <Group block="P24" side="R" title="Источник 24 В">
+    <Pin n="28" text="28" transform="translate(30 27.7)" source-block="Trm" requires="27" label="+24 В">
+     <Pr bid="2">28</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="20" y="25.2" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="25" y="28.9" font-size="3.65" class="text" text-anchor="middle">+24 В</text>
+   </Group>
+   <Group block="P24" side="R" title="Питание входов 1–4">
+    <Pin n="9" text="9" transform="translate(30 60.2)" source-block="Trm" label="SS1">
+     <Pr bid="2">9</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="20" y="57.7" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="25" y="61.4" font-size="3.65" class="text" text-anchor="middle">SS1</text>
+   </Group>
+   <Group block="P24" side="R" title="Питание входов 5–8">
+    <Pin n="14" text="14" transform="translate(30 120.2)" source-block="Trm" label="SS2">
+     <Pr bid="2">14</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="20" y="117.7" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="25" y="121.4" font-size="3.65" class="text" text-anchor="middle">SS2</text>
+   </Group>
+   <Group block="P24" side="R" title="Питание входов 9–12">
+    <Pin n="19" text="19" transform="translate(30 180.2)" source-block="Trm" label="SS3">
+     <Pr bid="2">19</Pr>
+     <Pr bid="4" cx="5"/>
+    </Pin>
+    <rect x="20" y="177.7" width="10" height="5" fill="none" stroke="#000000" stroke-width="0.2"/>
+    <text x="25" y="181.4" font-size="3.65" class="text" text-anchor="middle">SS3</text>
+   </Group>
+  </Device>
+ </svg>
+</El>

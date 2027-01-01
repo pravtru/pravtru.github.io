@@ -86,15 +86,66 @@ function layoutDevices(svg) {
  for(const device of Array.from(svg.querySelectorAll('Device'))){
   const groups=children(device,'Group'),pins=groups.flatMap(g=>children(g,'Pin'));
   const byNumber=new Map(pins.map(p=>[p.getAttribute('n'),p]));
-  const selection=device.getAttribute('pins')||'auto';
+  const sourceBox=device.getAttribute('source-box');
+  const requestedPins=device.getAttribute('pins');
+  const selection=!requestedPins||requestedPins==='{pins}'?(sourceBox?'*':'auto'):requestedPins;
   const visible=new Set(selection==='*'?byNumber.keys():
-   selection==='auto'||selection==='{pins}'?pins.filter(p=>p.parentElement.getAttribute('block')!=='Eth').map(p=>p.getAttribute('n')):words(selection));
+   selection==='auto'?pins.filter(p=>p.parentElement.getAttribute('block')!=='Eth').map(p=>p.getAttribute('n')):words(selection));
   for(const number of visible){
    const pin=byNumber.get(number);
    if(!pin)throw Error('Неизвестная клемма цифрового устройства: '+number);
    for(const required of words(pin.getAttribute('requires')||''))visible.add(required);
   }
-  const compact=device.getAttribute('layout')==='compact';
+  const requestedLayout=device.getAttribute('layout');
+  const layoutMode=!requestedLayout||requestedLayout==='{device_layout}'?(sourceBox?'source':'standard'):requestedLayout;
+  if(sourceBox&&layoutMode==='source'){
+   const layout=node('g');
+   for(const item of Array.from(device.children)){
+    if(item.localName!=='Group'){
+     const copy=item.cloneNode(true);
+     if(copy.getAttribute('Name')==='Dev'){
+      const position=children(copy,'Pr').find(p=>p.getAttribute('bid')==='2');
+      if(position?.textContent==='{POS}'){
+       const pos=device.getAttribute('pos');
+       position.textContent=!pos||pos==='{POS}'?'A1':pos;
+      }
+     }
+     layout.append(copy);
+     continue;
+    }
+    if(!children(item,'Pin').some(pin=>visible.has(pin.getAttribute('n'))))continue;
+    for(const part of Array.from(item.children)){
+     if(part.localName!=='Pin'){
+      layout.append(part.cloneNode(true));
+      continue;
+     }
+     const number=part.getAttribute('n');
+     if(!visible.has(number))continue;
+     const kind=part.getAttribute('source-block')||'Trm';
+     if(kind==='point'){
+      const point=node('circle',{cx:part.getAttribute('cx'),cy:part.getAttribute('cy'),r:0,PIN:number});
+      if(part.hasAttribute('transform'))point.setAttribute('transform',part.getAttribute('transform'));
+      layout.append(point);
+     }else{
+      const terminal=node('Bl',{Name:kind});
+      if(part.hasAttribute('transform'))terminal.setAttribute('transform',part.getAttribute('transform'));
+      for(const parameter of children(part,'Pr')){
+       const copy=parameter.cloneNode(true);
+       copy.removeAttribute('PIN');
+       if(copy.getAttribute('bid')==='4')copy.setAttribute('PIN',number);
+       terminal.append(copy);
+      }
+      if(!children(terminal,'Pr').some(p=>p.getAttribute('bid')==='4'))terminal.append(pr('4','',{PIN:number}));
+      layout.append(terminal);
+     }
+     for(const decoration of Array.from(part.children).filter(e=>e.localName!=='Pr'))layout.append(decoration.cloneNode(true));
+    }
+   }
+   svg.setAttribute(svg.localName==='svg'?'viewBox':'data-device-viewbox',sourceBox);
+   device.replaceWith(layout);
+   continue;
+  }
+  const compact=layoutMode==='compact';
   const width=compact?24:105,pitch=5,groupSpace=compact?3:8;
   const layout=node('g'),body=node('Bl',{Name:'Dev'});
   layout.append(body);
@@ -116,8 +167,13 @@ function layoutDevices(svg) {
      const gap=pin.getAttribute('gap')||'';
      rowY+=pitch+(/^\d+$/.test(gap)?Number(gap):0);
      const number=pin.getAttribute('n');
+     const shortDisplay=pin.getAttribute('text')||number;
+     const qualified=sourceBox&&compact&&shortDisplay!==number;
+     const display=qualified?number:shortDisplay;
      const ethernet=group.getAttribute('block')==='Eth';
-     const terminalWidth=ethernet||number.length<=2?pitch:9;
+     const specifiedWidth=Number(pin.getAttribute('width'));
+     const terminalWidth=ethernet?pitch:qualified?Math.min(width,Math.max(9,Math.ceil(number.length*2.2+1),specifiedWidth||0)):
+      specifiedWidth>0?specifiedWidth:display.length<=2?pitch:9;
      let x=right?width-terminalWidth:0;
      if(ethernet){
       x=right?width:-terminalWidth;
@@ -127,7 +183,7 @@ function layoutDevices(svg) {
      const row=node('Bl',{Name:ethernet?'EthP':'Trm',transform:'translate('+x+' '+rowY+')'});
      const caption=pr('3',pin.getAttribute('label'),right?{x:-2,'text-anchor':'end'}:{x:terminalWidth+2,'text-anchor':'start'});
      if(compact&&!ethernet)caption.setAttribute('display','none');
-     row.append(pr('1','',{width:terminalWidth}),pr('2',number,{x:terminalWidth/2}),caption,
+     row.append(pr('1','',{width:terminalWidth}),pr('2',display,{x:terminalWidth/2}),caption,
       pr('4','',{PIN:number,cx:right?terminalWidth:0}));
      if(ethernet&&!right)row.append(pr('5','',{transform:'translate(5 0) scale(-1 1)'}));
      contents.append(row);
@@ -140,7 +196,7 @@ function layoutDevices(svg) {
   const pos=device.getAttribute('pos');
   body.append(pr('1','',{height,width}),pr('2',!pos||pos==='{POS}'?'A1':pos,{x:width/2}),
    pr('3',device.getAttribute('mark'),compact?{x:width/2,display:'none'}:{x:width/2}));
-  if(svg.localName==='svg')svg.setAttribute('viewBox',`${-leftMargin} -7 ${width+leftMargin+rightMargin} ${height+8}`);
+  svg.setAttribute(svg.localName==='svg'?'viewBox':'data-device-viewbox',`${-leftMargin} -7 ${width+leftMargin+rightMargin} ${height+8}`);
   device.replaceWith(layout);
  }
 }
@@ -251,6 +307,11 @@ async function drawing(view, parent, label, tip, scope={}) {
   const svg=view.cloneNode(true);
   for(const device of svg.querySelectorAll('Device'))apply(device,scope);
   await expand(svg,tip);apply(svg,scope);
+  // Как в PDGen, у вывода без связи номер цепи остаётся пустым.
+  for(const label of svg.querySelectorAll('text,tspan')){
+   for(const node of label.childNodes)if(node.nodeType===3)
+    node.nodeValue=node.nodeValue.replace(/\{LNK_[^}]+\}/g,'');
+  }
 
   area.innerHTML=xml(svg);
   const rendered=area.querySelector('svg');
@@ -294,7 +355,10 @@ async function render() {
   for(const option of children(v,'opt')){
    const url=new URL(location.href);
    url.searchParams.set(id,option.getAttribute('value'));
-   url.searchParams.set('device_layout',values.device_layout);
+   for(const variable of vars){
+    const key=variable.getAttribute('id');
+    if(key!==id&&children(variable,'opt').length)url.searchParams.set(key,values[key]);
+   }
    url.hash='SP';
    el('a',option.getAttribute('name'),el('li',null,list)).href=url.href;
   }
@@ -329,10 +393,16 @@ async function render() {
     const viewScope=deviceOptions(typical,scope);
     const prepared=view.cloneNode(true);
     const device=prepared.querySelector('Device');
+    const sourceDevice=device?.hasAttribute('source-box');
+    if(sourceDevice){
+     for(const [key,fallback] of [['pins','*'],['device_layout','source']]){
+      if(!viewScope[key])viewScope[key]=children(typical,'var').find(v=>v.getAttribute('id')===key)?.getAttribute('default')||fallback;
+     }
+    }
     if(device)apply(device,viewScope);
-    if(device&&(!viewScope.pins||viewScope.pins==='auto')){
+    if(device&&(sourceDevice?device.getAttribute('pins')==='auto':!viewScope.pins||viewScope.pins==='auto')){
      device.setAttribute('pins',children(device,'Group').flatMap(group=>children(group,'Pin')
-      .map(pin=>pin.getAttribute('n')).filter(number=>group.getAttribute('block')!=='Eth'||Object.hasOwn(scope,'LNK_'+number))).join(' '));
+      .map(pin=>pin.getAttribute('n')).filter(number=>group.getAttribute('block')!=='Eth'||Object.hasOwn(scope,'LNK_'+number))).join(' ')||'auto');
     }
     await drawing(prepared,images,[text(o,'POS'),text(m,'SNAME'),view.getAttribute('PART')].filter(Boolean).join(' — '),id,viewScope);count++;
    }
@@ -366,7 +436,7 @@ async function render() {
    }else table(section,['Позиция','Наименование','Марка','Изготовитель','Ед. изм.','Количество'],await Promise.all(objects.map(async o=>specRow(await material(o)))));
   }
  }
- renderDeviceReference(original,content,document.getElementById('sections'));
+ renderDeviceReference(root,content,document.getElementById('sections'));
  if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 (async()=>{try{
@@ -375,8 +445,8 @@ async function render() {
  original=await load(name);document.getElementById('title').textContent=original.getAttribute('Name')||name;
  document.title=(original.getAttribute('Name')||name)+' — pravtru';document.getElementById('file').textContent=name+'.xml';document.getElementById('source').textContent=xml(original);
  for(const v of children(original,'var')){
-  const id=v.getAttribute('id'),requested=query.get(id);
-  values[id]=requested!==null&&children(v,'opt').some(o=>o.getAttribute('value')===requested)
+  const id=v.getAttribute('id'),requested=query.get(id),options=children(v,'opt');
+  values[id]=requested!==null&&(id==='pins'&&!options.length||options.some(o=>o.getAttribute('value')===requested))
    ?requested:v.getAttribute('default')||'';
  }
  for(const [id,title] of groups){const a=el('a',title,document.getElementById('sections'));a.href='#'+id;}

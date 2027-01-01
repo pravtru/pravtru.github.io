@@ -1,0 +1,250 @@
+<Prj Name="ОВЕН. Контур отопления с ТРМ32-Щ4">
+ <var id="valve" name="Т22. Длина кабеля клапана М1, м" type="i" min="1" max="100" default="6"/>
+ <var id="outside" name="Т23. Длина кабеля ТНВ, м" type="i" min="1" max="100" default="6"/>
+ <var id="return" name="Т24. Длина кабеля Тобр, м" type="i" min="1" max="100" default="5"/>
+ <var id="heating" name="Т25. Длина кабеля Тотоп, м" type="i" min="1" max="100" default="5"/>
+
+ <OBJS>
+  <OBJ id="panel">
+   <SNAME>Щит автоматизации</SNAME><POS>ЩА</POS><TPL>Shchit_ShA</TPL>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+   <OBJS>
+    <OBJ id="trm">
+     <SNAME>Регулятор отопления и ГВС</SNAME><POS>A5</POS><TPL>TRM32_Sh4_01_RS</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+    <OBJ id="termination">
+     <SNAME>Согласующий резистор RS-485</SNAME><POS>R1</POS><TPL>R_RS485</TPL><QTY>1</QTY>
+     <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+    </OBJ>
+   </OBJS>
+  </OBJ>
+  <OBJ id="field22">
+   <SNAME>Регулирующий клапан с электроприводом</SNAME><POS>М1</POS><TPL>CV_220_Y1_Y2</TPL><QTY>1</QTY><NOTE>Поставка по ТМ</NOTE>
+   <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF><SNAME>Клапан отопления</SNAME></VIEW>
+  </OBJ>
+  <OBJ id="cable22">
+   <SNAME>Кабель монтажный</SNAME><POS>Т22</POS><TPL>Kabel</TPL><MARK>МКШ 3х0,75</MARK><QTY>{valve}</QTY>
+   <FROM><SNAME>М1</SNAME></FROM><TO><SNAME>ЩА</SNAME></TO>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+  </OBJ>
+  <OBJ id="field23">
+   <SNAME>Датчик температуры наружного воздуха</SNAME><POS>ТНВ</POS><TPL>DTS3005_50M_B3</TPL><QTY>1</QTY>
+   <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF><SNAME>Наружный воздух</SNAME></VIEW>
+  </OBJ>
+  <OBJ id="cable23">
+   <SNAME>Кабель экранированный</SNAME><POS>Т23</POS><TPL>Kabel</TPL><MARK>МКЭШ 3х0,5</MARK><QTY>{outside}</QTY>
+   <FROM><SNAME>ТНВ</SNAME></FROM><TO><SNAME>ЩА</SNAME></TO>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+  </OBJ>
+  <OBJ id="field24">
+   <SNAME>Термопреобразователь сопротивления</SNAME><POS>Тобр</POS><TPL>DTS335_50M_B3_120_MG</TPL><QTY>1</QTY>
+   <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF><SNAME>Обратная вода</SNAME></VIEW>
+  </OBJ>
+  <OBJ id="cable24">
+   <SNAME>Кабель экранированный</SNAME><POS>Т24</POS><TPL>Kabel</TPL><MARK>МКЭШ 3х0,5</MARK><QTY>{return}</QTY>
+   <FROM><SNAME>Тобр</SNAME></FROM><TO><SNAME>ЩА</SNAME></TO>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+  </OBJ>
+  <OBJ id="field25">
+   <SNAME>Термопреобразователь сопротивления</SNAME><POS>Тотоп</POS><TPL>DTS335_50M_B3_120_MG</TPL><QTY>1</QTY>
+   <VIEW><TYPE>схема принципиальная</TYPE><REF>sp</REF></VIEW>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF><SNAME>Контур отопления</SNAME></VIEW>
+  </OBJ>
+  <OBJ id="cable25">
+   <SNAME>Кабель экранированный</SNAME><POS>Т25</POS><TPL>Kabel</TPL><MARK>МКЭШ 3х0,5</MARK><QTY>{heating}</QTY>
+   <FROM><SNAME>Тотоп</SNAME></FROM><TO><SNAME>ЩА</SNAME></TO>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+  </OBJ>
+  <OBJ id="hose">
+   <TYPE>труба</TYPE><SNAME>Металлорукав</SNAME><MARK>DN15</MARK><UNIT>м</UNIT><QTY>8</QTY>
+   <VIEW><TYPE>схема внешних соединений</TYPE><REF>sv</REF></VIEW>
+  </OBJ>
+ </OBJS>
+
+ <CHAINS>
+  <CHAIN id="feed" number="803">
+   <PIN id="l" object="A5" name="45"/><PIN id="common" object="A5" name="4"/>
+   <ROUTE d="M {l.x} {l.y} H 89 M 109 {l.y} V {common.y} H {common.x}"/>
+  </CHAIN>
+  <CHAIN id="neutral" number="N">
+   <PIN id="n" object="A5" name="46"/><PIN id="d" object="М1" name="N"/>
+   <ROUTE d="M {n.x} {n.y} H 89 M 100 {n.y} V {d.y} H {d.x}"/>
+  </CHAIN>
+  <CHAIN id="open" number="310">
+   <PIN id="d" object="М1" name="Y1"/><PIN id="p" object="A5" name="2"/>
+   <ROUTE d="M {d.x} {d.y} L {p.x} {p.y}"/>
+  </CHAIN>
+  <CHAIN id="close" number="312">
+   <PIN id="d" object="М1" name="Y2"/><PIN id="p" object="A5" name="5"/>
+   <ROUTE d="M {d.x} {d.y} H 100 V {p.y} H {p.x}"/>
+  </CHAIN>
+  <REPEAT COUNT="3" INDEX="j">
+   <CHAIN id="temp1_{j}" number="{j+300}">
+    <PIN id="d" object="ТНВ" name="{j}"/><PIN id="p" object="A5" name="{j+32}"/>
+    <ROUTE d="M {d.x} {d.y} L {p.x} {p.y}"/>
+   </CHAIN>
+  </REPEAT>
+  <REPEAT COUNT="3" INDEX="j">
+   <CHAIN id="temp2_{j}" number="{j+303}">
+    <PIN id="d" object="Тобр" name="{j}"/><PIN id="p" object="A5" name="{j+35}"/>
+    <ROUTE d="M {d.x} {d.y} L {p.x} {p.y}"/>
+   </CHAIN>
+  </REPEAT>
+  <REPEAT COUNT="3" INDEX="j">
+   <CHAIN id="temp3_{j}" number="{j+306}">
+    <PIN id="d" object="Тотоп" name="{j}"/><PIN id="p" object="A5" name="{j+38}"/>
+    <ROUTE d="M {d.x} {d.y} L {p.x} {p.y}"/>
+   </CHAIN>
+  </REPEAT>
+  <CHAIN id="busA" number="A2">
+   <PIN id="p" object="A5" name="57"/><PIN id="r" object="R1" name="2"/>
+   <ROUTE d="M {p.x} {p.y} H 56 M {r.x} {p.y} V {r.y}"/>
+  </CHAIN>
+  <CHAIN id="busB" number="B2">
+   <PIN id="p" object="A5" name="58"/><PIN id="r" object="R1" name="1"/>
+   <ROUTE d="M {p.x} {p.y} H 56 M {r.x} {p.y} V {r.y}"/>
+  </CHAIN>
+ </CHAINS>
+
+ <LNKS>
+  <LNK>
+   <TYPE>цепь</TYPE><POS>{chain_neutral}</POS>
+   <FROM><SNAME>М1</SNAME><PIN>N</PIN></FROM><TO><SNAME>A5</SNAME><PIN>46</PIN></TO><VIA>Т22</VIA>
+  </LNK>
+  <LNK>
+   <TYPE>цепь</TYPE><POS>{chain_open}</POS>
+   <FROM><SNAME>М1</SNAME><PIN>Y1</PIN></FROM><TO><SNAME>A5</SNAME><PIN>2</PIN></TO><VIA>Т22</VIA>
+  </LNK>
+  <LNK>
+   <TYPE>цепь</TYPE><POS>{chain_close}</POS>
+   <FROM><SNAME>М1</SNAME><PIN>Y2</PIN></FROM><TO><SNAME>A5</SNAME><PIN>5</PIN></TO><VIA>Т22</VIA>
+  </LNK>
+  <REPEAT COUNT="3" INDEX="j">
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_temp1_{j}}</POS>
+    <FROM><SNAME>ТНВ</SNAME><PIN>{j}</PIN></FROM><TO><SNAME>A5</SNAME><PIN>{j+32}</PIN></TO><VIA>Т23</VIA>
+   </LNK>
+  </REPEAT>
+  <REPEAT COUNT="3" INDEX="j">
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_temp2_{j}}</POS>
+    <FROM><SNAME>Тобр</SNAME><PIN>{j}</PIN></FROM><TO><SNAME>A5</SNAME><PIN>{j+35}</PIN></TO><VIA>Т24</VIA>
+   </LNK>
+  </REPEAT>
+  <REPEAT COUNT="3" INDEX="j">
+   <LNK>
+    <TYPE>цепь</TYPE><POS>{chain_temp3_{j}}</POS>
+    <FROM><SNAME>Тотоп</SNAME><PIN>{j}</PIN></FROM><TO><SNAME>A5</SNAME><PIN>{j+38}</PIN></TO><VIA>Т25</VIA>
+   </LNK>
+  </REPEAT>
+ </LNKS>
+
+ <DOCS>
+  <DOC>
+   <CODE>{CODE}-АТХ</CODE><SNAME>{FNAME}</SNAME><TYPE>комплект рабочих чертежей</TYPE>
+   <SHTS>
+    <SHT id="sp">
+     <SNAME>Контур отопления. Схема электрическая принципиальная</SNAME>
+     <TYPE>схема принципиальная</TYPE><FMT>A3</FMT>
+     <svg tip="SP" viewBox="0 0 420 297">
+      <ObjView Name="trm" transform="translate(117 16)"/>
+      <ObjView Name="field22" transform="translate(60.7 31.4)"/>
+      <ObjView Name="field23" transform="translate(49.7 66.1)"/>
+      <ObjView Name="field24" transform="translate(49.7 85.9)"/>
+      <ObjView Name="field25" transform="translate(49.7 108.1)"/>
+      <ObjView Name="termination" transform="translate(76 120.7)"/>
+      <ChainPath ref="feed" index="1"/>
+      <ChainPath ref="neutral" index="1"/>
+      <ChainPath ref="open" index="1"/>
+      <ChainPath ref="close" index="1"/>
+      <REPEAT COUNT="3" INDEX="i">
+       <REPEAT COUNT="3" INDEX="j">
+        <ChainPath ref="temp{i}_{j}" index="1"/>
+       </REPEAT>
+      </REPEAT>
+      <ChainPath ref="busA" index="1"/>
+      <ChainPath ref="busB" index="1"/>
+      <circle cx="109" cy="22.4" r="0.5"/><circle cx="100" cy="27.4" r="0.5"/>
+      <circle cx="96" cy="125.7" r="0.5"/><circle cx="76" cy="130.7" r="0.5"/>
+      <g class="text" font-size="3.65" text-anchor="middle">
+       <text x="94" y="21">{chain_feed}</text><text x="94" y="26">{chain_neutral}</text>
+       <text x="84" y="32.5">{chain_neutral}</text><text x="84" y="37.5">{chain_open}</text>
+       <text x="84" y="42.5">{chain_close}</text>
+       <REPEAT COUNT="3" INDEX="j">
+        <text x="94" y="{j*5+54.7}">{chain_temp1_{j}}</text>
+        <text x="94" y="{j*5+74.5}">{chain_temp2_{j}}</text>
+        <text x="94" y="{j*5+96.7}">{chain_temp3_{j}}</text>
+       </REPEAT>
+       <text x="106" y="124.3">{chain_busA}</text><text x="106" y="129.3">{chain_busB}</text>
+      </g>
+      <g class="text" font-size="5.11" text-anchor="middle">
+       <path d="M 150.3 10 H 200.3 V 139 H 150.3 Z M 150.3 31 H 200.3 M 150.3 53 H 200.3 M 150.3 75.5 H 200.3 M 150.3 96 H 200.3 M 150.3 117.5 H 200.3" stroke="#000000" stroke-width="0.2" fill="none"/>
+       <text x="175.3" y="19">Питание регулятора</text><text x="175.3" y="25">~220 В</text>
+       <text x="175.3" y="40.5">Клапан контура</text><text x="175.3" y="46.5">отопления</text>
+       <text x="175.3" y="63">Температура</text><text x="175.3" y="69">наружного воздуха</text>
+       <text x="175.3" y="84.5">Температура</text><text x="175.3" y="90.5">обратной воды</text>
+       <text x="175.3" y="105.5">Температура</text><text x="175.3" y="111.5">в контуре отопления</text>
+       <text x="175.3" y="127">Линия связи</text><text x="175.3" y="133">RS-485</text>
+      </g>
+      <g class="text" font-size="3.65">
+       <text x="235" y="106">1. Все три датчика имеют характеристику 50М и подключаются по трёхпроводной схеме.</text>
+       <text x="235" y="114">2. Привод М1 поставляется по разделу ТМ. Y1 — открыть, Y2 — закрыть.</text>
+       <text x="235" y="122">3. R1 устанавливают на конце линии RS-485 с волновым сопротивлением 120 Ом.</text>
+      </g>
+     </svg>
+    </SHT>
+
+    <SHT id="sv" FIT_CABLE_MARKS="1" TABLE_Y="48" DEVICE_GAP="5">
+     <SNAME>Контур отопления. Схема внешних соединений</SNAME>
+     <TYPE>схема внешних соединений</TYPE><FMT>A3</FMT>
+     <svg tip="SV" viewBox="0 0 420 297">
+      <g class="text" font-size="3.65">
+       <text x="255" y="58" font-size="5.11">Подключение в щите ЩА</text>
+       <path d="M 255 64 H 405 V 114 H 255 Z M 255 74 H 405 M 255 84 H 405 M 255 94 H 405 M 255 104 H 405 M 284 64 V 114 M 306 64 V 114 M 360 64 V 114" stroke="#000000" stroke-width="0.2" fill="none"/>
+       <g text-anchor="middle">
+        <text x="269.5" y="70">Позиция</text><text x="295" y="70">Кабель</text>
+        <text x="333" y="70">Цепи</text><text x="382.5" y="70">Клеммы A5</text>
+        <text x="269.5" y="80">М1</text><text x="295" y="80">Т22</text>
+        <text x="333" y="80">{chain_neutral}, {chain_open}, {chain_close}</text><text x="382.5" y="80">46, 2, 5</text>
+        <text x="269.5" y="90">ТНВ</text><text x="295" y="90">Т23</text>
+        <text x="333" y="90">{chain_temp1_3}, {chain_temp1_2}, {chain_temp1_1}</text><text x="382.5" y="90">35, 34, 33</text>
+        <text x="269.5" y="100">Тобр</text><text x="295" y="100">Т24</text>
+        <text x="333" y="100">{chain_temp2_3}, {chain_temp2_2}, {chain_temp2_1}</text><text x="382.5" y="100">38, 37, 36</text>
+        <text x="269.5" y="110">Тотоп</text><text x="295" y="110">Т25</text>
+        <text x="333" y="110">{chain_temp3_3}, {chain_temp3_2}, {chain_temp3_1}</text><text x="382.5" y="110">41, 40, 39</text>
+       </g>
+       <text x="255" y="127">Цепи и клеммы приведены в порядке жил на схеме слева направо.</text>
+       <text x="255" y="135">Перемычка 45–4 находится внутри щита и в кабель Т22 не входит.</text>
+       <text x="255" y="143">Привод клапана М1 поставляется по разделу ТМ.</text>
+      </g>
+     </svg>
+    </SHT>
+   </SHTS>
+  </DOC>
+  <DOC>
+   <CODE>{CODE}-АТХ.СО</CODE>
+   <SNAME>Спецификация оборудования, изделий и материалов</SNAME><TYPE>спецификация оборудования</TYPE>
+   <OBJS>
+    <OBJ>
+     <SNAME>1. Аппаратура щита ЩА</SNAME>
+     <OBJS><OBJ><REF>trm</REF></OBJ><OBJ><REF>termination</REF></OBJ></OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>2. Приборы по месту</SNAME>
+     <OBJS><OBJ><REF>field23</REF></OBJ><OBJ><REF>field24</REF></OBJ><OBJ><REF>field25</REF></OBJ></OBJS>
+    </OBJ>
+    <OBJ>
+     <SNAME>3. Кабели и монтажные материалы</SNAME>
+     <OBJS>
+      <OBJ><REF>cable22</REF></OBJ><OBJ><REF>cable23</REF></OBJ>
+      <OBJ><REF>cable24</REF></OBJ><OBJ><REF>cable25</REF></OBJ><OBJ><REF>hose</REF></OBJ>
+     </OBJS>
+    </OBJ>
+   </OBJS>
+  </DOC>
+ </DOCS>
+</Prj>
